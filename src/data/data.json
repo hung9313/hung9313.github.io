@@ -1,0 +1,1976 @@
+{
+  "site": {
+    "title": "社宅業務作業入口網",
+    "subtitle": "依業務作業動線整理之常用表單、合約下載、系統教學與防呆規範",
+    "lastUpdated": "2026-12-03",
+    "quickBar": [
+      {
+        "icon": "clock",
+        "label": "總部行政時間",
+        "value": "週一、二、三、五 09:00–18:00｜週四 14:00–18:00"
+      },
+      {
+        "icon": "mapPin",
+        "label": "五股總部簽約",
+        "value": "新北市五股區新五路三段141號1F（五泰房屋）｜週三 18:00–19:30・週六 13:00–16:00"
+      },
+      {
+        "icon": "alert",
+        "label": "停車提醒",
+        "value": "約五股總部簽約時，請特別告知客戶騎樓人行道不能騎車停車",
+        "highlight": true
+      }
+    ]
+  },
+  "tabs": [
+    {
+      "id": "home",
+      "label": "首頁／時程與常用入口",
+      "shortLabel": "首頁時程",
+      "icon": "home",
+      "description": "每日打開網頁最先看到的快捷面板：當月收件截止日、繳件撥款期程、AI 專家與常用查詢。",
+      "order": 1,
+      "sections": [
+        {
+          "id": "announcements",
+          "title": "當月收件截止與繳件撥款期程",
+          "subtitle": "各縣市每月收件截止日、簽約起租大原則與預計撥款日",
+          "order": 1,
+          "defaultOpen": true
+        },
+        {
+          "id": "quick-tools",
+          "title": "每日常用入口與查詢",
+          "subtitle": "四期 AI 專家、租管人員任職查詢與廠商專區",
+          "order": 2,
+          "defaultOpen": true
+        }
+      ]
+    },
+    {
+      "id": "workflow",
+      "label": "業務辦理流程（Step 1～5）",
+      "shortLabel": "業務流程",
+      "icon": "workflow",
+      "description": "依照實際接案委託、租客財調、做合約簽約、300 億租補到售後修繕、保險與解約的作業順序排列。",
+      "order": 2,
+      "sections": [
+        {
+          "id": "step-1",
+          "title": "Step 1｜委託與物編／租評",
+          "subtitle": "上傳委託書、委託流程、物編撤編規則與租金評定試算",
+          "order": 1,
+          "defaultOpen": true
+        },
+        {
+          "id": "step-2",
+          "title": "Step 2｜租客資格審查",
+          "subtitle": "財調表單與結果圖表、財所清申請、試算表與所得財產條件表",
+          "order": 2
+        },
+        {
+          "id": "step-3",
+          "title": "Step 3｜做合約與簽約",
+          "subtitle": "做合約表單、簽約 SOP、自我審查、公證費、案名格式與繳租規則",
+          "order": 3
+        },
+        {
+          "id": "step-4",
+          "title": "Step 4｜300 億租金補貼",
+          "subtitle": "試算、線上申請 3 步驟、委外專區差異、租客罐頭文案與切結書",
+          "order": 4
+        },
+        {
+          "id": "step-5",
+          "title": "Step 5｜修繕、保險與解約",
+          "subtitle": "申請修繕與教學、包租投保第一產險、包租件審核與解約單",
+          "order": 5
+        }
+      ]
+    },
+    {
+      "id": "contracts",
+      "label": "合約與表單下載專區",
+      "shortLabel": "合約下載",
+      "icon": "contracts",
+      "description": "集中存放各都五期委託書、五期契約書、4.1 期附註書、各類授權書、點交單與切結書。",
+      "order": 3,
+      "sections": [
+        {
+          "id": "phase5-contracts",
+          "title": "五期合約與各都委託書",
+          "subtitle": "北／新北／桃／苗／中／南／高五期委託書、五期契約書與承租意願申請書",
+          "order": 1,
+          "defaultOpen": true
+        },
+        {
+          "id": "phase41-notes",
+          "title": "4.1 期附註書",
+          "subtitle": "4.1 期代租／包租（新戶／現轉／神桌條款／公證）附註書",
+          "order": 2
+        },
+        {
+          "id": "forms-auth",
+          "title": "授權書、點交單與切結文件",
+          "subtitle": "轉期數切結、五泰與印章授權書、賴律師證明、共住協議、點交單與解約切結",
+          "order": 3
+        }
+      ]
+    },
+    {
+      "id": "guide",
+      "label": "系統教學與作業規範",
+      "shortLabel": "系統教學",
+      "icon": "guide",
+      "description": "新人訓練與操作卡關速查：香蕉／嘉禾系統教學、表二 2-1 與消防拍照 SOP、流程圖與每月撥款期程。",
+      "order": 4,
+      "sections": [
+        {
+          "id": "system-ops",
+          "title": "系統操作教學",
+          "subtitle": "Bananas 香蕉系統與嘉禾系統入口、操作手冊及 KEY-IN 影片",
+          "order": 1,
+          "defaultOpen": true
+        },
+        {
+          "id": "photo-repair-sop",
+          "title": "照片與消防設備規範",
+          "subtitle": "表二 2-1 照片（各都／台中差異）、滅火器與偵煙器放法及拍照 SOP",
+          "order": 2
+        },
+        {
+          "id": "basics-external",
+          "title": "基礎須知、撥款期程與外部文件",
+          "subtitle": "社宅流程圖、執行要點、QA、每月繳件撥款期程與外部文件區",
+          "order": 3
+        }
+      ]
+    },
+    {
+      "id": "marketing",
+      "label": "行銷文案與稅務專區",
+      "shortLabel": "行銷稅務",
+      "icon": "marketing",
+      "description": "開發物件、591 帳號設立與 PO 文／詢問回覆文案、廣告文宣與屋主稅務申報手冊。",
+      "order": 5,
+      "sections": [
+        {
+          "id": "copywriting-591",
+          "title": "591 與三段式行銷文案",
+          "subtitle": "帳號設立教學、廣告宣傳、三段式詢問後文案與 PO 廣告文案",
+          "order": 1,
+          "defaultOpen": true
+        },
+        {
+          "id": "tax-benefits",
+          "title": "房屋稅自用申請與報稅手冊",
+          "subtitle": "房屋稅單變更自用線上申請與屋主所得申報線上手冊",
+          "order": 2,
+          "defaultOpen": true
+        }
+      ]
+    }
+  ],
+  "items": [
+    {
+      "id": "home-phase4-ai",
+      "tabId": "home",
+      "sectionId": "quick-tools",
+      "order": 1,
+      "type": "link",
+      "title": "四期社會住宅包租代管 AI 專家",
+      "description": "基於 NotebookLM 建立的四期社宅知識庫，遇到條文或流程疑問可先快速詢問。",
+      "tags": ["AI工具", "四期", "常用"],
+      "links": [
+        {
+          "label": "開啟 AI 專家 (NotebookLM)",
+          "url": "https://notebooklm.google.com/notebook/4f7ac4ff-28ee-4835-8c9f-8ab8dbb110d5",
+          "variant": "primary"
+        }
+      ],
+      "note": "有疑問先問它！最終認定仍以最新公文與總部公告為準。",
+      "noteLevel": "info",
+      "active": true
+    },
+    {
+      "id": "home-moi-manager-lookup",
+      "tabId": "home",
+      "sectionId": "quick-tools",
+      "order": 2,
+      "type": "link",
+      "title": "租賃住宅服務業管理人員任職資料查詢",
+      "description": "內政部不動產服務業資訊系統查詢（備查－五泰、營業員＋租管人員）。",
+      "tags": ["查詢", "租管"],
+      "links": [
+        {
+          "label": "租賃住宅服務業查詢（備查-五泰）",
+          "url": "https://resim.moi.gov.tw/Home/RentIndex",
+          "variant": "primary"
+        },
+        {
+          "label": "營業員＋租管任職查詢",
+          "url": "https://resim.moi.gov.tw/Home/PriIndex",
+          "variant": "secondary"
+        }
+      ],
+      "active": true
+    },
+    {
+      "id": "home-vendor-zone",
+      "tabId": "home",
+      "sectionId": "quick-tools",
+      "order": 3,
+      "type": "link",
+      "title": "廠商專區連結",
+      "description": "總部廠商專區雲端檔案與常用共用資源。",
+      "tags": ["雲端", "常用"],
+      "links": [
+        {
+          "label": "開啟廠商專區資料夾",
+          "url": "https://drive.google.com/drive/folders/1FV9LEwxNfYAs5nTYDSAehS6-5KvmS2pR?usp=sharing",
+          "variant": "secondary"
+        }
+      ],
+      "active": true
+    },
+    {
+      "id": "wf-upload-entrust",
+      "tabId": "workflow",
+      "sectionId": "step-1",
+      "order": 1,
+      "type": "link",
+      "title": "上傳營業處委託書",
+      "description": "屋主簽署委託書後立即透過此表單回傳建檔。",
+      "tags": ["委託書", "表單", "必辦"],
+      "links": [
+        {
+          "label": "開啟上傳委託書表單",
+          "url": "https://forms.gle/kL3jurBSPUAaCm1WA",
+          "variant": "primary"
+        }
+      ],
+      "note": "請各位一簽好委託要馬上上傳委託書噢！同時也需上傳香蕉系統「表一」。",
+      "noteLevel": "danger",
+      "active": true
+    },
+    {
+      "id": "wf-entrust-sop-usage",
+      "tabId": "workflow",
+      "sectionId": "step-1",
+      "order": 2,
+      "type": "link",
+      "title": "簽委託注意事項、社宅委託流程與使用用途查詢",
+      "description": "開發簽委託前必讀注意事項、標準委託流程與建物使用用途查詢案件範例。",
+      "tags": ["委託書", "開發", "SOP"],
+      "links": [
+        {
+          "label": "簽委託注意事項單",
+          "url": "https://drive.google.com/file/d/1RcWdxUqNEkOgu-1qoYQ2x3HxOg5kl5yE/view?usp=drive_link",
+          "variant": "primary"
+        },
+        {
+          "label": "社宅委託流程",
+          "url": "https://drive.google.com/file/d/1juFU3Qya-atv6HDvBYiIL3zDnk7yu_ay/view?usp=drive_link",
+          "variant": "secondary"
+        },
+        {
+          "label": "使用用途查詢說明範例",
+          "url": "https://drive.google.com/file/d/1bH2Vt77jUvQu0nZJmvkHmNn0X8msUwK0/view?usp=sharing",
+          "variant": "secondary"
+        }
+      ],
+      "active": true
+    },
+    {
+      "id": "wf-object-code-rules",
+      "tabId": "workflow",
+      "sectionId": "step-1",
+      "order": 3,
+      "type": "notice",
+      "title": "1. 取物件編號、撤物編與物編歷程查詢規則",
+      "tags": ["物編", "規範", "必看"],
+      "content": "・取物編異動：原本的「取物件編號」表單不用再填寫了，「作合約時，五泰就會同時取物編」。\n・撤物編須提供下列 4 項資料：\n  1. 完整地址\n  2. 屋主姓名\n  3. 物編\n  4. 撤編原因（若換業者須附名片）\n・查詢案件物編歷程須提供：屋主身分證、建號、地號。",
+      "note": "舊版取物編表單已停用，無須重複填寫；僅需於簽委託後上傳委託書及香蕉表一。",
+      "noteLevel": "info",
+      "active": true
+    },
+    {
+      "id": "wf-rent-appraisal",
+      "tabId": "workflow",
+      "sectionId": "step-1",
+      "order": 4,
+      "type": "link",
+      "title": "租金評定試算（五泰網頁版／新制 EXCEL）",
+      "description": "計算物件純租金上限之線上工具與新制 Excel 試算表。",
+      "tags": ["租評", "試算", "開發"],
+      "links": [
+        {
+          "label": "租金評定試算網頁（五泰製）",
+          "url": "https://wutaiiiiiii-cyber.github.io/Rent-calculation/",
+          "variant": "primary"
+        },
+        {
+          "label": "新制租金評定 (EXCEL)",
+          "url": "https://docs.google.com/spreadsheets/d/1xQmvTXcHZQkbgqzqqNYuAGFEPP6y7v418bChkmUsg58/edit?usp=sharing",
+          "variant": "download"
+        }
+      ],
+      "note": "公式：建物坪數 = 總登記坪數 − 車位坪數（含公設）\n純租金上限 = 建物坪數 × 單坪單價 × (1 + 區位調整率 + 裝修調整率) + 設備調整值",
+      "noteLevel": "info",
+      "active": true
+    },
+    {
+      "id": "wf-rent-ceiling-params",
+      "tabId": "workflow",
+      "sectionId": "step-1",
+      "order": 5,
+      "type": "notice",
+      "fullWidth": true,
+      "title": "各縣市社宅租金上限與新制租評參數速查",
+      "tags": ["租評", "試算", "開發", "必看", "台北", "新北", "桃園", "苗栗", "台中", "台南", "高雄"],
+      "blocks": [
+        {
+          "heading": "7 縣市社宅純租金上限",
+          "badge": "整層 ／ 套房",
+          "lines": [
+            "台北市：39,000 ／ 24,000 元",
+            "新北市：35,000 ／ 21,000 元",
+            "桃園市：35,000 ／ 21,000 元",
+            "台中市：35,000 ／ 21,000 元",
+            "台南市：29,000 ／ 18,000 元",
+            "高雄市：29,000 ／ 18,000 元",
+            "苗栗縣：22,000 ／ 14,000 元"
+          ]
+        },
+        {
+          "heading": "區位與裝修調整率",
+          "badge": "輸入數值",
+          "lines": [
+            "優質區位：+5%（輸入 0.05）",
+            "中上區位：+3%（輸入 0.03）",
+            "中下區位：0%（輸入 0）",
+            "中等裝修：+5%（輸入 0.05）",
+            "簡易裝修：+3%（輸入 0.03）",
+            "無裝修：0%（輸入 0）"
+          ]
+        },
+        {
+          "heading": "設備調整值與計算範例",
+          "badge": "冷氣/冰箱/洗衣機/網路",
+          "lines": [
+            "整層（戶）最高可加：+2,000 元／戶／月",
+            "獨立套房最高可加：+1,000 元／戶／月",
+            "範例（新北三重整層 33.5 坪 × 1,260 = 42,210；乘 1+3%+3% = 44,742）→ 須同時不超過 44,742 且不超過新北整層上限 35,000 元才可加入社宅。"
+          ]
+        }
+      ],
+      "note": "純租金不可超過「該縣市收件上限租金」，大於收件上限即不可加入社宅！",
+      "noteLevel": "danger",
+      "active": true
+    },
+    {
+      "id": "wf-rent-reappraisal-rules",
+      "tabId": "workflow",
+      "sectionId": "step-1",
+      "order": 6,
+      "type": "notice",
+      "fullWidth": true,
+      "title": "租評重新評定判斷標準與 4 期續約／轉 5 期規範",
+      "tags": ["租評", "四期", "4.1期", "五期", "必看"],
+      "blocks": [
+        {
+          "heading": "須重新評定",
+          "badge": "須送審",
+          "lines": [
+            "轉計畫的包租約：3.1 期、4 期、4.1 期要轉入 5 期計畫的包租約。",
+            "案件類型轉換：同物件、同租客由「包租轉代管」或「代管轉包租」。",
+            "4 期續約結構有變（代轉包／包轉代、漲租、換承租人）：重算租評改用「區位 3%、裝修 3%、附贈設備加價：無」（若要調比例或加價須寫公文呈報，不一定會過）。"
+          ]
+        },
+        {
+          "heading": "不用評定",
+          "badge": "免重審",
+          "lines": [
+            "代管案續約：3.1 期、4 期、4.1 期代管案期滿續約轉入 5 期代管案（須滿足：同物件、同租客、同租金或降租，且租期延續無中斷）。",
+            "轉租約再媒合：3.1 期、4 期、4.1 期包租案轉租約再媒合（計畫期數未滿期照規定不能轉）。",
+            "包租約再媒合換房客：轉租約跟著包租約走，該包租約之再媒合轉租約不用審。",
+            "4 期續約結構不變（同房東同房客、租金車管不變、同方案）：沿用原租金續約，不用重算租評。"
+          ]
+        },
+        {
+          "heading": "轉 5 期條件與空窗規則",
+          "badge": "期數銜接",
+          "lines": [
+            "房東轉廠到五泰的新案直接走 5 期；既有案件轉 5 期僅限：① 空窗滿三個月（撤 4 期物編轉 5 期） ② 4 期期數已滿三年；其餘照原 4 期續約。",
+            "空窗超過三個月轉 5 期：租評用「區位 3%、裝修 3%、附贈設備加價：有限制設備（參考香蕉系統）」。",
+            "註銷物編須三個月後才可申請，解編工作天約 2 天（不含假日）。"
+          ]
+        }
+      ],
+      "note": "【公會通則】非劃分在「不用評定」之特定類型案件，皆一律「須重新評定」！",
+      "noteLevel": "danger",
+      "active": true
+    },
+    {
+      "id": "wf-asset-check-form",
+      "tabId": "workflow",
+      "sectionId": "step-2",
+      "order": 2,
+      "type": "link",
+      "title": "2. 財調（租客資格）表單",
+      "description": "送出租客與家庭成員資料進行財產所得與同質性調查。",
+      "tags": ["租客用", "資格審查", "表單", "必辦"],
+      "links": [
+        {
+          "label": "開啟財調表單（租客資格）",
+          "url": "https://docs.google.com/forms/d/1zGaWxfCBY2Gf07BQg3DFeR6pUxa_SLL431qs5ZALcK8/edit",
+          "variant": "primary"
+        }
+      ],
+      "active": true
+    },
+    {
+      "id": "wf-homogeneity-4-results",
+      "tabId": "workflow",
+      "sectionId": "step-2",
+      "order": 3,
+      "type": "notice",
+      "fullWidth": true,
+      "title": "財調同質性常見 4 種結果與必備文件檢核表",
+      "tags": ["租客用", "資格審查", "租補", "必看"],
+      "blocks": [
+        {
+          "heading": "1. 變更地址",
+          "badge": "確認原租約到期日",
+          "lines": [
+            "必備：租金補貼契約變更申請書、連絡資訊變更切結書",
+            "如有空窗才需附：中斷切結書"
+          ]
+        },
+        {
+          "heading": "2. 同地址已申請租金補貼",
+          "badge": "確認檢附原租約",
+          "lines": [
+            "必備：原租約"
+          ]
+        },
+        {
+          "heading": "3. 卡其他業者",
+          "badge": "須先完成解約",
+          "lines": [
+            "必備：解約單、確認原租約到期日、租金補貼契約變更申請書、連絡資訊變更切結書",
+            "⚠ 請確認承租人完成解約社宅後再安排簽約"
+          ]
+        },
+        {
+          "heading": "4. 戶籍內直系重複申請（同質不同名）",
+          "badge": "放棄或分戶",
+          "lines": [
+            "必備：自願撤案／放棄中央擴大租金補貼切結書",
+            "⚠ 要請一方放棄，簽放棄切結書（確認舊合約終止日）",
+            "💡 也可辦理分戶，分戶後重新申請財調"
+          ]
+        }
+      ],
+      "images": [
+        {
+          "src": "./media/rules/homogeneity-4-results.jpg",
+          "caption": "同質性常見 4 種結果快速檢核表（點擊放大）"
+        }
+      ],
+      "alsoIn": [
+        {
+          "tabId": "workflow",
+          "sectionId": "step-4",
+          "order": 6
+        }
+      ],
+      "active": true
+    },
+    {
+      "id": "wf-property-income-apply",
+      "tabId": "workflow",
+      "sectionId": "step-2",
+      "order": 4,
+      "type": "link",
+      "title": "臨櫃／線上申請財產所得清單（財所清＋委任書範本）",
+      "description": "提供申請說明、線上／臨櫃紙本教學檔與空白各稅委任書 PDF 直接下載，下方附委任書填寫範例圖（點擊可放大）。",
+      "tags": ["租客用", "資格審查", "財所清", "下載"],
+      "links": [
+        {
+          "label": "0. 先看申請說明 (.docx)",
+          "url": "./files/property-income/0-read-first-guide.docx",
+          "variant": "download",
+          "downloadName": "0-先看申請說明.docx"
+        },
+        {
+          "label": "線上申請說明 (.docx)",
+          "url": "./files/property-income/online-apply-guide.docx",
+          "variant": "download",
+          "downloadName": "線上申請說明.docx"
+        },
+        {
+          "label": "紙本申請說明 (.docx)",
+          "url": "./files/property-income/paper-apply-guide.docx",
+          "variant": "download",
+          "downloadName": "紙本申請說明(委託書填寫).docx"
+        },
+        {
+          "label": "空白各稅委任書 (.pdf)",
+          "url": "./files/property-income/tax-power-of-attorney.pdf",
+          "variant": "download",
+          "downloadName": "表二-委任書-各稅申辦(財產清單與所得清單).pdf"
+        }
+      ],
+      "images": [
+        {
+          "src": "./media/rules/tax-poa-example-01.jpg",
+          "caption": "表二－委任書填寫範例 (01)"
+        },
+        {
+          "src": "./media/rules/tax-poa-example-02.jpg",
+          "caption": "表二－委任書填寫範例 (02)"
+        }
+      ],
+      "note": "請注意：須檢附「戶籍謄本內直系親屬全部」之財產與所得清單！",
+      "noteLevel": "danger",
+      "active": true
+    },
+    {
+      "id": "wf-income-policy-calc",
+      "tabId": "workflow",
+      "sectionId": "step-2",
+      "order": 5,
+      "type": "link",
+      "title": "財所清試算表（1150731版）與五期共住人條件",
+      "description": "六都申請人及家庭成員動產／不動產總額試算表（內含土地加總說明＋新北範例）與五期共住人說明。",
+      "tags": ["五期", "試算", "資格審查", "必看"],
+      "links": [
+        {
+          "label": "1150731 六都財所清試算表 (.xlsx)",
+          "url": "./files/property-income/asset-calc-1150731.xlsx",
+          "variant": "download",
+          "downloadName": "1150731版-六都申請人及其家庭成員動產不動產總額試算表.xlsx"
+        },
+        {
+          "label": "115 新北試算範例 (.xlsx)",
+          "url": "./files/property-income/asset-calc-example-115-ntpc.xlsx",
+          "variant": "download",
+          "downloadName": "115新北市動產及不動產總額試算-範例.xlsx"
+        },
+        {
+          "label": "土地加總說明 (.docx)",
+          "url": "./files/property-income/land-sum-guide.docx",
+          "variant": "download",
+          "downloadName": "財所清-土地-加總說明.docx"
+        },
+        {
+          "label": "共住人條件（五期開始）",
+          "url": "https://docs.google.com/document/d/1suEUD0JlbnJUn_S8hNGXMNIcTGvKZyhi/edit?usp=sharing&ouid=112570733066489807784&rtpof=true&sd=true",
+          "variant": "secondary"
+        }
+      ],
+      "active": true
+    },
+    {
+      "id": "wf-income-asset-limits",
+      "tabId": "workflow",
+      "sectionId": "step-2",
+      "order": 2,
+      "type": "notice",
+      "fullWidth": true,
+      "title": "社會住宅租客承租資格－所得及財產條件表（115.06.11 修正）",
+      "tags": ["租客用", "資格審查", "必看", "台北", "新北", "桃園", "苗栗", "台中", "台南", "高雄"],
+      "blocks": [
+        {
+          "heading": "台北市",
+          "badge": "無自有住宅：北北基桃",
+          "lines": ["每人每月平均所得：72,604 元", "不動產限額：992 萬｜動產限額：756 萬"]
+        },
+        {
+          "heading": "新北市",
+          "badge": "無自有住宅：北北基桃",
+          "lines": ["每人每月平均所得：62,125 元", "不動產限額：708 萬｜動產限額：471 萬"]
+        },
+        {
+          "heading": "桃園市",
+          "badge": "無自有住宅：北北基桃竹",
+          "lines": ["每人每月平均所得：60,151 元", "不動產限額：705 萬｜動產限額：471 萬"]
+        },
+        {
+          "heading": "台中市",
+          "badge": "無自有住宅：中彰投",
+          "lines": ["每人每月平均所得：57,509 元", "不動產限額：579 萬｜動產限額：471 萬"]
+        },
+        {
+          "heading": "台南市",
+          "badge": "無自有住宅：台南市",
+          "lines": ["每人每月平均所得：54,303 元", "不動產限額：578 萬｜動產限額：331 萬"]
+        },
+        {
+          "heading": "高雄市",
+          "badge": "無自有住宅：高雄市",
+          "lines": ["每人每月平均所得：59,395 元", "不動產限額：596 萬｜動產限額：331 萬"]
+        },
+        {
+          "heading": "苗栗縣",
+          "badge": "無自有住宅：苗栗縣",
+          "lines": ["每人每月平均所得：54,303 元", "不動產限額：578 萬｜動產限額：331 萬"]
+        }
+      ],
+      "images": [
+        {
+          "src": "./media/rules/income-asset-limits-1150611.jpg",
+          "caption": "115.06.11 承租人所得及財產條件總表（點擊放大）"
+        }
+      ],
+      "active": true
+    },
+    {
+      "id": "wf-phase5-policy-tenant-update",
+      "tabId": "workflow",
+      "sectionId": "step-2",
+      "order": 1,
+      "type": "notice",
+      "pinned": true,
+      "fullWidth": true,
+      "title": "五期承租人弱勢戶／政策戶最新認定更新",
+      "tags": ["五期", "政策戶", "資格審查", "必看"],
+      "content": "以往家庭成員有 65 歲以上或有未成年子女 2 人以上都算弱勢戶；五期新執行要點已更新，以下四款條件現在皆須為「承租人本人」才算弱勢戶：\n1. 第四款：育有未成年子女二名以上（申請人或其配偶孕有之胎兒亦計入，須檢附申請日前一個月內醫療院所或衛生單位證明）\n2. 第五款：於安置教養機構或寄養家庭結束安置無法返家，未滿 25 歲\n3. 第六款：滿 65 歲者\n4. 第十三款：因懷孕或生育而遭遇困境之未成年人",
+      "note": "以上四點必須是「本人」符合才算弱勢戶，家庭成員符合不再直接認定，審查資格時請特別注意！",
+      "noteLevel": "danger",
+      "active": true
+    },
+    {
+      "id": "wf-contract-request",
+      "tabId": "workflow",
+      "sectionId": "step-3",
+      "order": 1,
+      "type": "link",
+      "title": "3. 做合約表單",
+      "description": "資格審查通過後，填寫此表單安排製作正式合約。",
+      "tags": ["簽約", "表單", "必辦"],
+      "links": [
+        {
+          "label": "開啟做合約表單",
+          "url": "https://docs.google.com/forms/d/e/1FAIpQLSck0nVLDGb0IOmpWpQIu3kNqjsqNL9IEk4RaTNBL0jvEZMR6Q/viewform",
+          "variant": "primary"
+        }
+      ],
+      "note": "作合約前，請先給客戶審閱 PDF 檔（社宅契約、附註書、保人特約事項）。",
+      "noteLevel": "danger",
+      "active": true
+    },
+    {
+      "id": "wf-signing-sop-checklist",
+      "tabId": "workflow",
+      "sectionId": "step-3",
+      "order": 4,
+      "type": "link",
+      "title": "簽約流程 SOP 檢核表與承租人親筆簽名文件",
+      "description": "簽約前中後流程檢核表與承租人親筆簽名示範文件。",
+      "tags": ["簽約", "SOP", "必看"],
+      "links": [
+        {
+          "label": "簽約流程 SOP 檢核表",
+          "url": "https://docs.google.com/spreadsheets/d/1w2Hh_THo8OSOFnkRD15eAGC_qzeuedlawS56bpdUT3g/edit?gid=0#gid=0",
+          "variant": "primary"
+        },
+        {
+          "label": "承租人親筆簽名文件",
+          "url": "https://drive.google.com/file/d/1hf2cyOe-F4itDdjn7cMlo3pISKkAwFnu/view?usp=sharing",
+          "variant": "secondary"
+        }
+      ],
+      "active": true
+    },
+    {
+      "id": "wf-self-checklist",
+      "tabId": "workflow",
+      "sectionId": "step-3",
+      "order": 5,
+      "type": "link",
+      "title": "合約繳交前自我審查表（12 項檢核）",
+      "description": "1. 戶謄正本（簽約日1個月內・現戶全戶不可省略記事）\n2. 表單5：300億申請書 P7/P8 親簽＋試算截圖 P1-P2 親簽\n3. 車位協議書／特殊約定事項-保證人\n4. 同質性綠勾勾（同地址附原租約放表1；不同地址附變更／中斷切結書）\n5. 租補拍照：租契 P1-P8、表五 P7-P8、各項切結書、弱勢證明、用途非住拍稅單\n6. 承租人身分（一般／政策戶）　7. 媒合費比例　8. 有公證必附公證費收據\n9. 留章與否（不留須填原因）　10. 印章夾鏈袋貼營業處名　11. 有備註蓋大章\n12. 合約順序：代租（表1→表5→委租→委管→租契）／包租（表1→表5→包租約→轉租約）",
+      "tags": ["簽約", "繳件", "下載", "必看"],
+      "links": [
+        {
+          "label": "下載自我審查表 Word 檔 (.docx)",
+          "url": "./files/contract-self-checklist.docx",
+          "variant": "download",
+          "downloadName": "合約繳交前審查表.docx"
+        }
+      ],
+      "note": "請確實詳讀確認，如有缺件一律退件處理！特別注意：戶謄現戶全戶不可省略記事、有公證必附公證費收據。",
+      "noteLevel": "danger",
+      "active": true
+    },
+    {
+      "id": "wf-print-order-guide",
+      "tabId": "workflow",
+      "sectionId": "step-3",
+      "order": 6,
+      "type": "link",
+      "title": "五期文件列印排序與用印教學（新北／台中）",
+      "description": "1141017 版五期代租案／包租案紙本列印順序與用印教學 PDF，點選即可直接下載。",
+      "tags": ["五期", "簽約", "代租", "包租", "新北", "台中", "下載", "教學"],
+      "links": [
+        {
+          "label": "新北－代租案列印排序 PDF",
+          "url": "./files/print-order/newtaipei-proxy-1141017.pdf",
+          "variant": "download",
+          "downloadName": "新北-代租案文件列印排序用印1141017.pdf"
+        },
+        {
+          "label": "新北－包租案列印排序 PDF",
+          "url": "./files/print-order/newtaipei-sublease-1141017.pdf",
+          "variant": "download",
+          "downloadName": "新北-包租案文件列印排序用印1141017.pdf"
+        },
+        {
+          "label": "台中－代租案列印排序 PDF",
+          "url": "./files/print-order/taichung-proxy-1141017.pdf",
+          "variant": "download",
+          "downloadName": "台中-代租案文件列印排序用印1141017.pdf"
+        },
+        {
+          "label": "台中－包租案列印排序 PDF",
+          "url": "./files/print-order/taichung-sublease-1141017.pdf",
+          "variant": "download",
+          "downloadName": "台中-包租案文件列印排序用印1141017.pdf"
+        }
+      ],
+      "alsoIn": [
+        {
+          "tabId": "contracts",
+          "sectionId": "phase5-contracts",
+          "order": 4
+        }
+      ],
+      "active": true
+    },
+    {
+      "id": "wf-notary-fee",
+      "tabId": "workflow",
+      "sectionId": "step-3",
+      "order": 3,
+      "type": "link",
+      "title": "公證費簡易判斷與線上計算機",
+      "description": "結論：先請屋主帶 6 千元（多退少補）。新北補助 4,500 元、桃園補助 3,000 元。",
+      "tags": ["簽約", "公證", "試算", "新北", "桃園"],
+      "links": [
+        {
+          "label": "開啟公證費計算機",
+          "url": "http://www.tri.tw/lease-fee",
+          "variant": "primary"
+        }
+      ],
+      "note": "看今年或去年房屋稅單「課稅現值」：\n・100 萬以下 → 帶 6 千元\n・100～200 萬 → 帶 9 千元\n律師收費取較高者計算：① (純)租金 × 租期 + 押金 ② 房屋課稅現值 + 押金",
+      "noteLevel": "info",
+      "active": true
+    },
+    {
+      "id": "wf-signing-notice-sheet",
+      "tabId": "workflow",
+      "sectionId": "step-3",
+      "order": 4,
+      "type": "link",
+      "title": "簽約通知表（排程登記）",
+      "description": "安排總部或現場簽約時，請於此試算表登記簽約通知。",
+      "tags": ["簽約", "表單"],
+      "links": [
+        {
+          "label": "開啟簽約通知試算表",
+          "url": "https://docs.google.com/spreadsheets/d/12Ky0c_vqfeiZUEuMuFPOEIBvVQobzGmCncp6LRyHdH4/edit?gid=1769835511#gid=1769835511",
+          "variant": "primary"
+        }
+      ],
+      "active": true
+    },
+    {
+      "id": "wf-case-name-format",
+      "tabId": "workflow",
+      "sectionId": "step-3",
+      "order": 5,
+      "type": "copy",
+      "title": "簽約案名格式（嘉禾系統／LINE 群簽約前）",
+      "description": "建檔與 LINE 群組回報簽約前案名時，請直接複製此標準命名格式替換。",
+      "tags": ["簽約", "格式", "文案"],
+      "copyLabel": "複製案名格式",
+      "copyText": "(嘉禾案名)\n待簽約-夥伴名稱-五股區五福路99號十四樓\n範例：待簽約-新店大家-于瑩-五股區五福路99號十四樓\n\n(LINE群簽約前案名)\n待簽約-02/20 -社宅夥伴名稱-4.1-0301-五股區五福路99號十四樓\n範例：待簽約-02/20 -新店大家-于瑩-4.1-0301-五股區五福路99號十四樓",
+      "active": true
+    },
+    {
+      "id": "wf-lease-start-rent-rule",
+      "tabId": "workflow",
+      "sectionId": "step-3",
+      "order": 1,
+      "type": "notice",
+      "pinned": true,
+      "fullWidth": true,
+      "title": "起租日與包租／代租繳租規則",
+      "tags": ["簽約", "繳租", "包租", "代租", "必看"],
+      "content": "・代租起租日：不限。\n・包租約的轉租約「起租日（繳款日）」：不限制在 1、5、20 號，任何日期都可以；五泰固定轉給房東就是 13、28 號。\n・包租繳租規則（如遇假日會提前繳租）：\n  ● 租客 26 號～10 號繳租者，五泰匯款給屋主 13、14 號\n  ● 租客 11 號～25 號繳租者，五泰匯款給屋主 28、29 號",
+      "note": "（新約）起租日超過 25 號，紙本起租日請順延改為次月 1 號（因送件時程需要時間）；續約不用改。",
+      "noteLevel": "danger",
+      "active": true
+    },
+    {
+      "id": "wf-signing-timeline-checklist",
+      "tabId": "workflow",
+      "sectionId": "step-3",
+      "order": 2,
+      "type": "notice",
+      "pinned": true,
+      "fullWidth": true,
+      "title": "簽約前後關鍵時程與送件必備清單（流程表重點）",
+      "tags": ["簽約", "繳件", "必看"],
+      "content": "1. 約簽約時間：確認資料完整後與雙方約簽約時間，須提前「至少一週」。\n2. 通知五泰產製合約：須於簽約日前「至少一週」通知五泰產製合約。\n3. 簽約當天必辦：須拍完整合約書及切結書，至三百億網站幫租客完成三百億租金申請，並將截圖上傳至嘉禾系統契約書 PDF 裡。\n4. 簽完送回五泰：須於「三天內」將案件所有資料送回五泰，含表 5 第七頁、第八頁、承租人三百億試算簽名完整、戶籍謄本正本。",
+      "note": "切記：通知產製合約須提前至少一週、簽完三天內正本送回五泰，缺表 5 第七／八頁或戶籍謄本正本將無法順利送件。",
+      "noteLevel": "danger",
+      "active": true
+    },
+    {
+      "id": "wf-300b-calc",
+      "tabId": "workflow",
+      "sectionId": "step-4",
+      "order": 1,
+      "type": "link",
+      "title": "300 億試算、列印範本與申請資格",
+      "description": "線上試算 300 億租金補貼金額、送件列印範本與最新申請資格表。",
+      "tags": ["租補", "試算", "租客用"],
+      "links": [
+        {
+          "label": "開啟 300 億試算",
+          "url": "https://pip.moi.gov.tw/V3/B/SCRB0104.aspx",
+          "variant": "primary"
+        },
+        {
+          "label": "300 億試算列印範本",
+          "url": "https://drive.google.com/file/d/1mWhZQkMkzVQYcdjitzmrnknT52aRKnsN/view?usp=sharing",
+          "variant": "secondary"
+        },
+        {
+          "label": "300 億租屋補助申請資格",
+          "url": "https://drive.google.com/file/d/1VrVyJpWqvxw5yMzdMeLk8mD7ZUKZJkMV/view?usp=sharing",
+          "variant": "secondary"
+        }
+      ],
+      "note": "列印試算範本時，請設定「列印縮放比例 70%」。",
+      "noteLevel": "info",
+      "active": true
+    },
+    {
+      "id": "wf-300b-3steps",
+      "tabId": "workflow",
+      "sectionId": "step-4",
+      "order": 2,
+      "type": "link",
+      "title": "300 億線上申請／委外廠商專區／進度查詢（3 步驟＋教學）",
+      "description": "依承租人是否申請過租補，按步驟完成線上申請、委外廠商專區補件與進度查詢。",
+      "tags": ["租補", "租客用", "必辦", "台北", "新北", "桃園", "苗栗", "台中", "台南", "高雄"],
+      "links": [
+        {
+          "label": "1. 線上申請（租客介面）",
+          "url": "https://has.nlma.gov.tw/house300e/front/applyAInfo",
+          "variant": "primary"
+        },
+        {
+          "label": "2. 委外廠商專區（業務介面）",
+          "url": "https://has.nlma.gov.tw/house300e/ind/index",
+          "variant": "primary"
+        },
+        {
+          "label": "3. 進度查詢",
+          "url": "https://has.nlma.gov.tw/house300e/member/login",
+          "variant": "secondary"
+        },
+        {
+          "label": "租補申請流程影片",
+          "url": "https://drive.google.com/file/d/1SHiwhYqWCs3ANoxfk5-fceeZTqzEPHlS/view",
+          "variant": "secondary"
+        },
+        {
+          "label": "委外廠商專區講解 PDF",
+          "url": "https://drive.google.com/file/d/1s7l8dFJHkIQET0NLgt5BYMKgXP9x6Mpm/view?usp=sharing",
+          "variant": "secondary"
+        }
+      ],
+      "note": "【300 億補助注意事項（先看同質性是否申請過租補）】\n・常用異動文件：連絡資訊變更切結書、租金補貼租賃契約變更申請書、中斷切結書。\n・未申請過租補：先「1. 線上申請」完成 → 再至「2. 委外廠商專區」補件。\n・曾申請過租補：先「2. 委外廠商專區」補件 → 再至「3. 進度查詢」補件。\n・完成後皆須截圖轉存 PDF 放到香蕉系統「表單五附件」，並截圖放 LINE 群組存記事本＋傳罐頭文案至群組。\n・※115.06.17 委外專區上傳差異：要上傳（台北、桃園、台南、高雄）／不用傳（新北、台中、苗栗）。",
+      "noteLevel": "danger",
+      "active": true
+    },
+    {
+      "id": "wf-300b-canned-text",
+      "tabId": "workflow",
+      "sectionId": "step-4",
+      "order": 3,
+      "type": "copy",
+      "title": "300 億租補租客罐頭文案（一鍵複製）",
+      "description": "送出三百億租金補貼申請後，直接複製貼上至客戶 LINE 群組。",
+      "tags": ["租補", "文案", "租客用", "新北"],
+      "copyLabel": "複製 300 億租客文案",
+      "copyText": "租客您好\n您的三百億租金補貼申請已經送出，送件截圖如附，再麻煩您確認一下。\n\n另外有一件事要麻煩您：進度查詢請於送件滿三週後再致電\n（送件日期：____年__月__日，滿三週為____年__月__日）。\n\n新北市住宅補貼諮詢專線：02-89798800。\n【審查進度、結果、補件、款項等相關問題，專人接聽時間為週一至週五上午8:30至下午5:30】\n\n因為審查需要時間，期間若提前致電，可能影響案件租補的對接，謝謝您的配合！",
+      "active": true
+    },
+    {
+      "id": "wf-300b-canned-links",
+      "tabId": "workflow",
+      "sectionId": "step-4",
+      "order": 4,
+      "type": "link",
+      "title": "租補租客文案資料夾與罐頭文案總表",
+      "description": "更多縣市與情境之承租人租屋補助罐頭文案雲端區。",
+      "tags": ["租補", "文案", "租客用"],
+      "links": [
+        {
+          "label": "開啟租補租客文案資料夾",
+          "url": "https://drive.google.com/drive/folders/1ydlT0uvW10aj1kV5u56H4qM4k_DZuHN1?usp=sharing",
+          "variant": "secondary"
+        },
+        {
+          "label": "承租人租屋補助罐頭文案表",
+          "url": "https://docs.google.com/spreadsheets/d/1KBeELP_9fMHOz6h7dhvxcxELO0_P0X1XOOsEFuTtAzY/edit?gid=0#gid=0",
+          "variant": "secondary"
+        }
+      ],
+      "active": true
+    },
+    {
+      "id": "wf-300b-forms-affidavits",
+      "tabId": "workflow",
+      "sectionId": "step-4",
+      "order": 5,
+      "type": "link",
+      "title": "116 年度 300 億申請書與變更／解除合約切結書",
+      "description": "社宅適用之 116 年度 300 億租金補貼申請書，以及空窗、換址、解約等切結書範本。",
+      "tags": ["租補", "切結書", "下載", "必看"],
+      "links": [
+        {
+          "label": "116 年度 300 億申請書",
+          "url": "https://drive.google.com/drive/folders/1L6QQxswuS97ka6WWpkVVEHwH--ByiWwO?usp=drive_link",
+          "variant": "download"
+        },
+        {
+          "label": "300 億變更資訊切結書範本",
+          "url": "https://drive.google.com/file/d/12VdTxmiSwPfYj7EagPr99Rr_Xc7Z-Ge5/view?usp=sharing",
+          "variant": "download"
+        },
+        {
+          "label": "300 億解除合約上傳切結書",
+          "url": "https://drive.google.com/file/d/1PJpGTi1zcwQ8nCzr-8OBcESwpCno_NU1/view?usp=sharing",
+          "variant": "download"
+        }
+      ],
+      "note": "租補文件申請日（簽約日）115/12/31 以前，都要 115 + 116 共四張；116/1 月簽約只要 116 年 2 張。",
+      "noteLevel": "danger",
+      "alsoIn": [
+        {
+          "tabId": "contracts",
+          "sectionId": "forms-auth",
+          "order": 6
+        }
+      ],
+      "active": true
+    },
+    {
+      "id": "wf-repair-request",
+      "tabId": "workflow",
+      "sectionId": "step-5",
+      "order": 1,
+      "type": "link",
+      "title": "4. 申請修繕（有嘉禾系統）、空白修繕表三與教育訓練",
+      "description": "修繕線上申請表單、4/5 期空白表三、登記教學投影片與發票申請教育訓練。",
+      "tags": ["修繕", "補助", "表單", "必看"],
+      "links": [
+        {
+          "label": "開啟申請修繕表單",
+          "url": "https://docs.google.com/forms/d/e/1FAIpQLSe2C2hjA881XZOC6zUypLv7kXbLOixN6oHEppEKn3NX-qcy6Q/viewform?usp=header",
+          "variant": "primary"
+        },
+        {
+          "label": "5 期空白修繕表三 PDF",
+          "url": "./files/forms/phase5-table3-repair-1141001.pdf",
+          "variant": "download",
+          "downloadName": "第5期-表單3-出租人補助費用申請書-1141001.pdf"
+        },
+        {
+          "label": "4 期／4.1 期空白修繕表三 PDF",
+          "url": "./files/forms/phase4-41-table3-repair.pdf",
+          "variant": "download",
+          "downloadName": "4期4.1期-空白表三-出租人補助費用申請書.pdf"
+        },
+        {
+          "label": "修繕教育訓練",
+          "url": "https://drive.google.com/drive/folders/1y_p0EdxaYttHtJP_rFLRompY5XxfIOzW?usp=sharing",
+          "variant": "secondary"
+        },
+        {
+          "label": "修繕發票申請教育訓練（修正）",
+          "url": "https://drive.google.com/file/d/16pw9M0YyAQhnKcbP-iRIkggeBTQCxmty/view?usp=drive_link",
+          "variant": "secondary"
+        }
+      ],
+      "note": "【夥伴修繕防呆】\n1. 續約修繕請寫「媒合編號加 -1/-2」（不要用地址），才知道要用哪一筆合約修繕費；新約可用地址。\n2. 修繕發票日期「要在合約期間內」，且「送出申請的月份也要在合約期間內」！（例：合約 9 月到期，9 月就要送申請；10 月才送 9 月發票會被退件不能核發！）",
+      "noteLevel": "danger",
+      "active": true
+    },
+    {
+      "id": "wf-bananas-repair-guide",
+      "tabId": "workflow",
+      "sectionId": "step-5",
+      "order": 2,
+      "type": "link",
+      "title": "Bananas 業務登記修繕案件、查詢送件與餘額教學（26 頁精華＋PDF）",
+      "description": "【一、登記修繕案件】\n・媒合列表點系統編號 → 文件管理 → 編輯「表單 3-出租人補助費用申請書」。\n・合約資訊：住宅出租修繕費選「是」→ 填「修繕費用（發票金額）」與「修繕申請費用（本案最多可申請額度）」。\n・修繕圖片：直行數填「1」、橫列數填「3」；依序新增「前-原因」、「中-原因」、「後-原因」與「發票-地址-買受人-租期」4 組圖片。\n・保單 PDF 請上傳至「補充附件」。\n\n【二、查詢是否已送出】\n・媒合列表點「案源名稱」→ 左側「查看物件」→ 上方「帳務表現」→ 滑至最下方「支出列表」點物件名稱，備註即顯示製作表單 3 日期與人員。\n\n【三、查詢修繕費剩餘額度】\n・點系統編號 → 編輯媒合確認【案件狀態】（弱勢戶須選標籤並儲存）→ 回到系統編號往左下方滑點「修繕費用統計」，即可看上限／已用／剩餘額度。",
+      "tags": ["修繕", "香蕉系統", "補助", "教學", "下載"],
+      "links": [
+        {
+          "label": "下載業務登記修繕教學 PDF (26 頁)",
+          "url": "./files/guides/bananas-repair-application.pdf",
+          "variant": "download",
+          "downloadName": "Banana修繕申請-業務登記修繕案件教學.pdf"
+        },
+        {
+          "label": "下載放表 3 修繕示範 PDF (9 頁)",
+          "url": "./files/guides/bananas-table3-repair.pdf",
+          "variant": "download",
+          "downloadName": "Banana放表3修繕教學.pdf"
+        }
+      ],
+      "note": "・申請日期須符合當期送件月份（例如 1 月送件，日期填 1/1–1/31）。\n・圖片排版直行數固定填 1、橫列數固定填 3；單組超過 2 張以上照片請用「圖片編輯器」併圖。\n・發票圖片名稱須打上「地址、出租人／買受人、租期」；保單 PDF 放「補充附件」。",
+      "noteLevel": "info",
+      "alsoIn": [
+        {
+          "tabId": "guide",
+          "sectionId": "system-ops",
+          "order": 6
+        }
+      ],
+      "active": true
+    },
+    {
+      "id": "wf-sublease-insurance",
+      "tabId": "workflow",
+      "sectionId": "step-5",
+      "order": 3,
+      "type": "link",
+      "title": "5. 包租必須投保保險（第一產險）＋台灣產險官方 LINE",
+      "description": "包租案件新約必辦保險投保表單（新約佩珍）與台灣產險官方 LINE 入口。",
+      "tags": ["包租", "保險", "必辦"],
+      "links": [
+        {
+          "label": "開啟第一產險投保表單",
+          "url": "https://docs.google.com/forms/d/e/1FAIpQLSeUlrE2l-yYmsAQzP2dMO7wT2G1d-hZuzCE5FsxfNfqewwDPw/viewform?usp=header",
+          "variant": "primary"
+        },
+        {
+          "label": "台灣產險官方 LINE",
+          "url": "https://lin.ee/jHe1NJJ9",
+          "variant": "secondary"
+        }
+      ],
+      "active": true
+    },
+    {
+      "id": "wf-sublease-review",
+      "tabId": "workflow",
+      "sectionId": "step-3",
+      "order": 0,
+      "type": "link",
+      "title": "包租件審核申請表單",
+      "description": "營業處夥伴欲承作包租案件前，須先填寫此審核表單。",
+      "tags": ["包租", "審核", "表單"],
+      "links": [
+        {
+          "label": "開啟包租件審核表單",
+          "url": "https://docs.google.com/forms/d/e/1FAIpQLScVHVX6BHKoXAZ50r8JCsVby-ISkztRH8mgg1pmlg87vJlVYw/viewform",
+          "variant": "primary"
+        }
+      ],
+      "note": "若營業處夥伴有案件要做包租請先填寫此份表單，填寫完成通知于瑩。",
+      "noteLevel": "danger",
+      "alsoIn": [
+        {
+          "tabId": "workflow",
+          "sectionId": "step-5",
+          "order": 3
+        }
+      ],
+      "active": true
+    },
+    {
+      "id": "wf-early-termination",
+      "tabId": "workflow",
+      "sectionId": "step-5",
+      "order": 4,
+      "type": "link",
+      "title": "提前終止租賃契約切結書（解約單）",
+      "description": "租約自然終止或提前解約專用解約單。",
+      "tags": ["解約", "切結書", "下載", "必看"],
+      "links": [
+        {
+          "label": "下載提前終止／解約單",
+          "url": "https://docs.google.com/document/d/16RGG5ltU3Ncr3o1n_UIc3u8Z4pj7Op5L/edit?usp=drive_link&ouid=100821175746734819497&rtpof=true&sd=true",
+          "variant": "download"
+        }
+      ],
+      "note": "單子先拍照回傳五泰確認有無填寫遺漏，正本三天內繳回。\n若【承租人過世】：1. 解約單由代理人簽名 2. 檢附承租人死亡證明書 3. 代理人身分證正反面。",
+      "noteLevel": "danger",
+      "alsoIn": [
+        {
+          "tabId": "contracts",
+          "sectionId": "forms-auth",
+          "order": 7
+        }
+      ],
+      "active": true
+    },
+    {
+      "id": "ct-phase5-entrust",
+      "tabId": "contracts",
+      "sectionId": "phase5-contracts",
+      "order": 1,
+      "type": "link",
+      "title": "各都五期委託書（7 縣市直連）",
+      "description": "依物件所在縣市直接點選下載對應之五期委託書。",
+      "tags": ["五期", "委託書", "下載", "台北", "新北", "桃園", "苗栗", "台中", "台南", "高雄"],
+      "links": [
+        {
+          "label": "新北",
+          "url": "https://drive.google.com/file/d/1E9SfQtQ13OrNKlyjqpsN6Zarf2Gyp9Q8/view?usp=drive_link",
+          "variant": "download"
+        },
+        {
+          "label": "桃園",
+          "url": "https://drive.google.com/file/d/1wWpkVYZozLazS_uxX2hsUImVXWF0Kce0/view?usp=drive_link",
+          "variant": "download"
+        },
+        {
+          "label": "台北",
+          "url": "https://drive.google.com/file/d/19WsaCTgX3vgNSKsEDwSHeugI6xmrC-bJ/view?usp=drive_link",
+          "variant": "download"
+        },
+        {
+          "label": "苗栗",
+          "url": "https://drive.google.com/file/d/1c3A3DCtvdW7IDuDEDX2TkWsPrbFTYWsd/view?usp=drive_link",
+          "variant": "download"
+        },
+        {
+          "label": "台中",
+          "url": "https://drive.google.com/file/d/1asTRyhRRnfPVh9flHikhyZ7TG2O8nixv/view?usp=drive_link",
+          "variant": "download"
+        },
+        {
+          "label": "台南",
+          "url": "https://drive.google.com/file/d/1w2QhhLqqojFGeIruE7q2TQfIgQAyIDLY/view?usp=drive_link",
+          "variant": "download"
+        },
+        {
+          "label": "高雄",
+          "url": "https://drive.google.com/file/d/1ZJ03ffyqZNOCyIGUOQH3oi_R-dkRxSKS/view?usp=drive_link",
+          "variant": "download"
+        }
+      ],
+      "note": "請務必依物件所在縣市挑選對應版本，不可跨縣市混用。",
+      "noteLevel": "danger",
+      "alsoIn": [
+        {
+          "tabId": "workflow",
+          "sectionId": "step-1",
+          "order": 5
+        }
+      ],
+      "active": true
+    },
+    {
+      "id": "ct-phase5-lease",
+      "tabId": "contracts",
+      "sectionId": "phase5-contracts",
+      "order": 2,
+      "type": "link",
+      "title": "五期租賃契約書空白範本與各都承租意願申請書",
+      "description": "五期正式租賃契約書空白範本與各縣市承租意願申請書資料夾。",
+      "tags": ["五期", "契約書", "下載"],
+      "links": [
+        {
+          "label": "五期租賃契約書空白範本",
+          "url": "https://drive.google.com/file/d/13vjmDRkOr6G7Xo7kNZf7HKphwFnpSwrM/view?usp=drive_link",
+          "variant": "download"
+        },
+        {
+          "label": "各都承租意願申請書",
+          "url": "https://drive.google.com/drive/folders/1WHHdvtb9wiNhBYSjQFHLhnbbqoLc0E9V?usp=drive_link",
+          "variant": "secondary"
+        }
+      ],
+      "active": true
+    },
+    {
+      "id": "ct-phase5-print-guarantor-rules",
+      "tabId": "contracts",
+      "sectionId": "phase5-contracts",
+      "order": 1,
+      "type": "notice",
+      "pinned": true,
+      "fullWidth": true,
+      "title": "五期附註書列印份數與各都保證人規定",
+      "tags": ["五期", "附註書", "保證人", "簽約", "必看", "台中", "桃園", "台南"],
+      "content": "・附註書及車位協議書：印三份（附註書請「雙面列印」）。\n・特殊約定事項（保證人＋保證人身分證正反面）：跟租約同份數——代租 4 份、轉租約 3 份。",
+      "note": "除了「台中」保證人可以出現在主契約書上，其他區域都不能，都要分開寫！\n「桃園、台南」不能有保證人，也不能公證保證人！",
+      "noteLevel": "danger",
+      "alsoIn": [
+        {
+          "tabId": "workflow",
+          "sectionId": "step-3",
+          "order": 8
+        }
+      ],
+      "active": true
+    },
+    {
+      "id": "ct-phase41-guide",
+      "tabId": "contracts",
+      "sectionId": "phase41-notes",
+      "order": 1,
+      "type": "link",
+      "title": "4.1 期附註書使用說明",
+      "description": "使用 4.1 期各版代租／包租附註書前請先閱讀填寫說明。",
+      "tags": ["4.1期", "四期", "附註書", "說明"],
+      "links": [
+        {
+          "label": "查看 4.1 期附註書說明",
+          "url": "https://drive.google.com/file/d/16F5mWdkXLDjj0lRFdi1Nqb2LdKYQRcgk/view?usp=drive_link",
+          "variant": "primary"
+        }
+      ],
+      "note": "期數提醒：4 期期數合約終止日為 116.9.29，4.1 期不影響（增辦四期）；注意 4 期 + 4.1 期是「共用三年期數」。",
+      "noteLevel": "danger",
+      "active": true
+    },
+    {
+      "id": "ct-phase41-proxy-notes",
+      "tabId": "contracts",
+      "sectionId": "phase41-notes",
+      "order": 2,
+      "type": "link",
+      "title": "4.1 期－代租附註書（新戶／神桌條款／現轉公證與不公證）",
+      "description": "適用 4.1 期代租案件，依新戶、神桌條款、現轉是否公證選用對應範本。",
+      "tags": ["4.1期", "代租", "附註書", "下載"],
+      "links": [
+        {
+          "label": "代租（新戶）",
+          "url": "https://reurl.cc/XA7VA0",
+          "variant": "download"
+        },
+        {
+          "label": "代租（新戶＋神桌條款）",
+          "url": "https://reurl.cc/3KvYK0",
+          "variant": "download"
+        },
+        {
+          "label": "代租（現轉・要公證）",
+          "url": "https://reurl.cc/W0l10e",
+          "variant": "secondary"
+        },
+        {
+          "label": "代租（現轉・不公證）",
+          "url": "https://reurl.cc/M3qNzv",
+          "variant": "secondary"
+        }
+      ],
+      "note": "只要修改綠色標記處，其他不要動！",
+      "noteLevel": "danger",
+      "active": true
+    },
+    {
+      "id": "ct-phase41-sublease-notes",
+      "tabId": "contracts",
+      "sectionId": "phase41-notes",
+      "order": 3,
+      "type": "link",
+      "title": "4.1 期－包租附註書（新戶／現轉）",
+      "description": "適用 4.1 期包租案件之新戶與現轉附註書範本。",
+      "tags": ["4.1期", "包租", "附註書", "下載"],
+      "links": [
+        {
+          "label": "包租（新戶）",
+          "url": "https://reurl.cc/9D2pnO",
+          "variant": "download"
+        },
+        {
+          "label": "包租（現轉）",
+          "url": "https://reurl.cc/VYk1W5",
+          "variant": "download"
+        }
+      ],
+      "note": "只要修改綠色標記處，其他不要動！",
+      "noteLevel": "danger",
+      "active": true
+    },
+    {
+      "id": "ct-under1yr-plan-change",
+      "tabId": "contracts",
+      "sectionId": "forms-auth",
+      "order": 1,
+      "type": "link",
+      "title": "不滿一年切結－社會住宅包租代管計畫變更切結書（#轉期數計畫）",
+      "description": "轉期數計畫案件不滿一年時使用之計畫變更切結書（直接下載 Word 檔列印用印）。",
+      "tags": ["切結書", "四期", "4.1期", "轉期數", "下載", "必看"],
+      "links": [
+        {
+          "label": "下載切結書 Word 檔 (.docx)",
+          "url": "./files/plan-change-affidavit.docx",
+          "variant": "download",
+          "downloadName": "不滿一年切結-社會住宅包租代管計畫變更切結書.docx"
+        }
+      ],
+      "note": "須至總部用印（行政時間：週一、二、三、五 09:00–18:00；週四 14:00–18:00）。\n4 期期數合約終止日為 116.9.29，4.1 期不影響（增辦四期）；⚠ 注意：4 期 + 4.1 期是「共用三年期數」。",
+      "noteLevel": "danger",
+      "active": true
+    },
+    {
+      "id": "ct-authorizations",
+      "tabId": "contracts",
+      "sectionId": "forms-auth",
+      "order": 2,
+      "type": "link",
+      "title": "五泰房屋授權書、印章授權書與申請戶籍謄本委託書",
+      "description": "包租屋主代理人授權、印章授權及代辦戶籍謄本委託書。",
+      "tags": ["授權書", "委託書", "下載"],
+      "links": [
+        {
+          "label": "五泰房屋授權書（包租代理人適用）",
+          "url": "https://drive.google.com/file/d/1W8WBMhyJjkUNs6Oro6A1UU1a6PMCtDrm/view?usp=drive_link",
+          "variant": "download"
+        },
+        {
+          "label": "印章授權書",
+          "url": "https://drive.google.com/drive/folders/1D-S79NbnA6jPMXdaJNfQi-Z1fPijh7p7?usp=sharing",
+          "variant": "download"
+        },
+        {
+          "label": "申請戶籍謄本委託書",
+          "url": "https://drive.google.com/file/d/1_50Y9vDVBxO-n1MaFm0g7y7r9zeWmurY/view?usp=sharing",
+          "variant": "secondary"
+        }
+      ],
+      "note": "印章授權書影本請放上香蕉附件（代租 → 租賃契約書、轉租 → 轉租約）。",
+      "noteLevel": "info",
+      "active": true
+    },
+    {
+      "id": "ct-lawyer-lai-docs",
+      "tabId": "contracts",
+      "sectionId": "forms-auth",
+      "order": 3,
+      "type": "link",
+      "title": "賴律師本人不到證明文件（週三、週六）",
+      "description": "週三、週六簽約／公證時，若本人無法到場須檢附之印鑑證明授權書與里長證明書。",
+      "tags": ["公證", "授權書", "下載"],
+      "links": [
+        {
+          "label": "印鑑證明授權書（三、六）",
+          "url": "https://drive.google.com/file/d/13RjP3llNWAeZNiBFKWIUrilNfIPOcGRF/view?usp=sharing",
+          "variant": "download"
+        },
+        {
+          "label": "里長證明書（三、六）",
+          "url": "https://drive.google.com/file/d/16AgC1g2823KH3mxoAN5s8-A9_KSoIZ-v/view?usp=sharing",
+          "variant": "download"
+        }
+      ],
+      "note": "適用週三、週六場次；本人不到授權書請蓋印鑑章，並檢附「六個月內」印鑑證明。",
+      "noteLevel": "info",
+      "active": true
+    },
+    {
+      "id": "ct-cohabitant-foreign-spouse",
+      "tabId": "contracts",
+      "sectionId": "forms-auth",
+      "order": 4,
+      "type": "link",
+      "title": "共住人分配租金協議書與外國人配偶切結書",
+      "description": "共同居住租金分配協議書，以及配偶為無戶籍外國人之切結書範本。",
+      "tags": ["協議書", "切結書", "租客用", "下載"],
+      "links": [
+        {
+          "label": "共住人分配租金協議書",
+          "url": "https://docs.google.com/document/d/1Nc0hY5EN9_Ud7EdOR1fVZUWLD1axSXxK/edit?usp=drive_link&ouid=112570733066489807784&rtpof=true&sd=true",
+          "variant": "download"
+        },
+        {
+          "label": "無戶籍外國人配偶切結書範本",
+          "url": "https://drive.google.com/file/d/1e0Id5iONU_rNFR4lrFGrMqMG5Ha-KJKK/view?usp=drive_link",
+          "variant": "secondary"
+        }
+      ],
+      "note": "外國人配偶切結書請依實際現實狀況修改後使用。",
+      "noteLevel": "info",
+      "active": true
+    },
+    {
+      "id": "ct-handover-form",
+      "tabId": "contracts",
+      "sectionId": "forms-auth",
+      "order": 5,
+      "type": "link",
+      "title": "點交單／點退單（Word 版／PDF 版）",
+      "description": "交屋點交與退租點退家具設備清點表，提供可編輯 Word 版與 PDF 版。",
+      "tags": ["點交", "簽約", "下載"],
+      "links": [
+        {
+          "label": "點交單 Word 版（可改名字）",
+          "url": "https://docs.google.com/document/d/15DH7xytA0RWBL6XE1GaJJwDwx8wlvUcb/edit?usp=sharing&ouid=100821175746734819497&rtpof=true&sd=true",
+          "variant": "download"
+        },
+        {
+          "label": "點交單 PDF 版",
+          "url": "https://drive.google.com/file/d/1A7eZXaTYT7E71QSh4SWLoG6cn7k8HuIy/view?usp=sharing",
+          "variant": "secondary"
+        }
+      ],
+      "active": true
+    },
+    {
+      "id": "gd-bananas",
+      "tabId": "guide",
+      "sectionId": "system-ops",
+      "order": 1,
+      "type": "link",
+      "title": "Bananas 香蕉系統（入口與全套教學）",
+      "description": "系統登入網址、教學影片、#1 取物編、2-1 影片與 #2/#3 代租包租 KEY-IN 教學。",
+      "tags": ["香蕉系統", "KEY-IN", "教學"],
+      "links": [
+        {
+          "label": "開啟 Bananas 系統",
+          "url": "https://jjj.bananas.com.tw/home",
+          "variant": "primary"
+        },
+        {
+          "label": "香蕉系統教學影片",
+          "url": "https://drive.google.com/file/d/1uaigtYNcKtk3NJgysPrsCIkzTtCmiNhz/view?usp=drive_link",
+          "variant": "secondary"
+        },
+        {
+          "label": "2-1 教學影片",
+          "url": "https://drive.google.com/file/d/1ulyRkNOtgfKwLsEKGGtmji2Ft93cy_Ey/view?usp=drive_link",
+          "variant": "secondary"
+        }
+      ],
+      "active": true
+    },
+    {
+      "id": "gd-bananas-template-matching",
+      "tabId": "guide",
+      "sectionId": "system-ops",
+      "order": 2,
+      "type": "link",
+      "title": "Bananas 使用模板建立媒合（製作契約與表單 10 步驟）",
+      "description": "1. 左上角選擇自己名字的組織\n2. 進入「社宅管理 → 案源列表」點選要媒合的地址\n3. 點右側「+ 建立新媒合」→「建立新媒合」\n4. 選擇類型：「包租包管」或「代租代管」\n5. 選擇「補助期數」（如第五期）與對應「文件模板」（如台中-五期）\n6. 填入媒合資訊並新增承租人資料（上傳身分證正反面、戶籍謄本，視需要新增代理人／保證人）\n7. 點選右下角「建立」\n8. 回到案源頁，點進剛建立的媒合紀錄\n9. 點選右上角「文件管理」\n10. 於「未使用文件」點各契約／表單的「編輯」，系統會自動帶出模板固定欄位與預設值，只需填選不固定資料即可",
+      "tags": ["香蕉系統", "五期", "KEY-IN", "教學", "下載"],
+      "links": [
+        {
+          "label": "下載完整圖解教學 PDF (1 MB)",
+          "url": "./files/guides/bananas-template-matching.pdf",
+          "variant": "download",
+          "downloadName": "Bananas社宅使用模板建立媒合.pdf"
+        }
+      ],
+      "active": true
+    },
+    {
+      "id": "gd-bananas-step1-landlord",
+      "tabId": "guide",
+      "sectionId": "system-ops",
+      "order": 3,
+      "type": "link",
+      "title": "Bananas #1 取物件編號－出租人資料建檔（44 頁精華＋PDF）",
+      "description": "1. 組織勾選「當區自己名字」＋「當區分公司（新北選五泰房屋仲介有限公司）」→ 套用已選。\n2. 建立案源：案源名稱填「姓名-地址」、備註填租金結構（如純租金25000管理費2500車位3000）；用 AI 偵測上傳「二類建物謄本（限 PDF）」並核對全部欄位。\n3. 新增出租人：上傳身分證正反面與存摺 AI 偵測（里鄰可刪），補填「出租人手機號碼」→ 建立。\n4. 複製媒合：點案源亂碼進入 → 建立媒合 → 複製媒合 → 選當區分公司 → 選「【五期】【縣市】合約套表/勿更動」與代租／包租。\n5. 表單 1：合約資訊填簽委託日、純租金、押金、收款人；補充附件上傳「委託書（限 PDF）」。\n6. 表單 2：現勘日填簽委託日、偵煙器選獨立型（桃園固定選「火警警報器」）；總樓層 11 樓以上選住宅大樓、10 樓以下(含)選華廈；機車車位與分管協議固定勾「否」；非自然死亡固定勾「否／確認無上列情事」；上傳 2-1 照片全部拉到最大。",
+      "tags": ["香蕉系統", "五期", "KEY-IN", "教學", "下載", "桃園", "新北"],
+      "links": [
+        {
+          "label": "下載完整 44 頁教學 PDF (3.1 MB)",
+          "url": "./files/guides/bananas-step1-landlord.pdf",
+          "variant": "download",
+          "downloadName": "Bananas系統教學-業務-#1取物件編號-出租人資料.pdf"
+        }
+      ],
+      "note": "・查詢案件物編歷程，請提供：屋主身分證、建號、地號。\n・易錯防呆：① 二類建物謄本與委託書皆「只能上傳 PDF」② 桃園警報器固定選「火警警報器」③ 無管理費時「是否有管理費」留白不選；有管理費時每坪金額＝總管理費÷建物坪數四捨五入。",
+      "noteLevel": "danger",
+      "active": true
+    },
+    {
+      "id": "gd-bananas-step2-proxy",
+      "tabId": "guide",
+      "sectionId": "system-ops",
+      "order": 4,
+      "type": "link",
+      "title": "Bananas #2 承租人資料－代租建檔（31 頁精華＋PDF）",
+      "description": "1. 編輯媒合：填租約開始／結束日、「是否進入經控表與清冊」固定勾「已加入」、備註填租金結構（純租金＋管理費＋車位）。\n2. 承租人建檔：AI 偵測身分證正反面與存摺（地址鄰里不用打）、補填手機號碼；若有出租人／承租人／保證人代理人或保證人，皆於「代理人或保證人資料」輸入並將電話填至手機號碼欄 → 更新。\n3. 表單 5（房客申請書）：申請日填「簽約日期」、填戶口名簿戶號、300 億狀態只選第一或第四項；家庭成員超過 2 位須先選「9 人」再依序輸入；懷胎未出生胎兒數無則填 0。\n4. 契約 3（租賃契約書）：基本資訊勾選代理人／保證人；合約資訊填純租金、繳租日、出租人帳戶、押金；有管理費或天然瓦斯才勾「承租人」負擔，其他欄位勿動；輸入簽約日 → 儲存。",
+      "tags": ["香蕉系統", "代租", "五期", "KEY-IN", "教學", "下載"],
+      "links": [
+        {
+          "label": "下載完整 31 頁代租教學 PDF (2.7 MB)",
+          "url": "./files/guides/bananas-step2-proxy-tenant.pdf",
+          "variant": "download",
+          "downloadName": "Bananas系統教學-業務-#2承租人資料-代租.pdf"
+        }
+      ],
+      "note": "代租必看防呆：① 是否同意提前終止「固定勾否」 ② 不公證事由「固定寫工作繁忙」 ③ 郵局分行名稱須填存摺封面完整郵局名 ④ 若使用非本人帳戶，須於表單 5「補充圖片」命名『指定人身分證及帳戶』並上傳提供者身分證正反面＋存摺封面。",
+      "noteLevel": "danger",
+      "active": true
+    },
+    {
+      "id": "gd-bananas-step3-sublease",
+      "tabId": "guide",
+      "sectionId": "system-ops",
+      "order": 5,
+      "type": "link",
+      "title": "Bananas #3 承租人資料－包租建檔（51 頁精華＋PDF）",
+      "description": "1. 複製包租媒合：選「期別＋包租包管」→ 編輯媒合，同時填入「包租約開始／結束日」與「轉租約開始／結束日」、經控表與清冊固定勾「已加入」、備註填租金結構。\n2. 承租人／表單 1、2、5：承租人、代理人／保證人與表單 5 KEY 法同代租；表單 1、2 KEY 法同 #1 取物件編號。\n3. 契約 4（社會住宅包租契約書）：填純租金、每月繳納日、收款人選「出租人」、押金月數填「貳」（純租金 2 個月）；若有管理費固定勾由「包租業」負擔並填金額；底部填「租管人員姓名與證書字號」、簽約日期同「轉租約公證日期」→ 儲存。\n4. 契約 5（社會住宅轉租契約書）：基本資訊僅於承租人有代理人或保證人時選取，其餘勿動 → 儲存。",
+      "tags": ["香蕉系統", "包租", "五期", "KEY-IN", "教學", "下載"],
+      "links": [
+        {
+          "label": "下載完整 51 頁包租教學 PDF (4.1 MB)",
+          "url": "./files/guides/bananas-step3-sublease-tenant.pdf",
+          "variant": "download",
+          "downloadName": "Bananas系統教學-業務-#3承租人資料-包租.pdf"
+        }
+      ],
+      "note": "包租必看防呆：① 契約 4 內其他未說明之紅框固定格式請勿作任何更動 ② 包租約簽約日須同轉租約公證日 ③ 新約起租日超過 25 號紙本順延次月 1 號（因送件時程需要時間）；轉租約起租／繳款日不限在 1、5、20 號任何日期皆可，公司固定 13、28 號匯款給屋主（如遇假日會提前繳租：26–10 號繳租者 13/14 號匯；11–25 號繳租者 28/29 號匯）。",
+      "noteLevel": "danger",
+      "active": true
+    },
+    {
+      "id": "gd-jiahe",
+      "tabId": "guide",
+      "sectionId": "system-ops",
+      "order": 6,
+      "type": "link",
+      "title": "社宅嘉禾系統（入口、續約手冊與 KEY-IN 影片）",
+      "description": "嘉禾系統登入、續約操作手冊與委託後嘉禾系統 KEY-IN 實作影片。",
+      "tags": ["嘉禾系統", "KEY-IN", "教學"],
+      "links": [
+        {
+          "label": "開啟社宅嘉禾系統",
+          "url": "https://attest.com.tw/Administrator/Login.aspx",
+          "variant": "primary"
+        },
+        {
+          "label": "嘉禾續約操作手冊",
+          "url": "https://drive.google.com/file/d/1iFpaIwbL1bQ-n84-9FGd9rKtqAzZ_Gx9/view?usp=drive_link",
+          "variant": "secondary"
+        },
+        {
+          "label": "委託後嘉禾 KEY-IN 影片",
+          "url": "https://drive.google.com/file/d/1wodp-SOOYO9W-4gkZO6OW7bc38ocr4lB/view?usp=sharing",
+          "variant": "secondary"
+        }
+      ],
+      "active": true
+    },
+    {
+      "id": "gd-table2-photos",
+      "tabId": "guide",
+      "sectionId": "photo-repair-sop",
+      "order": 1,
+      "type": "link",
+      "title": "2-1 教學範本 PDF（台北／新北／桃園／苗栗／台南／高雄）",
+      "description": "20260717 更新之各都通用 2-1 完整拍照教學範本 PDF（台中請直接看「11507 台中 2-1 照片規範」）。",
+      "tags": ["拍照SOP", "必看", "台北", "新北", "桃園", "苗栗", "台南", "高雄"],
+      "links": [
+        {
+          "label": "開啟 2-1 教學範本 PDF（六都通用）",
+          "url": "https://drive.google.com/file/d/1Cm2NpzkG30Gavto1zrh97urRFdauYlrx/view?usp=drive_link",
+          "variant": "primary"
+        }
+      ],
+      "active": true
+    },
+    {
+      "id": "gd-taichung-2-1-photos",
+      "tabId": "guide",
+      "sectionId": "photo-repair-sop",
+      "order": 2,
+      "type": "link",
+      "title": "11507 台中 2-1 照片規範（圖解＋專屬 PDF）",
+      "description": "【1150716 更新】\n・7/1 起租的案件，「門牌及大門」請放「門牌加物件大門」。\n・如果是「藝術門牌」，要加信箱照加路名。\n・如果都沒有完整路名和地址，一樣要申請臨時門牌；「出入口及樓梯間」要放社區大門。",
+      "tags": ["拍照SOP", "台中", "必看"],
+      "links": [
+        {
+          "label": "開啟台中 2-1 門牌／大門／樓梯間範本 PDF",
+          "url": "https://drive.google.com/file/d/1yFxEheI393HmyisB5X8Xs-Pc1ngV8HC5/view?usp=drive_link",
+          "variant": "secondary"
+        }
+      ],
+      "images": [
+        {
+          "src": "./media/photo-sop/taichung-2-1-spec.png",
+          "caption": "11507 台中 2-1 照片規範圖解（點擊放大）"
+        }
+      ],
+      "note": "台中版本之「門牌及大門、出入口及樓梯間」規範與其他縣市（台北、新北、桃園、苗栗、台南、高雄）不同；遇藝術門牌或無完整路名者，務必補拍信箱＋路名或申請臨時門牌！",
+      "noteLevel": "danger",
+      "active": true
+    },
+    {
+      "id": "gd-newtaipei-2-1-photos",
+      "tabId": "guide",
+      "sectionId": "photo-repair-sop",
+      "order": 3,
+      "type": "notice",
+      "title": "11507 新北 2-1 照片新規範（公寓／社區大門＋公會回覆）",
+      "tags": ["拍照SOP", "新北", "必看"],
+      "content": "1150701 新北 2-1 大門拍照最新標準，包含公寓版本、社區版本範例與詢問新北公會秘書之正式回覆（點擊縮圖可放大檢視）。",
+      "images": [
+        {
+          "src": "./media/photo-sop/newtaipei-apartment-door.jpg",
+          "caption": "1150701 新規範－公寓版本 2-1 大門"
+        },
+        {
+          "src": "./media/photo-sop/newtaipei-community-door.jpg",
+          "caption": "1150701 新規範－社區版本 2-1 大門"
+        },
+        {
+          "src": "./media/photo-sop/newtaipei-guild-reply.jpg",
+          "caption": "1150701 詢問新北公會秘書回覆"
+        }
+      ],
+      "active": true
+    },
+    {
+      "id": "gd-art-doorplate-renovation",
+      "tabId": "guide",
+      "sectionId": "photo-repair-sop",
+      "order": 4,
+      "type": "notice",
+      "title": "藝術門牌種類範例與裝修審查範例（260107）",
+      "tags": ["拍照SOP", "修繕"],
+      "content": "常見藝術門牌識別範例（遇藝術門牌須依各都規範補拍完整路名／信箱），以及裝修審查照片範例參考（點擊縮圖可放大檢視）。",
+      "images": [
+        {
+          "src": "./media/photo-sop/art-doorplate-1.jpg",
+          "caption": "11507 藝術門牌種類範例 (1)"
+        },
+        {
+          "src": "./media/photo-sop/art-doorplate-2.jpg",
+          "caption": "11507 藝術門牌種類範例 (2)"
+        },
+        {
+          "src": "./media/photo-sop/renovation-review-example.jpg",
+          "caption": "裝修審查範例 (260107)"
+        }
+      ],
+      "active": true
+    },
+    {
+      "id": "gd-fire-smoke-sop",
+      "tabId": "guide",
+      "sectionId": "photo-repair-sop",
+      "order": 5,
+      "type": "link",
+      "title": "滅火器、偵煙器放法、拍照 SOP 與消防認可機構",
+      "description": "滅火器與偵煙器修繕及 2-1 擺放規範、修繕申請拍照 SOP 與消防認可產品登錄機構。",
+      "tags": ["拍照SOP", "消防", "修繕", "必看"],
+      "links": [
+        {
+          "label": "滅火器偵煙器修繕及 2-1 放法",
+          "url": "https://drive.google.com/file/d/1gDEhV6ayVcjjWFEGCFeFzQlIz0VkOB2m/view?usp=sharing",
+          "variant": "primary"
+        },
+        {
+          "label": "滅火器修繕申請拍照 SOP",
+          "url": "https://drive.google.com/file/d/1VC_zOapg8BTtCWcZFi6e5ulpERQ3lGu-/view?usp=drive_link",
+          "variant": "secondary"
+        },
+        {
+          "label": "消防認可產品登錄機構管理",
+          "url": "https://drive.google.com/file/d/1hTWnwY8PHmztxrR0M1MtG-lfQ4fwwM6n/view?usp=drive_link",
+          "variant": "secondary"
+        }
+      ],
+      "active": true
+    },
+    {
+      "id": "gd-process-flowchart",
+      "tabId": "guide",
+      "sectionId": "basics-external",
+      "order": 1,
+      "type": "link",
+      "title": "社宅流程圖、作業流程、執行要點與社會住宅 QA",
+      "description": "新人必讀基礎須知：流程圖、五個節點、20250811 作業流程、0526 執行要點與社會住宅 QA。",
+      "tags": ["新人訓練", "流程圖", "Q&A"],
+      "links": [
+        {
+          "label": "社宅流程圖",
+          "url": "https://drive.google.com/file/d/1ojA4gKo51XgqdOfxKIB3SILus9lBhEHy/view?usp=drive_link",
+          "variant": "primary"
+        },
+        {
+          "label": "社宅流程圖（五個節點）",
+          "url": "https://drive.google.com/file/d/1UepYWRlqAau7KuwI7vtX_NUSAkqqsRgr/view?usp=drive_link",
+          "variant": "secondary"
+        },
+        {
+          "label": "社宅作業流程 20250811",
+          "url": "https://drive.google.com/file/d/12K7oMpUFJBgYDe9cpkobnAKer2up-ele/view?usp=drive_link",
+          "variant": "secondary"
+        },
+        {
+          "label": "社宅執行要點說明 0526",
+          "url": "https://drive.google.com/file/d/1Rv-_Dip9gSXPKdkToE7-ErzIhEJ8bBKB/view?usp=sharing",
+          "variant": "secondary"
+        },
+        {
+          "label": "社會住宅 QA",
+          "url": "https://docs.google.com/presentation/d/1O5CEkIc-lWGPCK8dfUj2riZPNPTijAlL/edit?usp=sharing&ouid=100821175746734819497&rtpof=true&sd=true",
+          "variant": "secondary"
+        }
+      ],
+      "active": true
+    },
+    {
+      "id": "gd-payout-schedule",
+      "tabId": "guide",
+      "sectionId": "basics-external",
+      "order": 2,
+      "type": "notice",
+      "title": "簽約日、起租日大原則與預計撥款日",
+      "tags": ["繳件", "撥款", "簽約", "必看"],
+      "content": "【每月繳件與簽約大原則（遇假日請提前繳件）】\n・上半期（起租 1～15 號）：繳件截止 10 號前｜最後簽約日 7 號（截止日前 3 天）\n・下半期（起租 16～30 號）：繳件截止 20 號前｜最後簽約日 17 號（截止日前 3 天）\n\n【送件月份 → 預計撥款日（+2 個月 20 號）】\n1月→3/20｜2月→4/20｜3月→5/20｜4月→6/20｜5月→7/20｜6月→8/20\n7月→9/20｜8月→10/20｜9月→11/20｜10月→12/20｜11月→1/20｜12月→2/20",
+      "images": [
+        {
+          "src": "./media/rules/signing-lease-start-rules.png",
+          "caption": "簽約日與起租日規範對照表（點擊放大）"
+        }
+      ],
+      "note": "超過公告繳件時間就不收件了！每月 20 號會公告次月各縣市實際收件截止日，請密切注意公告。",
+      "noteLevel": "danger",
+      "alsoIn": [
+        {
+          "tabId": "home",
+          "sectionId": "announcements",
+          "order": 4
+        }
+      ],
+      "active": true
+    },
+    {
+      "id": "gd-monthly-cutoff-dec",
+      "tabId": "home",
+      "sectionId": "announcements",
+      "order": 1,
+      "type": "notice",
+      "pinned": true,
+      "fullWidth": true,
+      "title": "12 月起租案件各縣市收件截止日",
+      "tags": ["繳件", "必看", "台北", "新北", "桃園", "台中", "台南", "高雄"],
+      "blocks": [
+        {
+          "heading": "台北・新北",
+          "badge": "送達拾羨簽約中心",
+          "lines": [
+            "12/1–12/15 起租：12/8 (二) 12:00 前",
+            "12/16–12/31 起租：12/17 (四) 12:00 前"
+          ]
+        },
+        {
+          "heading": "桃園",
+          "badge": "送達拾羨簽約中心",
+          "lines": [
+            "12/1–12/31 起租：12/18 (五) 12:00 前"
+          ]
+        },
+        {
+          "heading": "台中",
+          "badge": "送達五泰臺中總公司",
+          "lines": [
+            "12/1–12/15 起租：12/7 12:00 前",
+            "12/16–12/31 起租：12/14 12:00 前"
+          ]
+        },
+        {
+          "heading": "台南",
+          "badge": "送達五泰台南總公司",
+          "lines": [
+            "12/1–12/15 起租：12/7",
+            "12/16–12/31 起租：12/21"
+          ]
+        },
+        {
+          "heading": "高雄",
+          "badge": "送達五泰高雄總公司",
+          "lines": [
+            "12/1–12/10：12/6（第一階段不限起租日皆可送）",
+            "12/11–12/24：12/21",
+            "12/25–12/31：12/25（起租日 25 過後不收）"
+          ]
+        }
+      ],
+      "note": "超過公告時間即不收件！各縣市送達據點不同，寄件前請務必確認收件地址並預留郵寄時間。",
+      "noteLevel": "danger",
+      "alsoIn": [
+        {
+          "tabId": "guide",
+          "sectionId": "basics-external",
+          "order": 3
+        }
+      ],
+      "active": true
+    },
+    {
+      "id": "gd-external-files",
+      "tabId": "guide",
+      "sectionId": "basics-external",
+      "order": 3,
+      "type": "link",
+      "title": "二、外部文件區",
+      "description": "外部文件總雲端資料夾。",
+      "tags": ["外部文件", "雲端"],
+      "links": [
+        {
+          "label": "開啟外部文件區",
+          "url": "https://drive.google.com/drive/folders/15HxOq16p4ejsaShV83rxPeuO6ROTK-jy?usp=sharing",
+          "variant": "secondary"
+        }
+      ],
+      "active": true
+    },
+    {
+      "id": "mk-591-account",
+      "tabId": "marketing",
+      "sectionId": "copywriting-591",
+      "order": 1,
+      "type": "link",
+      "title": "營業處 591 帳號設立教學、廣告宣傳說明與廣告文宣區",
+      "description": "591 帳號開通步驟、營業處廣告宣傳規範與圖文宣傳素材雲端區。",
+      "tags": ["591", "行銷", "教學"],
+      "links": [
+        {
+          "label": "591 帳號設立教學",
+          "url": "https://drive.google.com/file/d/16BamwzZcnFmzZVRQYPatIiaF9Lz7v30D/view?usp=drive_link",
+          "variant": "primary"
+        },
+        {
+          "label": "營業處廣告宣傳說明",
+          "url": "https://docs.google.com/presentation/d/1hlxEvKt9bCBLe5nsy2Y-mng9qHslsmyY/edit?usp=drive_link&ouid=112570733066489807784&rtpof=true&sd=true",
+          "variant": "secondary"
+        },
+        {
+          "label": "開啟廣告文宣區",
+          "url": "https://drive.google.com/drive/folders/1Y9_rU2_jVsGaZspWSQwUoChp_3cEoiEn?usp=sharing",
+          "variant": "secondary"
+        }
+      ],
+      "active": true
+    },
+    {
+      "id": "mk-591-copywriting-docs",
+      "tabId": "marketing",
+      "sectionId": "copywriting-591",
+      "order": 2,
+      "type": "link",
+      "title": "591 三段式詢問後文案與 7 縣市 PO 文廣告文案",
+      "description": "租客詢問後回覆之三段式文案，以及台北、新北、桃園、苗栗、台中、台南、高雄專屬 591 PO 廣告文案。",
+      "tags": ["591", "文案", "台北", "新北", "桃園", "苗栗", "台中", "台南", "高雄"],
+      "links": [
+        {
+          "label": "三段式文案（租客詢問後）",
+          "url": "https://docs.google.com/spreadsheets/d/1al60RU3FpUECOPjsVZFCb7Zsk1ZvZkIlFn_aLkqWS28/edit?gid=1769835511#gid=1769835511",
+          "variant": "primary"
+        },
+        {
+          "label": "PO 文－台北",
+          "url": "https://docs.google.com/document/d/1kjQKcuIC-K-4BnAiPyTlrBT3bXpIFNFx/edit",
+          "variant": "secondary"
+        },
+        {
+          "label": "PO 文－新北",
+          "url": "https://docs.google.com/document/d/1FZ8PQlvthNDTs2nEwjeKNWgQeq_c82m-/edit?usp=drive_link&ouid=100821175746734819497&rtpof=true&sd=true",
+          "variant": "secondary"
+        },
+        {
+          "label": "PO 文－桃園",
+          "url": "https://docs.google.com/document/d/1FLhdHpyucPNhreTCFnymcResFNPKSogl/edit",
+          "variant": "secondary"
+        },
+        {
+          "label": "PO 文－苗栗",
+          "url": "https://docs.google.com/document/d/1SR3ILlvzkT-Kazqsp6OFH2sp5-1zMKYr/edit?usp=drive_link&ouid=112570733066489807784&rtpof=true&sd=true",
+          "variant": "secondary"
+        },
+        {
+          "label": "PO 文－台中",
+          "url": "https://docs.google.com/document/d/1HA94eFF8U9LS5YL79LIVFTDhB8qIY83G/edit?usp=sharing&ouid=100821175746734819497&rtpof=true&sd=true",
+          "variant": "secondary"
+        },
+        {
+          "label": "PO 文－台南",
+          "url": "https://docs.google.com/document/d/1WJfeeP1Q-YFMaVO_qoSaJw9gVQ409PVi/edit",
+          "variant": "secondary"
+        },
+        {
+          "label": "PO 文－高雄",
+          "url": "https://docs.google.com/document/d/1IhmLoKxXDWFojMsC3G7a70MVMDgdYedH/edit",
+          "variant": "secondary"
+        }
+      ],
+      "active": true
+    },
+    {
+      "id": "mk-tax-timing-rules",
+      "tabId": "marketing",
+      "sectionId": "tax-benefits",
+      "order": 1,
+      "type": "notice",
+      "title": "房屋稅與地價稅優惠起算時間說明",
+      "tags": ["稅務", "房東用", "開發", "必看"],
+      "content": "1. 房屋稅：租約生效當月起「按月計算」（優惠稅率 1.2%）\n・計算起點：成功媒合簽約並登錄於政府系統認定為社會住宅後，自租約生效當月起即可適用優惠稅率。\n・比例課徵：年中加入計畫者，該年度房屋稅單將按「一般稅率月數」與「優惠稅率月數」比例計課。\n\n2. 地價稅：以 9 月 22 日為界「按年計算」（優惠稅率 2‰）\n・當年適用：9 月 22 日以前成功加入計畫並由主管機關認定 → 當年一整年皆享優惠稅率。\n・次年適用：9 月 22 日以後才加入計畫 → 當年維持原稅率，須至次年度才開始計算優惠。",
+      "note": "開發屋主時請特別留意「9 月 22 日」地價稅基準日，協助屋主把握當年度地價稅優惠！",
+      "noteLevel": "info",
+      "active": true
+    },
+    {
+      "id": "mk-tax-filing-guide",
+      "tabId": "marketing",
+      "sectionId": "tax-benefits",
+      "order": 2,
+      "type": "link",
+      "title": "房屋稅單變更自用（線上申請）與所得申報報稅線上手冊",
+      "description": "協助屋主辦理房屋稅自用線上申請與綜合所得稅申報之線上手冊資料夾。",
+      "tags": ["稅務", "房東用", "手冊"],
+      "links": [
+        {
+          "label": "房屋稅單變更自用－線上申請",
+          "url": "https://drive.google.com/drive/folders/1uSexB_pR2UzP55BePm06F6fdQGlRvGuO?usp=drive_link",
+          "variant": "primary"
+        },
+        {
+          "label": "所得申報報稅線上手冊",
+          "url": "https://drive.google.com/drive/folders/12SdT6aDg4aLtV8zkDqkdUdZCQRdnU5Qj?usp=drive_link",
+          "variant": "download"
+        }
+      ],
+      "active": true
+    },
+    {
+      "id": "archived-old-calc-1141106",
+      "tabId": "workflow",
+      "sectionId": "step-2",
+      "order": 99,
+      "type": "link",
+      "title": "（舊版封存）申請人及其家庭成員動產不動產總額試算表 1141106",
+      "description": "原表備註「永鑫待移除＋整理」，已改由 1150731 版取代，設為 active: false 保留紀錄。",
+      "tags": ["封存範例"],
+      "links": [
+        {
+          "label": "舊版試算表",
+          "url": "https://docs.google.com/spreadsheets/d/1yL73hIQAcMDLaTrntigVytA0Jie5hDuG/edit?usp=drive_link&ouid=112570733066489807784&rtpof=true&sd=true",
+          "variant": "secondary"
+        }
+      ],
+      "active": false
+    }
+  ]
+}
