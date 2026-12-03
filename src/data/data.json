@@ -542,8 +542,8 @@
       "sectionId": "step-2",
       "order": 5,
       "type": "link",
-      "title": "財所清試算表（1150731版）與五期共住人條件",
-      "description": "六都申請人及家庭成員動產／不動產總額試算表（內含土地加總說明＋新北範例）與五期共住人說明。",
+      "title": "財所清試算表（1150731版）",
+      "description": "六都申請人及家庭成員動產／不動產總額試算表（內含土地加總說明＋新北試算範例）。",
       "tags": ["五期", "試算", "資格審查", "必看"],
       "links": [
         {
@@ -563,13 +563,56 @@
           "url": "./files/property-income/land-sum-guide.docx",
           "variant": "download",
           "downloadName": "財所清-土地-加總說明.docx"
-        },
-        {
-          "label": "共住人條件（五期開始）",
-          "url": "https://docs.google.com/document/d/1suEUD0JlbnJUn_S8hNGXMNIcTGvKZyhi/edit?usp=sharing&ouid=112570733066489807784&rtpof=true&sd=true",
-          "variant": "secondary"
         }
       ],
+      "active": true
+    },
+    {
+      "id": "wf-phase5-cohabitant-rules",
+      "tabId": "workflow",
+      "sectionId": "step-2",
+      "order": 6,
+      "type": "notice",
+      "fullWidth": true,
+      "title": "五期共住人條件與實務風險說明（§30）",
+      "tags": ["五期", "資格審查", "租客用", "必看"],
+      "blocks": [
+        {
+          "heading": "親等資格限制（§30）",
+          "badge": "非二等親內",
+          "lines": [
+            "共住人不可為「一等親或二等親」（不論血親或姻親，如父母子女、兄弟姊妹、公婆岳父母、兄嫂弟媳等皆不可）。",
+            "須為「三等親以上」（如舅舅、阿姨、堂／表兄弟姊妹）或「完全無親屬關係者」才符合共住條件。",
+            "租金須由申請人與共住者平均分攤，租約載明總額與各人負擔金額並分別簽章。"
+          ]
+        },
+        {
+          "heading": "辦理流程與文件",
+          "badge": "雙人皆須審查",
+          "lines": [
+            "兩位承租人都必須同時符合社會住宅承租資格，各別辦理身分資格審查。",
+            "兩位皆須申請「現戶全戶戶籍謄本（不能省略記事）」送財調。",
+            "須額外填寫「切結書－共住人分配租金協議書」（可於合約與表單下載專區下載）。"
+          ]
+        },
+        {
+          "heading": "實務風險與退租影響",
+          "badge": "務必事前說明",
+          "lines": [
+            "同進同出：只要其中一方退租，即須書面申請變更並「重新簽約」（未覓得新共住者前，其餘人須均攤租金，不得主張減免），且可能影響屋主當年度補助款項，務必對房東說明清楚。",
+            "合約簽立後，無法因承租人個人原因（如領不到租屋補助）而更換承租人，須請承租人自行確認租補資格。",
+            "實務建議：雙承租人盡量挑選財力與生活習慣良好的 A 級租客。"
+          ]
+        }
+      ],
+      "images": [
+        {
+          "src": "./media/rules/phase5-cohabitant-rules.jpg",
+          "caption": "五期共住人一／二等親血親與姻親對照表（點擊放大檢視）"
+        }
+      ],
+      "note": "共住人遷離重新簽約者，不再補助公證費；簽約前務必向房東與雙方承租人說明清楚「同進同出」與「無法因租補問題換人」規則。",
+      "noteLevel": "danger",
       "active": true
     },
     {
@@ -1056,9 +1099,16 @@
       "tags": ["租補", "切結書", "下載", "必看"],
       "links": [
         {
-          "label": "116 年度 300 億申請書",
-          "url": "https://drive.google.com/drive/folders/1L6QQxswuS97ka6WWpkVVEHwH--ByiWwO?usp=drive_link",
-          "variant": "download"
+          "label": "116 年度 300 億申請書 PDF (262 KB)",
+          "url": "./files/forms/116-300b-application-social-housing.pdf",
+          "variant": "download",
+          "downloadName": "116年度三百億元中央租金補貼申請書_社會住宅包租代管適用.pdf"
+        },
+        {
+          "label": "116 年度 300 億申請書 Word (.docx)",
+          "url": "./files/forms/116-300b-application-social-housing.docx",
+          "variant": "download",
+          "downloadName": "116年度三百億元中央租金補貼申請書_社會住宅包租代管適用.docx"
         },
         {
           "label": "300 億變更資訊切結書範本 PDF (634 KB)",
@@ -1351,8 +1401,8 @@
       "sectionId": "phase5-contracts",
       "order": 2,
       "type": "link",
-      "title": "五期租賃契約書空白範本與各都承租意願申請書",
-      "description": "國家住都中心第 5 期計畫（中央版）代管租賃契約書空白範本（1141001 版，共 9 頁；含附件四《出租人負責修繕項目及範圍確認書／點交證明文件》），另附各縣市承租意願申請書資料夾。",
+      "title": "五期租賃契約書空白範本（1141001版）",
+      "description": "國家住都中心第 5 期計畫（中央版）代管租賃契約書空白範本（1141001 版，共 9 頁；含附件四《出租人負責修繕項目及範圍確認書／點交證明文件》）。",
       "tags": ["五期", "契約書", "下載", "簽約"],
       "links": [
         {
@@ -1360,15 +1410,66 @@
           "url": "./files/forms/phase5-lease-contract-blank-1141001.pdf",
           "downloadName": "五期社會住宅租賃契約書空白範本(1141001版).pdf",
           "variant": "download"
-        },
-        {
-          "label": "各都承租意願申請書",
-          "url": "https://drive.google.com/drive/folders/1WHHdvtb9wiNhBYSjQFHLhnbbqoLc0E9V?usp=drive_link",
-          "variant": "secondary"
         }
       ],
       "note": "契約審閱期間至少 3 日；租期原則為 1 年，押金最高不得超過 2 個月租金。未經約明確認由承租人修繕之項目，皆由出租人負責修繕。",
       "noteLevel": "info",
+      "active": true
+    },
+    {
+      "id": "ct-phase5-intent-forms",
+      "tabId": "contracts",
+      "sectionId": "phase5-contracts",
+      "order": 3,
+      "type": "link",
+      "title": "五期各都房客承租意願及須知（7 縣市 PDF 直接下載）",
+      "description": "依承租物件所在縣市直接下載五期《房客承租意願及須知》PDF。",
+      "tags": ["五期", "租客用", "下載", "台北", "新北", "桃園", "苗栗", "台中", "台南", "高雄"],
+      "links": [
+        {
+          "label": "台北 PDF",
+          "url": "./files/forms/intent/intent-taipei.pdf",
+          "downloadName": "房客承租意願及須知(台北).pdf",
+          "variant": "download"
+        },
+        {
+          "label": "新北／桃園 PDF",
+          "url": "./files/forms/intent/intent-ntpc-taoyuan.pdf",
+          "downloadName": "房客承租意願及須知(新北桃園).pdf",
+          "variant": "download"
+        },
+        {
+          "label": "苗栗 PDF",
+          "url": "./files/forms/intent/intent-miaoli.pdf",
+          "downloadName": "房客承租意願及須知(苗栗).pdf",
+          "variant": "download"
+        },
+        {
+          "label": "台中 PDF",
+          "url": "./files/forms/intent/intent-taichung.pdf",
+          "downloadName": "房客承租意願及須知(台中).pdf",
+          "variant": "download"
+        },
+        {
+          "label": "台南 PDF",
+          "url": "./files/forms/intent/intent-tainan.pdf",
+          "downloadName": "房客承租意願及須知(台南).pdf",
+          "variant": "download"
+        },
+        {
+          "label": "高雄 PDF",
+          "url": "./files/forms/intent/intent-kaohsiung.pdf",
+          "downloadName": "房客承租意願及須知(高雄).pdf",
+          "variant": "download"
+        }
+      ],
+      "alsoIn": [
+        {
+          "tabId": "workflow",
+          "sectionId": "step-2",
+          "order": 7
+        }
+      ],
       "active": true
     },
     {
@@ -1511,9 +1612,16 @@
           "downloadName": "五泰房屋授權書.pdf"
         },
         {
-          "label": "印章授權書",
-          "url": "https://drive.google.com/drive/folders/1D-S79NbnA6jPMXdaJNfQi-Z1fPijh7p7?usp=sharing",
-          "variant": "download"
+          "label": "印章授權書 PDF (175 KB)",
+          "url": "./files/forms/seal-authorization-wutai.pdf",
+          "variant": "download",
+          "downloadName": "印章使用授權書(五泰).pdf"
+        },
+        {
+          "label": "印章授權書 Word (.docx)",
+          "url": "./files/forms/seal-authorization-wutai.docx",
+          "variant": "download",
+          "downloadName": "印章使用授權書(五泰).docx"
         },
         {
           "label": "申請戶籍謄本委託書",
@@ -1562,9 +1670,10 @@
       "tags": ["協議書", "切結書", "租客用", "下載"],
       "links": [
         {
-          "label": "共住人分配租金協議書",
-          "url": "https://docs.google.com/document/d/1Nc0hY5EN9_Ud7EdOR1fVZUWLD1axSXxK/edit?usp=drive_link&ouid=112570733066489807784&rtpof=true&sd=true",
-          "variant": "download"
+          "label": "共住人分配租金協議書（空白範本 .docx）",
+          "url": "./files/forms/cohabitant-rent-split-agreement.docx",
+          "variant": "download",
+          "downloadName": "共住人分配租金協議書(空白範本).docx"
         },
         {
           "label": "無戶籍外國人配偶切結書範本",
@@ -1587,16 +1696,20 @@
       "tags": ["點交", "簽約", "下載"],
       "links": [
         {
-          "label": "點交單 Word 版（可改名字）",
-          "url": "https://docs.google.com/document/d/15DH7xytA0RWBL6XE1GaJJwDwx8wlvUcb/edit?usp=sharing&ouid=100821175746734819497&rtpof=true&sd=true",
-          "variant": "download"
+          "label": "點交單 Word 版（可改名字 .docx）",
+          "url": "./files/forms/handover-checklist-editable.docx",
+          "variant": "download",
+          "downloadName": "交屋設備清單-點交單(點退單可改名字).docx"
         },
         {
-          "label": "點交單 PDF 版",
-          "url": "https://drive.google.com/file/d/1A7eZXaTYT7E71QSh4SWLoG6cn7k8HuIy/view?usp=sharing",
-          "variant": "secondary"
+          "label": "點交單 PDF 版 (346 KB)",
+          "url": "./files/forms/handover-checklist.pdf",
+          "variant": "download",
+          "downloadName": "交屋設備清單-點交單(點退單).pdf"
         }
       ],
+      "note": "點退時，須請承租人自行拍水錶、電錶及瓦斯錶，至水公司、電公司結清，瓦斯可電話分算即可；現狀點交建議拍照存證。",
+      "noteLevel": "info",
       "active": true
     },
     {
@@ -2149,23 +2262,13 @@
       "sectionId": "copywriting-591",
       "order": 2,
       "type": "link",
-      "title": "591 三段式詢問後文案與 7 縣市 PO 文廣告文案",
-      "description": "租客詢問後回覆之三段式文案，以及台北、新北、桃園、苗栗、台中、台南、高雄專屬 591 PO 廣告文案。",
-      "tags": ["591", "文案", "台北", "新北", "桃園", "苗栗", "台中", "台南", "高雄"],
+      "title": "各縣市 591 PO 文廣告文案（外部範本連結）",
+      "description": "台北、桃園、苗栗、台南、高雄專屬 591 PO 文廣告文案連結（新北／通用版已整合於下方一鍵複製卡片）。",
+      "tags": ["591", "文案", "台北", "桃園", "苗栗", "台南", "高雄"],
       "links": [
-        {
-          "label": "三段式文案（租客詢問後）",
-          "url": "https://docs.google.com/spreadsheets/d/1al60RU3FpUECOPjsVZFCb7Zsk1ZvZkIlFn_aLkqWS28/edit?gid=1769835511#gid=1769835511",
-          "variant": "primary"
-        },
         {
           "label": "PO 文－台北",
           "url": "https://docs.google.com/document/d/1kjQKcuIC-K-4BnAiPyTlrBT3bXpIFNFx/edit",
-          "variant": "secondary"
-        },
-        {
-          "label": "PO 文－新北",
-          "url": "https://docs.google.com/document/d/1FZ8PQlvthNDTs2nEwjeKNWgQeq_c82m-/edit?usp=drive_link&ouid=100821175746734819497&rtpof=true&sd=true",
           "variant": "secondary"
         },
         {
@@ -2179,11 +2282,6 @@
           "variant": "secondary"
         },
         {
-          "label": "PO 文－台中",
-          "url": "https://docs.google.com/document/d/1HA94eFF8U9LS5YL79LIVFTDhB8qIY83G/edit?usp=sharing&ouid=100821175746734819497&rtpof=true&sd=true",
-          "variant": "secondary"
-        },
-        {
           "label": "PO 文－台南",
           "url": "https://docs.google.com/document/d/1WJfeeP1Q-YFMaVO_qoSaJw9gVQ409PVi/edit",
           "variant": "secondary"
@@ -2194,6 +2292,47 @@
           "variant": "secondary"
         }
       ],
+      "active": true
+    },
+    {
+      "id": "mk-591-3step-reply-1",
+      "tabId": "marketing",
+      "sectionId": "copywriting-591",
+      "order": 5,
+      "type": "copy",
+      "title": "591 三段式文案 ①－租客詢問後回覆與資格確認表（一鍵複製）",
+      "description": "租客私訊詢問物件時回覆使用，複製後請替換 591 網址、VR 連結與自己的社宅資格確認表單連結。",
+      "tags": ["591", "文案", "租客用", "可複製"],
+      "copyLabel": "複製詢問後回覆文案",
+      "copyText": "您好~因看屋都須先和屋主約時間拿KEY，\n沒有辦法隨時就能看，需要提前和屋主約時間大概需要二至三天的時間，\n再麻煩您若有意願看屋的話可以先幫我填寫\n以下社宅資格確認表<服務人員-趙于瑩>\nhttps://forms.gle/i1TQhM41B4KK5CBRA\n填寫完通知我我在幫您安排看屋噢\n謝謝您^^\n\n\n🔔非常歡迎您來訊詢問社會住宅租屋案件🔔\n請您再次確認591的『屋況介紹』\n裡面有詳細說明\nhttps://rent.591.com.tw/18424807\n以下是房屋的VR-720\n請先點入觀看屋況\nhttps://www.qwhouse720.com/tour/582e0d52001425ff\n\n🔊若您覺得物件有符合您的需求且有承租意願\n請先填寫以下社宅資格確認表<服務人員-趙于瑩>\nhttps://forms.gle/i1TQhM41B4KK5CBRA\n\n現在社會住宅的租屋補助已回歸中央統籌處理\n以下是內政部營建署300億元中央擴大租金補貼的網址\n您可以看看方案內容並先行試算能不能申請補助\nhttps://pip.moi.gov.tw/V3/B/SCRB0102.aspx\n\n🌞作業流程：有意願承租-->填資格表(初審資格)-->安排看屋-->簽署承租同意書-->仲介回報屋主-->屋主決定出租-->支付訂金-->申請內政部文件-->拍照上傳-->符合資格-->安排簽約-->點交-->開心入住🌞\n\n⌛填寫完成請留言告知~⌛\n⌛填寫完成請留言告知~~⌛\n⌛填寫完成請留言告知~~~⌛\n⌛我會看過資格後跟您連絡看屋⌛",
+      "active": true
+    },
+    {
+      "id": "mk-591-3step-reply-2",
+      "tabId": "marketing",
+      "sectionId": "copywriting-591",
+      "order": 6,
+      "type": "copy",
+      "title": "591 三段式文案 ②－看屋通知與帶看須知（一鍵複製）",
+      "description": "安排團看／帶看前傳給租客之看屋通知，包含準時提醒、免服務費、承租意願書與 5,000 元訂金說明。",
+      "tags": ["591", "文案", "租客用", "可複製"],
+      "copyLabel": "複製看屋通知文案",
+      "copyText": "🔔看屋通知～～🔔\n\n時間：10月3日(週五) 19:00\n地址：三重區自強路二段２１巷１９號\n社區：公寓\n備註：我們會準時看屋,因為我在帶看準時到場的租客,逾時的話可能無法看屋,請您諒解,現場沒看到人時請務必撥電話與我聯絡\n聯絡人:趙小姐☎️0938622121\n\n🌸我們看屋都是準時看屋\n超過時間即無法帶看\n請務必準時勿遲到\n\n🌸此LINE帳號是沒有網路的\n平常外出時是沒辦法即時回覆訊息的\n若約好看屋\n現場沒看到人時請務必撥電話與我聯絡\n謝謝您\n五泰房屋趙小姐☎️0938622121\n\n🌸我們看屋都是統一時間看屋\n帶看時並非只有一組看屋\n會有其他租客一起看\n如果不喜歡和其他人一起看屋不勉強可以不用來看噢\n\n🌸我們在整個服務過程都不會收取任何費用\n也不收取收仲介服務費\n\n🌸如果您看屋後有承租意願的話\n我們會請您現場簽署承租意願同意書\n由您委託我跟屋主洽談出租\n\n🌸如果屋主同意出租\n我們會請您匯款5000元訂金\n來確保您的承租權利\n若您不同意支付訂金\n我會開放其他租客優先擁有承租權利\n您付訂金後\n您及屋主就不能反悔\n接下來就會請您申辦資料及安排簽約\n\n🌸訂金會在簽約當天退還\n\n🌞作業流程：有意願承租-->填資格表(初審資格)-->安排看屋-->簽署承租同意書-->仲介回報屋主-->屋主決定出租-->支付訂金-->申請內政部文件-->拍照上傳-->符合資格-->安排簽約-->點交-->開心入住🌞\n\n⌛請回覆是否可以配合時間來看屋，謝謝~~⌛\n⌛請回覆是否可以配合時間來看屋，謝謝~~⌛",
+      "active": true
+    },
+    {
+      "id": "mk-591-post-sample",
+      "tabId": "marketing",
+      "sectionId": "copywriting-591",
+      "order": 4,
+      "type": "copy",
+      "title": "591 上架物件 PO 文範本（新北／通用版・一鍵複製）",
+      "description": "標準 591 社會住宅上架文案範本（與新北 PO 文版結構相同，含諮詢方式、300 億租補說明、租金明細、租客身分條件、必備文件與經紀人／營業員標示）。",
+      "tags": ["591", "文案", "行銷", "新北", "可複製"],
+      "copyLabel": "複製 591 物件文案範本",
+      "copyText": "標題/案名:可租補⭐免服務費⭐好停車一樓⭐五泰趙S\n🔥免仲介服務費！🔥符合條件即享政府補助！\n【社會住宅/一般住宅/廠辦/店面   包租達人-五泰房屋 趙于瑩】\n~~~請先詳閱以下內容~~~\n🏠諮詢方式🏠\n請先用ID搜尋79791212搜尋加LINE，並截圖物件或打字上傳～～\n(請加LINE諮詢，因電話量較大，若未接電話，請見諒)\n⌛週日為固定休假日，無法接聽電話⌛\n⌛除週日外，可諮詢時間為10:00至晚上20:00 ⌛\n⌛請加LINE打字諮詢，因電話量很大，若未接電話或未及時回應，請見諒！⌛\n🏠租屋補貼🏠\n💖💖現在社會住宅的租屋補助已回歸中央統籌處理\n承租人得向內政部營建署申請「300億元中央擴大租金補貼方案」\n方案內容請上網查詢 (網頁蒐尋「300億元中央擴大租金補貼」)\n🈲神桌/祖先牌位🈲室內祭拜　🈲室內吸菸　🈲非法行為\n🈲寵物  🉑入戶籍　🉑報稅　🉑租屋補貼\n💖💖租金說明💖💖\n總租金費用是29000元\n包括\n房屋純租金23500元\n管理費2500元\n坡道平面車位費用3000元\n💖💖租客身分說明💖💖\n1.年滿十八歲之中華民國國民。\n2.申請人、配偶(含分戶配偶)、戶籍內直系親屬(含未成年子女)之財產及所得狀況應符合下列條件：\n(1)最近一年度家庭年收入平均每人每月不超過62,125元（115.06.11 新北標準）\n(2)在台北市、新北市、基隆市及桃園市無自有住宅\n(3)申請人及共住者及其配偶均無承租社宅或公宅且未同時享有其他住宅補貼。\n(4)上述其他縣市不動產總值不超過708萬元\n(5)總存款不超過471萬元\n💖💖必要申請文件💖💖\n1.承租人國民身分證正反面、健保卡正面及存摺封面拍照(影本)\n2.保證人國民身分證正反面拍照(影本)\n3.現戶全戶的戶籍謄本正本(必須完整記事，申請日期須為一個月內)—(戶政事務所)\n4.若有特殊境遇家庭證明函、身障手冊或中(低)收證明，須供證明文件。\n************五泰房屋仲介有限公司************\n不動產經紀人：邱德成（90）北縣字第000308號\n不動產營業員：趙于瑩（103）新北字第264855號\n******專業包租、代租管、清潔、裝潢修繕******\n———————招募社會住宅推廣顧問————————\n💖💖高獎金及被動式收入💖💖\n🌟歡迎二度就業、軍職退伍、應屆畢業生加入\n📞預約諮詢面試，用手機0938622121加LINE\n附近有便利商店、傳統市場、公園綠地、學校。",
+      "note": "文案中條件數值已更新為 115.06.11 新北最新標準；若 PO 其他縣市請替換對應數值（台北 72,604／992萬／756萬｜桃園 60,151／705萬／471萬｜台中 57,509／579萬／471萬｜台南・苗栗 54,303／578萬／331萬｜高雄 59,395／596萬／331萬），並替換個人姓名、LINE ID 與營業員證號。",
+      "noteLevel": "info",
       "active": true
     },
     {
