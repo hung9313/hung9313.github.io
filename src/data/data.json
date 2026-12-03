@@ -269,9 +269,10 @@
           "variant": "primary"
         },
         {
-          "label": "社宅委託流程",
-          "url": "https://drive.google.com/file/d/1juFU3Qya-atv6HDvBYiIL3zDnk7yu_ay/view?usp=drive_link",
-          "variant": "secondary"
+          "label": "社宅委託流程與填寫示範 PDF (2.6 MB)",
+          "url": "./files/guides/entrustment-signing-guide.pdf",
+          "variant": "download",
+          "downloadName": "社宅委託流程與填寫示範.pdf"
         },
         {
           "label": "使用用途查詢說明範例",
@@ -279,6 +280,8 @@
           "variant": "secondary"
         }
       ],
+      "note": "【委託書簽署防退件重點】\n・合約內容皆不可塗改，有塗改須重寫。\n・代理人簽名：先寫所有權人名字，再寫代理人名字＋「代」（例：林X彤 林X德 代）；立契約書人上方填所有權人資料、代理人處填代理人資料。\n・屋主必備 3 份清晰照片：① 全部所有權人身分證正反面 ② 所有權人「活期儲蓄」帳戶存摺封面（證券／救助／外幣戶不行）③ 房屋稅單（新購／剛過戶附契稅繳款單），須清楚可見最新房屋現值。",
+      "noteLevel": "danger",
       "active": true
     },
     {
@@ -1865,16 +1868,19 @@
       "sectionId": "photo-repair-sop",
       "order": 1,
       "type": "link",
-      "title": "2-1 教學範本 PDF（台北／新北／桃園／苗栗／台南／高雄）",
-      "description": "20260717 更新之各都通用 2-1 完整拍照教學範本 PDF（台中請直接看「11507 台中 2-1 照片規範」）。",
+      "title": "2-1 教學範本 PDF（20260717 更新｜北／新北／桃／苗／南／高）",
+      "description": "2026/07/17 更新之 2-1 六大項完整拍照教學範本（17 頁圖解：門牌大門、衛浴、出入口樓梯間、滅火器、獨立偵煙器、熱水器；台中請看「11507 台中 2-1 照片規範」）。",
       "tags": ["拍照SOP", "必看", "台北", "新北", "桃園", "苗栗", "台南", "高雄"],
       "links": [
         {
-          "label": "開啟 2-1 教學範本 PDF（六都通用）",
-          "url": "https://drive.google.com/file/d/1Cm2NpzkG30Gavto1zrh97urRFdauYlrx/view?usp=drive_link",
-          "variant": "primary"
+          "label": "下載 2-1 教學範本 PDF (20260717更新・5.9 MB)",
+          "url": "./files/guides/form2-1-photo-guide-20260717.pdf",
+          "variant": "download",
+          "downloadName": "2-1教學範本(20260717更新).pdf"
         }
       ],
+      "note": "※此為台北、新北、桃園、苗栗、台南、高雄版本（台中版本之門牌及大門、出入口及樓梯間與他都不同，請看下一張台中規範卡）。\n【2026/07/17 審查重點】① 大門統一拍「住家大門」（由外而內），門牌優先順序：戶政門牌 → 臨時門牌 → 藝術門牌＋信箱照 ② 出入口樓梯間由內而外呈現暢通動線 ③ 滅火器須黑筆於紅色瓶身書寫完整地址（不可貼紙、可免寫縣市）並附 3 張照（環境＋合格標、地址、製造年月／效期 3 年）④ 獨立偵煙器須見「消」標並附背景＋近照（距冷氣出風口 ≥ 1.5m）⑤ 室內強排熱水器須拍到排氣管往外排放。",
+      "noteLevel": "info",
       "active": true
     },
     {
@@ -1882,17 +1888,10 @@
       "tabId": "guide",
       "sectionId": "photo-repair-sop",
       "order": 2,
-      "type": "link",
-      "title": "11507 台中 2-1 照片規範（圖解＋專屬 PDF）",
-      "description": "【1150716 更新】\n・7/1 起租的案件，「門牌及大門」請放「門牌加物件大門」。\n・如果是「藝術門牌」，要加信箱照加路名。\n・如果都沒有完整路名和地址，一樣要申請臨時門牌；「出入口及樓梯間」要放社區大門。",
+      "type": "notice",
+      "title": "11507 台中 2-1 照片規範（圖解｜範本 PDF 待補）",
+      "content": "【1150716 更新】\n・7/1 起租的案件，「門牌及大門」請放「門牌加物件大門」。\n・如果是「藝術門牌」，要加信箱照加路名。\n・如果都沒有完整路名和地址，一樣要申請臨時門牌；「出入口及樓梯間」要放社區大門。\n\n※ 台中 2-1「門牌及大門、出入口及樓梯間」專屬範本 PDF：待補（請先依下方圖解執行）。",
       "tags": ["拍照SOP", "台中", "必看"],
-      "links": [
-        {
-          "label": "開啟台中 2-1 門牌／大門／樓梯間範本 PDF",
-          "url": "https://drive.google.com/file/d/1yFxEheI393HmyisB5X8Xs-Pc1ngV8HC5/view?usp=drive_link",
-          "variant": "secondary"
-        }
-      ],
       "images": [
         {
           "src": "./media/photo-sop/taichung-2-1-spec.png",
@@ -1964,9 +1963,10 @@
       "tags": ["拍照SOP", "消防", "修繕", "必看"],
       "links": [
         {
-          "label": "滅火器偵煙器修繕及 2-1 放法",
-          "url": "https://drive.google.com/file/d/1gDEhV6ayVcjjWFEGCFeFzQlIz0VkOB2m/view?usp=sharing",
-          "variant": "primary"
+          "label": "滅火器偵煙器修繕及 2-1 放法 PDF (784 KB)",
+          "url": "./files/guides/fire-safety-repair-and-2-1-guide.pdf",
+          "variant": "download",
+          "downloadName": "滅火器偵煙器修繕方式及2-1放法.pdf"
         },
         {
           "label": "滅火器修繕申請拍照 SOP",
@@ -1979,6 +1979,8 @@
           "variant": "secondary"
         }
       ],
+      "note": "【嘉禾系統滅火器／偵煙器修繕與 2-1 放法速查】\n・滅火器修繕（$1,000）：選「租約起始日前後兩個月內新添購屋內『滅火器』」→ 修繕前1 放空位照、修繕中1 放製造年月近照、修繕中2 放製造年月特寫、修繕後1 放放置後照 → 原因填「新購滅火器」＋發票。\n・偵煙器修繕（$500）：選「租約起始日前後兩個月內新添購『住宅用火災警報器』」→ 修繕前1 空位照、修繕後1 放置後照 → 原因填「新購偵煙器」＋發票。\n・2-1 放法：製造日期務必填寫正確；滅火器遠照放遠照、近照放清楚可見「製造年月」近照；偵煙器遠照放清楚可見偵煙器樣子的近照。",
+      "noteLevel": "info",
       "active": true
     },
     {
