@@ -667,21 +667,30 @@
       "sectionId": "step-3",
       "order": 4,
       "type": "link",
-      "title": "簽約流程 SOP 檢核表與承租人親筆簽名文件",
-      "description": "簽約前中後流程檢核表與承租人親筆簽名示範文件。",
-      "tags": ["簽約", "SOP", "必看"],
+      "title": "簽約流程 SOP 檢核表（15 步驟）與親筆簽名示範",
+      "description": "【簽約前 1～11】① 有人未到備印鑑證明（用途：簽立租約）＋告知律師行政 ② 系統補齊三方證件／稅單／戶謄／同質性綠勾勾 ③ 送出做合約表單 ④ 建 LINE 群「先拉于瑩與公證律師，簽完約再拉房東房客」⑤ 群組上傳證件／稅單／租契／一類謄本 ⑥ 印附註書 3 張、保證人 4 張、車位協議 3 張 ⑦～⑧ 印 300 億試算 2 張＋曾領過者印紀錄 ⑨～⑪ 依他處／同址租補或轉廠備齊切結書與舊租約。\n【五泰給檔後 12～15】⑫ 傳電子檔雙方審閱 ⑬ 傳簽約文案 ⑭ 列印用印帶至現場 ⑮ 簽完拍租契 P1-P8 與「表五 P7-P8（不管有無租補皆必傳）」完成 300 億補件並截圖存群組記事本。",
+      "tags": ["簽約", "SOP", "下載", "必看"],
       "links": [
         {
-          "label": "簽約流程 SOP 檢核表",
-          "url": "https://docs.google.com/spreadsheets/d/1w2Hh_THo8OSOFnkRD15eAGC_qzeuedlawS56bpdUT3g/edit?gid=0#gid=0",
-          "variant": "primary"
+          "label": "下載簽約 SOP 檢核表 (.docx)",
+          "url": "./files/signing-sop-checklist.docx",
+          "variant": "download",
+          "downloadName": "簽約流程SOP檢核表.docx"
         },
         {
-          "label": "承租人親筆簽名文件",
-          "url": "https://drive.google.com/file/d/1hf2cyOe-F4itDdjn7cMlo3pISKkAwFnu/view?usp=sharing",
+          "label": "承租人親筆簽名示範 PDF (1.7 MB)",
+          "url": "./files/guides/tenant-signature-demo.pdf",
+          "variant": "download",
+          "downloadName": "承租人簽名示範.pdf"
+        },
+        {
+          "label": "保證人未到契約書示範範本",
+          "url": "https://drive.google.com/file/d/1d5sEB4UqNHkJC8eU5LNGZksa8kwUabZ4/view?usp=sharing",
           "variant": "secondary"
         }
       ],
+      "note": "・承租人必親簽 4 處：① 表單 5 第 7 頁「申請人簽名或蓋章」 ② 表單 5 第 8 頁切結事項兩處 ③ 300 億試算第 1 頁 ④ 300 億試算結果頁。\n・不管有沒有申請過租屋補助，補件時皆須多上傳「表五第 7、8 頁」！",
+      "noteLevel": "info",
       "active": true
     },
     {
@@ -775,16 +784,63 @@
       "sectionId": "step-3",
       "order": 4,
       "type": "link",
-      "title": "簽約通知表（排程登記）",
-      "description": "安排總部或現場簽約時，請於此試算表登記簽約通知。",
-      "tags": ["簽約", "表單"],
+      "title": "簽約通知文案範本（含估價費流程與律師合約解說影片）",
+      "description": "承租人、出租人與續約簽約通知 Excel 原檔下載（內含紅／黃標記修改處），下方另提供三版一鍵複製純文字。",
+      "tags": ["簽約", "文案", "下載"],
       "links": [
         {
-          "label": "開啟簽約通知試算表",
-          "url": "https://docs.google.com/spreadsheets/d/12Ky0c_vqfeiZUEuMuFPOEIBvVQobzGmCncp6LRyHdH4/edit?gid=1769835511#gid=1769835511",
-          "variant": "primary"
+          "label": "下載簽約通知範本 (.xlsx)",
+          "url": "./files/forms/signing-notice-templates.xlsx",
+          "variant": "download",
+          "downloadName": "簽約通知文案範本.xlsx"
+        },
+        {
+          "label": "公證律師合約解說影片",
+          "url": "https://drive.google.com/file/d/1BxEHfXVyLdEDtPlZjT8JLv0sAE1NXh2I/view?usp=drivesdk",
+          "variant": "secondary"
         }
       ],
+      "note": "★估價流程☆：若有需要估價，請於簽約通知時提醒出租人簽約當天帶 300 元估價費；行政製作合約時會直接協助送估價，屋主只需於簽約當天繳付估價費即可。",
+      "noteLevel": "info",
+      "active": true
+    },
+    {
+      "id": "wf-signing-notice-tenant",
+      "tabId": "workflow",
+      "sectionId": "step-3",
+      "order": 4,
+      "type": "copy",
+      "title": "簽約通知文案－承租人版（一鍵複製）",
+      "description": "複製後僅需修改時間、租金押金金額、印章費與車位說明即可傳給承租人。",
+      "tags": ["簽約", "文案", "租客用", "可複製"],
+      "copyLabel": "複製承租人簽約通知",
+      "copyText": "簽約通知\n\n時間：__月__日(__) 上／下午 __:__\n地點：新北市五股區新五路三段141號一樓(五泰房屋)\n（若要開車前來，路邊及對面有停車格，附近有付費停車場，因車位有限，請儘早前來；騎車請勿停放住商不動產門口騎樓下，警察會拍照開單）\n\n合約內容攸關您的權益，請務必詳細審閱內容，如有問題請盡快通知我修正。\n簽約當天流程皆已排定，如因故當天要修正，唯恐影響當日簽約秩序，導致為您安排的簽約順序因而延宕，恐須先等待其他組簽約完成，我們將被移至最後一組簽約。\n\n請承租人及保證人帶著身分證(正本)及承租人本人、配偶戶籍謄本現戶全戶不能省略記事親自到場簽約\n並請帶一租二押現金來給屋主，押金加租金共 $_____ 元\n律師確認有繳付一租二押後會進行公證簽約\n\n簽約時需繳交以下文件：\n(1) 承租人本人、配偶戶籍謄本(現戶全戶)(不能省略記事)(正本)\n(2) 補助證明(影本)(無補助證明則不需提供)\n我會幫承租人及保證人刻印章，每個50元，共100元。\n\n拿到檔案後：\n附件是合約及附註書，請詳實確認個人資料及承租條件是否正確？\n由於合約書是內政部制式合約，除了屋主、租客及房屋資料可變動外，其他內容都不能增刪。\n基於律師公證簽約時效考量，內政部指定公證律師已錄製社會住宅制式合約的解說，請務必看完以下視頻：\nhttps://drive.google.com/file/d/1BxEHfXVyLdEDtPlZjT8JLv0sAE1NXh2I/view?usp=drivesdk\n\n倘若您對合約書、附註書內容或合約解說有疑問，請立即提出，我再向您說明。\n請盡快幫我確認合約有沒有問題，沒有問題的話我就要請秘書印出合約書了噢，感謝您！\n\n另外因為目前內政部社會住宅的合約書上面是沒有車位的欄位，所以車位的租金及車位編號會放在附註書的檔案裡，往後租金就是 $_____ 元（含車位管理費）一個月。\n\n簽約完成以後我們會協助送新的合約書給營建署300億元小組，送件以後是由營建署300億元專案小組接手審核。\n三百億進度查詢上方有您的服務專員電話，請您務必主動電話聯絡您的服務專員，確認您的資料完整、營建署有收到新合約書及文件，並請留意您的手機簡訊；若有需要補正資料，營建署會以電話、簡訊或公文通知您。\n\n由於事關您自己的權益，建議您在新合約起租後一個月確認是否有收到補助；若沒有，請打電話到營建署詢問進度，請在第1.5個月及第2個月再次確認。若逾3個月未收到補助或未能補件給營建署，您將喪失補貼資格，也無法再回溯到合約起租日給予補貼，必須重新申請。\n\n300億元小組聯絡電話：\n新北市住宅補貼諮詢專線：02-89798800\n營建署網站查詢進度（輸入身分證及健保卡卡號即可找到承辦人員電話）：\nhttps://has.nlma.gov.tw/house300e/\n\n300億元租屋補貼是政府審核及撥款給租客，五泰房屋是送件單位，政府不會主動通知我們租屋補貼的進度或核駁與否，由於事關您的租屋補貼權益，請務必自行確認及處理，謝謝囉！",
+      "active": true
+    },
+    {
+      "id": "wf-signing-notice-landlord",
+      "tabId": "workflow",
+      "sectionId": "step-3",
+      "order": 4,
+      "type": "copy",
+      "title": "簽約通知文案－出租人版（一鍵複製）",
+      "description": "複製後僅需修改時間、消防／公證／估價費與一租二押金額即可傳給屋主。",
+      "tags": ["簽約", "文案", "可複製"],
+      "copyLabel": "複製出租人簽約通知",
+      "copyText": "簽約通知\n\n時間：__月__日(__) 上／下午 __:__\n地點：新北市五股區新五路三段141號一樓(五泰房屋)\n（若要開車前來，路邊及對面有停車格，附近有付費停車場，因車位有限，請儘早前來；騎車請勿停放住商不動產門口騎樓下，警察會拍照開單）\n\n合約內容攸關您的權益，請務必詳細審閱內容，如有問題請盡快通知我修正。\n簽約當天流程皆已排定，如因故當天要修正，唯恐影響當日簽約秩序，導致為您安排的簽約順序因而延宕，恐須先等待其他組簽約完成，我們將被移至最後一組簽約。\n\n簽約時請房屋所有權人帶著身分證(正本)前來簽約。\n在簽約後會收取消防設備費用 $____ 元、印章 50 元、公證費 4,500 元，總共 $____ 元。\n承租人簽約當天會給付一租二押的金額給您：\n租金 $_____ + 扣掉管理費車位後的押金 $_____ × 2 = $_____，共 $_____ 元。\n\n公證簽約會由律師確認身分後進行簽約，公證費(4,500元)會請屋主先墊付給律師，我們再向內政部申請公證費補助4,500元。\n\n依照消防法及租賃專法規定，社會住宅房屋內必須要有滅火器及偵煙器，以降低房屋的損失風險、確保房屋及租客的安全。我們公司有統一大量採購上述消防設備（滅火器每支1,000元、偵煙器每個500元），目前房屋內缺少＿＿＿＿，接著公司會向內政部申請修繕補助，費用會撥付到您的金融帳戶。\n另外，若是房屋租金有超過政府評定金額，我們會請估價師依您的租金進行估價作業，估價費用是300元（以合約計算為主）。\n\n拿到檔案後：\n附件是合約及附註書，請詳實確認個人資料及承租條件是否正確？\n由於合約書是內政部制式合約，除了屋主、租客及房屋資料可變動外，其他內容都不能增刪。\n基於律師公證簽約時效考量，內政部指定公證律師已錄製社會住宅制式合約的解說，請務必看完以下視頻：\nhttps://drive.google.com/file/d/1BxEHfXVyLdEDtPlZjT8JLv0sAE1NXh2I/view?usp=drivesdk\n\n倘若您對合約書、附註書內容或合約解說有疑問，請立即提出，我再向您說明。\n謝謝愛心屋主！請盡快幫我確認合約有沒有問題，沒有問題的話我就要請秘書印出合約書了噢，感謝您！\n\n另外因為目前內政部社會住宅的合約書上面是沒有車位的欄位，所以車位的租金及車位編號會放在附註書的檔案裡，往後租金就是 $_____ 元（含車位管理費）一個月。",
+      "active": true
+    },
+    {
+      "id": "wf-signing-notice-renewal",
+      "tabId": "workflow",
+      "sectionId": "step-3",
+      "order": 4,
+      "type": "copy",
+      "title": "簽約通知文案－續約版（一鍵複製）",
+      "description": "續約簽約通知標準文案，複製後修改日期時間與公證／估價費即可。",
+      "tags": ["簽約", "續約", "文案", "可複製"],
+      "copyLabel": "複製續約簽約通知",
+      "copyText": "續約簽約通知\n\n時間：__月__日(__) 上／下午 __:__\n地點：新北市五股區新五路三段141號一樓(五泰房屋)\n※若要開車前來，對面有付費停車場，因車位有限，請儘早前來\n※若騎車前來，請勿將機車停放在住商不動產門口騎樓下，警察會來拍照開單\n\n#請出租人、承租人、保證人帶著身分證(正本)親自到場簽約\n請所有權人帶4,500元公證費及估價費300元，屆時會再幫忙申請公證費補助4,500元。\n\n請承租人提交內政部送審資料(正本文件)：\n(1) 戶籍謄本(現戶全戶)(不能省略記事)(正本)－效期要一個月內的文件\n(2) 若有以下身分，請提供資料：中（低）收入戶、身心障礙手冊、特殊境遇家庭證明函(正本)\n\n內政部指定公證律師已錄製社會住宅制式合約的解說，請務必看完以下視頻：\nhttps://drive.google.com/file/d/1BxEHfXVyLdEDtPlZjT8JLv0sAE1NXh2I/view?usp=drivesdk\n\n倘若您對合約解說有疑問，請立即提出，我再向您說明，麻煩您了！\n另外因為目前內政部社會住宅的合約書上面是沒有車位的欄位，所以車位的租金及車位編號會放在附註書的檔案裡。",
       "active": true
     },
     {
@@ -823,10 +879,39 @@
       "type": "notice",
       "pinned": true,
       "fullWidth": true,
-      "title": "簽約前後關鍵時程與送件必備清單（流程表重點）",
+      "title": "簽約前後關鍵時程、當天必帶文件與送件清單",
       "tags": ["簽約", "繳件", "必看"],
-      "content": "1. 約簽約時間：確認資料完整後與雙方約簽約時間，須提前「至少一週」。\n2. 通知五泰產製合約：須於簽約日前「至少一週」通知五泰產製合約。\n3. 簽約當天必辦：須拍完整合約書及切結書，至三百億網站幫租客完成三百億租金申請，並將截圖上傳至嘉禾系統契約書 PDF 裡。\n4. 簽完送回五泰：須於「三天內」將案件所有資料送回五泰，含表 5 第七頁、第八頁、承租人三百億試算簽名完整、戶籍謄本正本。",
-      "note": "切記：通知產製合約須提前至少一週、簽完三天內正本送回五泰，缺表 5 第七／八頁或戶籍謄本正本將無法順利送件。",
+      "blocks": [
+        {
+          "heading": "簽約前後關鍵時程",
+          "badge": "務必遵守",
+          "lines": [
+            "提前至少一週：確認資料完整後約簽約時間，並通知五泰產製合約（五泰最慢於簽約前 3 天提供 PDF 審閱；提供後無法於簽約當下更改）。",
+            "簽約當天必辦：拍完整用印合約書及切結書，至三百億網站完成申請並將截圖上傳系統。",
+            "簽完三天內送回：正本資料全數送回五泰（含表 5 第七／八頁、300 億試算親簽、戶謄正本）。"
+          ]
+        },
+        {
+          "heading": "簽約當天必帶 6 項文件",
+          "badge": "用迴紋針夾・勿用釘書機",
+          "lines": [
+            "1. 合約完整用印正本（請用迴紋針夾，切勿用釘書機）",
+            "2. 三百億試算 2 張＋300 億租補紀錄 1 張",
+            "3. 附註書 3 張；曾申請過租補須帶切結書 3 張",
+            "4. 有人未到場：印鑑證明正本 1 份＋影本 1 份＋授權書 2 份（用途寫「簽立租約」）"
+          ]
+        },
+        {
+          "heading": "至他處民間公證人簽約注意",
+          "badge": "非五股總部場次",
+          "lines": [
+            "1. 先確認該公證人所需授權書、公司登記事項卡與負責人資料。",
+            "2. 第一次至五泰以外公證須與于瑩約時間（第一次五泰必須派人陪同）。",
+            "3. 公證前須先至五泰完成合約列印與用印，公證後 3 日內送回正本。"
+          ]
+        }
+      ],
+      "note": "切記：通知產製合約須提前至少一週、簽完三天內正本送回五泰，合約紙本請用迴紋針夾勿用釘書機！",
       "noteLevel": "danger",
       "active": true
     },
@@ -837,7 +922,7 @@
       "order": 1,
       "type": "link",
       "title": "300 億試算、列印範本與申請資格",
-      "description": "線上試算 300 億租金補貼金額、送件列印範本與最新申請資格表。",
+      "description": "線上試算 300 億租金補貼金額、送件列印範本（可直接點擊下圖放大檢視）與最新申請資格表。",
       "tags": ["租補", "試算", "租客用"],
       "links": [
         {
@@ -846,17 +931,18 @@
           "variant": "primary"
         },
         {
-          "label": "300 億試算列印範本",
-          "url": "https://drive.google.com/file/d/1mWhZQkMkzVQYcdjitzmrnknT52aRKnsN/view?usp=sharing",
-          "variant": "secondary"
-        },
-        {
           "label": "300 億租屋補助申請資格",
           "url": "https://drive.google.com/file/d/1VrVyJpWqvxw5yMzdMeLk8mD7ZUKZJkMV/view?usp=sharing",
           "variant": "secondary"
         }
       ],
-      "note": "列印試算範本時，請設定「列印縮放比例 70%」。",
+      "images": [
+        {
+          "src": "./media/rules/300b-calc-print-example.jpg",
+          "caption": "300 億試算列印範本（紙張 A4、自訂縮放比例 70%～73%、勾選頁首及頁尾）"
+        }
+      ],
+      "note": "列印試算範本時，請於列印設定將縮放比例改為「自訂 70%（或 73%）」，並勾選「頁首及頁尾」，讓試算結果完整呈現在同一頁。",
       "noteLevel": "info",
       "active": true
     },
@@ -914,26 +1000,49 @@
       "active": true
     },
     {
+      "id": "wf-300b-canned-text-detail",
+      "tabId": "workflow",
+      "sectionId": "step-4",
+      "order": 3,
+      "type": "copy",
+      "title": "承租人 300 億租屋補貼說明（完整版罐頭文案・一鍵複製）",
+      "description": "補新合約書給 300 億小組後傳給承租人之完整權利提醒與專線清單（諮詢專線、審查專線、新北城鄉局與進度查詢連結）。",
+      "tags": ["租補", "文案", "租客用", "新北", "可複製"],
+      "copyLabel": "複製完整版說明文案",
+      "copyText": "房客300億元租屋補貼說明\n@\n親愛的承租人\n\n我們已補新的合約書給營建署300億元小組\n接下來由營建署300億元專案小組接手審核\n截圖上有您的服務專員電話\n請您務必主動聯絡您的服務專員\n確認您的資料完整、營建署有收到新合約書及文件\n並請留意您的手機簡訊\n若有需要補正資料\n營建署會以電話、簡訊或公文通知您\n\n由於事關您自己的權益\n建議您在新合約起租後一個月確認是否有收到補助\n若沒有,請打電話到營建署詢問進度\n請在第1.5個月及第2個月再次確認\n若逾3個月未收到補助或未能補件給營建署\n您將喪失補貼資格\n也無法再回溯到合約起租日給予補貼\n必須重新申請\n\n我們是社會住宅包租代管的推廣單位並且有責任告知您可以申請內政部營建署300億元租屋補貼\n\n300億元小組聯絡電話：\n[諮詢專線]\n(02)7729-8003【專人接聽時間為週一至週五上午8:00至下午6:00】\n[審查專線]\n(02)8995-5070【審查進度、結果、補件、款項等相關問題，專人接聽時間為週一至週五上午8:30至下午5:30】 ；傳真號碼 (02)8995-5068、(02)8995-5069\n[新北市政府城鄉發展局]\n02-29603456轉分機7094至7098、3391至3393\n\n營建署網站查詢進度\n輸入身分證及健保卡卡號即可找到承辦人員的電話\nhttps://has.nlma.gov.tw/house300e/\n\n300億元租屋補貼是政府審核及撥款給租客\n五泰房屋是送件單位\n政府是不會主動通知我們租屋補貼的進度或核駁與否\n由於事關您的租屋補貼權益\n請務必自行確認及處理\n謝謝囉",
+      "active": true
+    },
+    {
       "id": "wf-300b-canned-links",
       "tabId": "workflow",
       "sectionId": "step-4",
       "order": 4,
       "type": "link",
-      "title": "租補租客文案資料夾與罐頭文案總表",
-      "description": "更多縣市與情境之承租人租屋補助罐頭文案雲端區。",
-      "tags": ["租補", "文案", "租客用"],
+      "title": "300 億申請溝通流程圖與租客文案下載",
+      "description": "全臺統一作法：簽約後由業務直接送件（不必等待行政取號）→ 截圖 → 傳截圖與統一說明給租客（滿三週後再致電）→ 留存申請附件、送件截圖與對話紀錄。",
+      "tags": ["租補", "文案", "租客用", "流程圖"],
       "links": [
         {
-          "label": "開啟租補租客文案資料夾",
-          "url": "https://drive.google.com/drive/folders/1ydlT0uvW10aj1kV5u56H4qM4k_DZuHN1?usp=sharing",
-          "variant": "secondary"
+          "label": "300 億申請溝通流程 PDF (315 KB)",
+          "url": "./files/guides/300b-communication-flow.pdf",
+          "variant": "download",
+          "downloadName": "300億申請溝通流程.pdf"
         },
         {
-          "label": "承租人租屋補助罐頭文案表",
-          "url": "https://docs.google.com/spreadsheets/d/1KBeELP_9fMHOz6h7dhvxcxELO0_P0X1XOOsEFuTtAzY/edit?gid=0#gid=0",
-          "variant": "secondary"
+          "label": "租補文案 115.11.26 (.docx)",
+          "url": "./files/guides/300b-tenant-canned-text-1151126.docx",
+          "variant": "download",
+          "downloadName": "租補文案115.11.26.docx"
         }
       ],
+      "images": [
+        {
+          "src": "./media/rules/300b-communication-flow.jpg",
+          "caption": "三百億申請與送件溝通流程圖（點擊放大檢視）"
+        }
+      ],
+      "note": "為什麼要業務先送件再通知？① 若等行政取號後才送件，案件可能進入稽核流程導致無法補件；② 租客過早致電查詢，會影響行政、工會及營業處間的案件對接。送件後請務必留存「申請附件、送件截圖、與租客的對話紀錄」三項佐證！",
+      "noteLevel": "info",
       "active": true
     },
     {
@@ -943,7 +1052,7 @@
       "order": 5,
       "type": "link",
       "title": "116 年度 300 億申請書與變更／解除合約切結書",
-      "description": "社宅適用之 116 年度 300 億租金補貼申請書，以及空窗、換址、解約等切結書範本。",
+      "description": "社宅適用之 116 年度 300 億租金補貼申請書，以及變更資訊切結書範本（3 頁圖解：空窗期切結書、租賃契約變更申請書／原租約終止、連絡資訊變更切結書）與解約上傳切結書。",
       "tags": ["租補", "切結書", "下載", "必看"],
       "links": [
         {
@@ -952,17 +1061,19 @@
           "variant": "download"
         },
         {
-          "label": "300 億變更資訊切結書範本",
-          "url": "https://drive.google.com/file/d/12VdTxmiSwPfYj7EagPr99Rr_Xc7Z-Ge5/view?usp=sharing",
-          "variant": "download"
+          "label": "300 億變更資訊切結書範本 PDF (634 KB)",
+          "url": "./files/forms/300b-change-affidavit-samples.pdf",
+          "variant": "download",
+          "downloadName": "300億變更資訊切結書範本(空窗・換址・連絡資訊).pdf"
         },
         {
-          "label": "300 億解除合約上傳切結書",
-          "url": "https://drive.google.com/file/d/1PJpGTi1zcwQ8nCzr-8OBcESwpCno_NU1/view?usp=sharing",
-          "variant": "download"
+          "label": "300 億解除合約上傳切結書教學 PDF (3.1 MB)",
+          "url": "./files/guides/300b-termination-upload-guide.pdf",
+          "variant": "download",
+          "downloadName": "300億解除合約上傳切結書範本.pdf"
         }
       ],
-      "note": "租補文件申請日（簽約日）115/12/31 以前，都要 115 + 116 共四張；116/1 月簽約只要 116 年 2 張。",
+      "note": "・申請書份數：租補文件申請日（簽約日）115/12/31 以前，都要 115 + 116 共四張；116/1 月簽約只要 116 年 2 張。\n・變更資訊切結書填寫重點：① 空窗切結（ ）填前約到期隔天～新約起租前一天（例 4/30 到期、5/20 起租 → 填 5/1～5/19；無空窗期免附）② 換址／原約終止須檢附新租約影本 ③ 範本標示之紅字欄位（簽名或蓋章、案件編號、日期）皆務必填寫！\n・解除合約上傳步驟：進度查詢登入 → 補件申請 → 上傳種類選「其他」→ 補件簡述填寫原契約期間與終止日（須與雙方親簽之終止切結書完全一致）→ 上傳切結書送出 → 將「已送件」截圖上傳嘉禾系統「契約書 PDF」按儲存。",
       "noteLevel": "danger",
       "alsoIn": [
         {
@@ -1001,14 +1112,16 @@
           "downloadName": "4期4.1期-空白表三-出租人補助費用申請書.pdf"
         },
         {
-          "label": "修繕教育訓練",
-          "url": "https://drive.google.com/drive/folders/1y_p0EdxaYttHtJP_rFLRompY5XxfIOzW?usp=sharing",
-          "variant": "secondary"
+          "label": "外部合作夥伴修繕教育訓練 PDF (2.2 MB)",
+          "url": "./files/guides/repair-partner-training-1223.pdf",
+          "variant": "download",
+          "downloadName": "12_23外部合作夥伴教育訓練.pdf"
         },
         {
-          "label": "修繕發票申請教育訓練（修正）",
-          "url": "https://drive.google.com/file/d/16pw9M0YyAQhnKcbP-iRIkggeBTQCxmty/view?usp=drive_link",
-          "variant": "secondary"
+          "label": "修繕發票申請教育訓練 PDF (3.3 MB)",
+          "url": "./files/guides/repair-invoice-training-20250915.pdf",
+          "variant": "download",
+          "downloadName": "修繕申請教育訓練（修正）20250915.pdf"
         }
       ],
       "note": "【夥伴修繕防呆】\n1. 續約修繕請寫「媒合編號加 -1/-2」（不要用地址），才知道要用哪一筆合約修繕費；新約可用地址。\n2. 修繕發票日期「要在合約期間內」，且「送出申請的月份也要在合約期間內」！（例：合約 9 月到期，9 月就要送申請；10 月才送 9 月發票會被退件不能核發！）",
@@ -1050,10 +1163,52 @@
       "active": true
     },
     {
-      "id": "wf-sublease-insurance",
+      "id": "wf-repair-invoice-rules",
       "tabId": "workflow",
       "sectionId": "step-5",
       "order": 3,
+      "type": "notice",
+      "fullWidth": true,
+      "title": "修繕可申請判斷與發票防退件速查（44 頁教育訓練精華）",
+      "tags": ["修繕", "補助", "必看", "桃園"],
+      "blocks": [
+        {
+          "heading": "可申請 vs 不可申請",
+          "badge": "4 原則＋拍照邏輯",
+          "lines": [
+            "可申請：合約原附設設備維修／無法維修之汰換（須拍舊機、施工中、更換後 3 階段照）；例外可新購：消防設備（滅火器／偵煙器）、起租日前 2 個月換修強排／電熱水器。",
+            "不可申請：牆面不平整（美觀）、雨遮（違建）、社區公設管線、新購冷氣（無修繕事實）、耗材（蓮蓬頭／濾芯）。",
+            "原因寫法：具體寫「故障狀況＋處置」（例：水龍頭漏水更換；切勿寫「壞掉／保養／清潔／油漆粉刷」）。"
+          ]
+        },
+        {
+          "heading": "發票 5 大退件地雷",
+          "badge": "效期 3 個月・過期必退",
+          "lines": [
+            "日期效期：發票效期僅 3 個月（過期必退）；提前解約須於解約後 1 個月內送件；僅「消防設備」與「強排／電熱水器」發票可開在起租日前。",
+            "抬頭與地址：自然人開二聯、公司行號必開三聯；地址須與謄本完全相符（如 81號 7樓之17，不可略寫 7樓-17）；桃園發票須圈出「市」與「區」。",
+            "品項與勾選：不能只寫型號或「修繕工程」（籠統須補估價單）；數量／單價／金額／總計／中文大寫／「應稅打勾」缺一必退；塗改須蓋廠商負責人章。"
+          ]
+        },
+        {
+          "heading": "特殊單據與實務規定",
+          "badge": "電子發票／繳費單／收據",
+          "lines": [
+            "電子發票無品名：至財政部電子發票平台 (einvoice.nat.gov.tw) 查印消費明細；無所有權人可手寫補充。",
+            "瓦斯繳費單：僅「設備更換費」可申請（不含天然氣費），須附繳費章或轉帳證明並特寫屋主名與更換費。",
+            "免用統一發票收據：須蓋「免用發票專用章＋負責人小章」。單一修繕不可拆兩年申請；另申辦政府汰舊換新須分開發票。"
+          ]
+        }
+      ],
+      "note": "發票效期僅 3 個月（過期必退），應稅未勾、名字／地址略寫不符、品項寫「保養／清潔／油漆粉刷」皆會直接退件！完整圖例請下載上方「修繕發票申請教育訓練 PDF」。",
+      "noteLevel": "danger",
+      "active": true
+    },
+    {
+      "id": "wf-sublease-insurance",
+      "tabId": "workflow",
+      "sectionId": "step-5",
+      "order": 4,
       "type": "link",
       "title": "5. 包租必須投保保險（第一產險）＋台灣產險官方 LINE",
       "description": "包租案件新約必辦保險投保表單（新約佩珍）與台灣產險官方 LINE 入口。",
@@ -1106,13 +1261,20 @@
       "order": 4,
       "type": "link",
       "title": "提前終止租賃契約切結書（解約單）",
-      "description": "租約自然終止或提前解約專用解約單。",
+      "description": "租約自然終止或提前解約專用《社會住宅租賃契約終止切結書》（含點交返還、遺留物處置、水電管理費結清、押金退還與終止原因勾選表）。",
       "tags": ["解約", "切結書", "下載", "必看"],
       "links": [
         {
-          "label": "下載提前終止／解約單",
-          "url": "https://docs.google.com/document/d/16RGG5ltU3Ncr3o1n_UIc3u8Z4pj7Op5L/edit?usp=drive_link&ouid=100821175746734819497&rtpof=true&sd=true",
-          "variant": "download"
+          "label": "下載提前終止／解約單 (.docx)",
+          "url": "./files/forms/early-termination-affidavit.docx",
+          "variant": "download",
+          "downloadName": "社會住宅租賃契約終止切結書(解約單).docx"
+        },
+        {
+          "label": "300 億解約上傳教學 PDF (3.1 MB)",
+          "url": "./files/guides/300b-termination-upload-guide.pdf",
+          "variant": "secondary",
+          "downloadName": "300億解除合約上傳切結書範本.pdf"
         }
       ],
       "note": "單子先拍照回傳五泰確認有無填寫遺漏，正本三天內繳回。\n若【承租人過世】：1. 解約單由代理人簽名 2. 檢附承租人死亡證明書 3. 代理人身分證正反面。",
@@ -1190,12 +1352,13 @@
       "order": 2,
       "type": "link",
       "title": "五期租賃契約書空白範本與各都承租意願申請書",
-      "description": "五期正式租賃契約書空白範本與各縣市承租意願申請書資料夾。",
-      "tags": ["五期", "契約書", "下載"],
+      "description": "國家住都中心第 5 期計畫（中央版）代管租賃契約書空白範本（1141001 版，共 9 頁；含附件四《出租人負責修繕項目及範圍確認書／點交證明文件》），另附各縣市承租意願申請書資料夾。",
+      "tags": ["五期", "契約書", "下載", "簽約"],
       "links": [
         {
-          "label": "五期租賃契約書空白範本",
-          "url": "https://drive.google.com/file/d/13vjmDRkOr6G7Xo7kNZf7HKphwFnpSwrM/view?usp=drive_link",
+          "label": "五期租賃契約書空白範本（1141001版 PDF）",
+          "url": "./files/forms/phase5-lease-contract-blank-1141001.pdf",
+          "downloadName": "五期社會住宅租賃契約書空白範本(1141001版).pdf",
           "variant": "download"
         },
         {
@@ -1204,6 +1367,8 @@
           "variant": "secondary"
         }
       ],
+      "note": "契約審閱期間至少 3 日；租期原則為 1 年，押金最高不得超過 2 個月租金。未經約明確認由承租人修繕之項目，皆由出租人負責修繕。",
+      "noteLevel": "info",
       "active": true
     },
     {
@@ -1340,9 +1505,10 @@
       "tags": ["授權書", "委託書", "下載"],
       "links": [
         {
-          "label": "五泰房屋授權書（包租代理人適用）",
-          "url": "https://drive.google.com/file/d/1W8WBMhyJjkUNs6Oro6A1UU1a6PMCtDrm/view?usp=drive_link",
-          "variant": "download"
+          "label": "五泰房屋授權書 PDF（包租代理人適用）",
+          "url": "./files/forms/wutai-power-of-attorney.pdf",
+          "variant": "download",
+          "downloadName": "五泰房屋授權書.pdf"
         },
         {
           "label": "印章授權書",
@@ -1370,9 +1536,10 @@
       "tags": ["公證", "授權書", "下載"],
       "links": [
         {
-          "label": "印鑑證明授權書（三、六）",
-          "url": "https://drive.google.com/file/d/13RjP3llNWAeZNiBFKWIUrilNfIPOcGRF/view?usp=sharing",
-          "variant": "download"
+          "label": "印鑑證明授權書（三、六）PDF",
+          "url": "./files/forms/lawyer-lai-seal-poa.pdf",
+          "variant": "download",
+          "downloadName": "賴律師本人不到印鑑證明授權書(三、六).pdf"
         },
         {
           "label": "里長證明書（三、六）",
@@ -1549,8 +1716,8 @@
       "order": 6,
       "type": "link",
       "title": "社宅嘉禾系統（入口、續約手冊與 KEY-IN 影片）",
-      "description": "嘉禾系統登入、續約操作手冊與委託後嘉禾系統 KEY-IN 實作影片。",
-      "tags": ["嘉禾系統", "KEY-IN", "教學"],
+      "description": "嘉禾系統登入、續約操作手冊（含圖解與步驟）與委託後嘉禾系統 KEY-IN 實作影片。",
+      "tags": ["嘉禾系統", "KEY-IN", "續約", "教學"],
       "links": [
         {
           "label": "開啟社宅嘉禾系統",
@@ -1558,9 +1725,10 @@
           "variant": "primary"
         },
         {
-          "label": "嘉禾續約操作手冊",
-          "url": "https://drive.google.com/file/d/1iFpaIwbL1bQ-n84-9FGd9rKtqAzZ_Gx9/view?usp=drive_link",
-          "variant": "secondary"
+          "label": "嘉禾續約操作手冊 PDF (178 KB)",
+          "url": "./files/guides/jiahe-renewal-guide.pdf",
+          "variant": "download",
+          "downloadName": "嘉禾續約操作手冊.pdf"
         },
         {
           "label": "委託後嘉禾 KEY-IN 影片",
@@ -1568,6 +1736,14 @@
           "variant": "secondary"
         }
       ],
+      "images": [
+        {
+          "src": "./media/rules/jiahe-renewal-guide.png",
+          "caption": "嘉禾續約操作圖解（點擊放大檢視）"
+        }
+      ],
+      "note": "【嘉禾續約步驟】媒合專區裡找到案件 → 選擇「複製(房東+房客)」→ 進入複製好的案件內編輯（*案件名稱：續約-營業處-地址）→ 修正案件內容日期、2-1 換成最新、檢查租金結構、確認屋主與租客身分證／存摺是否變更 → 證明文件（放上財調截圖和新的戶籍謄本）。",
+      "noteLevel": "info",
       "active": true
     },
     {
@@ -1703,31 +1879,79 @@
       "tags": ["新人訓練", "流程圖", "Q&A"],
       "links": [
         {
-          "label": "社宅流程圖",
-          "url": "https://drive.google.com/file/d/1ojA4gKo51XgqdOfxKIB3SILus9lBhEHy/view?usp=drive_link",
-          "variant": "primary"
-        },
-        {
           "label": "社宅流程圖（五個節點）",
           "url": "https://drive.google.com/file/d/1UepYWRlqAau7KuwI7vtX_NUSAkqqsRgr/view?usp=drive_link",
           "variant": "secondary"
         },
         {
-          "label": "社宅作業流程 20250811",
-          "url": "https://drive.google.com/file/d/12K7oMpUFJBgYDe9cpkobnAKer2up-ele/view?usp=drive_link",
-          "variant": "secondary"
+          "label": "社宅作業流程 20250811 PDF (1.4 MB)",
+          "url": "./files/guides/housing-workflow-20250811.pdf",
+          "variant": "download",
+          "downloadName": "社宅作業流程20250811.pdf"
         },
         {
-          "label": "社宅執行要點說明 0526",
-          "url": "https://drive.google.com/file/d/1Rv-_Dip9gSXPKdkToE7-ErzIhEJ8bBKB/view?usp=sharing",
-          "variant": "secondary"
+          "label": "社宅執行要點說明 0526 PDF (894 KB)",
+          "url": "./files/guides/housing-guidelines-0526.pdf",
+          "variant": "download",
+          "downloadName": "社宅執行要點說明0526.pdf"
         },
         {
-          "label": "社會住宅 QA",
-          "url": "https://docs.google.com/presentation/d/1O5CEkIc-lWGPCK8dfUj2riZPNPTijAlL/edit?usp=sharing&ouid=100821175746734819497&rtpof=true&sd=true",
-          "variant": "secondary"
+          "label": "社會住宅 QA（27 題）PDF (468 KB)",
+          "url": "./files/guides/social-housing-qa.pdf",
+          "variant": "download",
+          "downloadName": "社會住宅QA.pdf"
         }
       ],
+      "images": [
+        {
+          "src": "./media/rules/housing-flowchart.jpg",
+          "caption": "社宅全流程圖（點擊放大檢視）"
+        }
+      ],
+      "note": "常見 QA 速查：・出租中物件可加入（雙方符合條件並重新簽約）｜・無親屬關係可共住（須個別審查資格、租金均攤並分別簽章，共住者遷離重簽不再補助公證費）｜・出租中途出售依民法§425 及租約辦理｜・房客積欠租金逾 2 個月（民法§440）：催告未繳→惡意欠租終止並逕送強制執行；緊急危難則通報社政協助。",
+      "noteLevel": "info",
+      "active": true
+    },
+    {
+      "id": "gd-housing-guidelines-summary",
+      "tabId": "guide",
+      "sectionId": "basics-external",
+      "order": 2,
+      "type": "notice",
+      "fullWidth": true,
+      "title": "社宅執行要點速查總整理（業者・房東・房客・合約・修繕）",
+      "tags": ["新人訓練", "必看", "修繕", "公證", "保險", "續約"],
+      "blocks": [
+        {
+          "heading": "業者計酬與四大補助",
+          "lines": [
+            "包租計酬（開發費／月包管費）：台北 $24,000／$4,000｜新北 $22,000／$3,600｜桃園 $18,000／$3,000",
+            "代租計酬（媒合費／月代管費）：台北 $16,000／$2,400｜新北 $14,000／$2,200｜桃園 $13,000／$1,800",
+            "租期未滿 1 年／1 個月按日數比例核給並追繳溢領；承租人死亡（租賃條例§11-2）或不可歸責事由免追繳",
+            "四大補助：修繕 1 萬／年（最長 3 年共 3 萬）、300 億租補、公證費（雙北 $4,500／其他 $3,000）、居家安全險 $3,500／年"
+          ]
+        },
+        {
+          "heading": "房東建物・安全險・不予申請",
+          "lines": [
+            "一門牌一宅不得分租；出租人不得為承租人之家庭成員或直系親屬；不得有查封登記或出售意圖",
+            "住警器、滅火器與熱水器排氣：起租日起 30 日內須完成設置或改善（特殊事由書面展延最長 2 個月、限 1 次）",
+            "包租案須投保居家安全險（含凶宅跌價、火險、地震險），起租日起 30 日內生效；代租案投保比照補助",
+            "禁止於租約外另簽切結書變相加租，或作居住以外用途（含設立公司／商號登記），違者限期未改善須退出計畫"
+          ]
+        },
+        {
+          "heading": "房客・合約・續約與修繕時點",
+          "lines": [
+            "資格審認日起 1 年有效；合格戶簽約日起 3 個工作天內協助送 300 億租補；欠租提前解約 3 工作天內通報停撥",
+            "租期：包租原則 3 年（轉租至少 1 年）、代租委管 1～3 年（租約 1 年）；轉方案合計不超過 3 年；租金按月收不得預收",
+            "公證：包租約不補助、轉租約應公證且補助、代租約得補助（皆須載明逕受強制執行）；續約須到期前 2 個月調查、前 1 個月重審",
+            "修繕起算：起租日起始得修繕（住警器、滅火器、強排／電／太陽能熱水器可提前至起租日前 2 個月內購置）；可歸責房東提前解約按日追繳"
+          ]
+        }
+      ],
+      "note": "本速查整理自《社宅執行要點說明 0526》簡報；若涉及最新「所得財產限額」與「五期弱勢戶本人認定」，請以站內最新公告卡片（115.06.11 條件表與五期政策戶更新）為準。",
+      "noteLevel": "info",
       "active": true
     },
     {
@@ -1844,17 +2068,24 @@
       "order": 1,
       "type": "link",
       "title": "營業處 591 帳號設立教學、廣告宣傳說明與廣告文宣區",
-      "description": "591 帳號開通步驟、營業處廣告宣傳規範與圖文宣傳素材雲端區。",
+      "description": "591 帳號開通四步驟（變更仲介公司身份→設定公司資料→增設子帳號→子帳號設定）、營業處廣告宣傳規範與圖文宣傳素材雲端區。",
       "tags": ["591", "行銷", "教學"],
       "links": [
         {
-          "label": "591 帳號設立教學",
-          "url": "https://drive.google.com/file/d/16BamwzZcnFmzZVRQYPatIiaF9Lz7v30D/view?usp=drive_link",
-          "variant": "primary"
+          "label": "591 帳號設立教學 PDF (1.2 MB)",
+          "url": "./files/guides/591-account-setup-guide.pdf",
+          "variant": "download",
+          "downloadName": "營業處591帳號設立教學.pdf"
         },
         {
-          "label": "營業處廣告宣傳說明",
-          "url": "https://docs.google.com/presentation/d/1hlxEvKt9bCBLe5nsy2Y-mng9qHslsmyY/edit?usp=drive_link&ouid=112570733066489807784&rtpof=true&sd=true",
+          "label": "營業處廣告宣傳說明 PDF (538 KB)",
+          "url": "./files/guides/branch-ad-guidelines.pdf",
+          "variant": "download",
+          "downloadName": "營業處廣告宣傳說明.pdf"
+        },
+        {
+          "label": "FB 範本貼文參考",
+          "url": "https://www.facebook.com/share/p/1Y3NQiAMhm/?mibextid=wwXIfr",
           "variant": "secondary"
         },
         {
@@ -1863,6 +2094,53 @@
           "variant": "secondary"
         }
       ],
+      "note": "【591 帳號設定重點】帳號身份選「仲介公司」（分店帳號・直營店），所屬公司選「其他公司」，公司名稱填「五泰房屋社會住宅包租代管」、分店填「所屬營業處」、經紀業名稱填「五泰房屋仲介有限公司」、負責人填營業處經理。\n※注意：主帳號與子帳號人員的營業員證號，皆須有備查在五泰經紀業！",
+      "noteLevel": "danger",
+      "active": true
+    },
+    {
+      "id": "mk-ad-compliance-rules",
+      "tabId": "marketing",
+      "sectionId": "copywriting-591",
+      "order": 2,
+      "type": "notice",
+      "fullWidth": true,
+      "title": "營業處社群廣告宣傳規範：必備標示與禁用詞對照",
+      "tags": ["行銷", "文案", "必看", "修繕"],
+      "blocks": [
+        {
+          "heading": "社群貼文必備標示（如 Facebook）",
+          "lines": [
+            "所有貼文必須提及「#五泰房屋」",
+            "必須標明經紀業名稱（五泰房屋仲介有限公司）、所屬營業處、業務姓名與電話",
+            "必須標明不動產經紀人姓名與證書字號，避免違反不動產廣告規範"
+          ]
+        },
+        {
+          "heading": "錯誤用詞 vs 正確用詞（避免廣告不實）",
+          "lines": [
+            "🚫 洗冷氣、保養冷氣、清潔除濕機 → ✅ 修繕設備（冷氣、除濕機）、修繕家電（美觀／清潔皆不算修繕）",
+            "🚫 油漆粉刷 → ✅ ※僅修繕壁癌才可以，不要用此項目做文宣",
+            "🚫 加入社宅不用擔心被追稅 → ✅ 提供合法減稅、不再躲躲藏藏；每月租金最高 $15,000 免稅",
+            "🚫 政府幫你添購全新設備 → ✅ 政府幫您修繕設備以及汰換設備，讓房子維持最佳狀態"
+          ]
+        }
+      ],
+      "note": "美觀與清潔項目皆不屬於修繕補助範疇，發文務必以「修繕費／修繕與汰換設備」名目呈現，切勿出現「洗冷氣、油漆粉刷」等禁用說法。",
+      "noteLevel": "danger",
+      "active": true
+    },
+    {
+      "id": "mk-ad-post-template",
+      "tabId": "marketing",
+      "sectionId": "copywriting-591",
+      "order": 3,
+      "type": "copy",
+      "title": "營業處社群 PO 文合規範例（一鍵複製）",
+      "description": "避免廣告不實之標準開發貼文格式，複製後請替換營業處、業務、電話與不動產經紀人資訊。",
+      "tags": ["行銷", "文案", "可複製"],
+      "copyLabel": "複製合規 PO 文範例",
+      "copyText": "📢五泰房屋📢社會住宅包租代管\n✅三稅減免\n✅三費補助\n✅三年服務免收服務費\n\n⚡每年最多15,000元的修繕費補助\n⚡專人一條龍服務『出租、修繕』免煩惱\n⚡免費代管：合約期間內幫您管理您的房子\n⚡新北市績優廠商評選第一名👍\n⚡七都皆可租：台北市、新北市、桃園市、苗栗縣、台中市、台南市、高雄市\n\n五泰房屋仲介有限公司\nXXX 營業處 業務XXX 電話:09XX-XXX-XXX\n不動產經紀人：姓名 (XX)北縣 字第XXXXXX號\n#五泰房屋 #社會住宅",
       "active": true
     },
     {
