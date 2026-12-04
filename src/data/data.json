@@ -742,11 +742,13 @@
           "url": "./files/guides/tenant-signature-demo.pdf",
           "variant": "download",
           "downloadName": "承租人簽名示範.pdf"
-        },
+        }
+      ],
+      "images": [
         {
-          "label": "保證人未到契約書示範範本",
-          "url": "https://drive.google.com/file/d/1d5sEB4UqNHkJC8eU5LNGZksa8kwUabZ4/view?usp=sharing",
-          "variant": "secondary"
+          "src": "./media/guarantor-absent-contract-sample.jpg",
+          "alt": "保證人未到契約書示範範本",
+          "caption": "保證人未到契約書示範範本（點擊放大檢視）"
         }
       ],
       "note": "・承租人必親簽 4 處：① 表單 5 第 7 頁「申請人簽名或蓋章」 ② 表單 5 第 8 頁切結事項兩處 ③ 300 億試算第 1 頁 ④ 300 億試算結果頁。\n・不管有沒有申請過租屋補助，補件時皆須多上傳「表五第 7、8 頁」！",
@@ -989,17 +991,17 @@
           "label": "開啟 300 億試算",
           "url": "https://pip.moi.gov.tw/V3/B/SCRB0104.aspx",
           "variant": "primary"
-        },
-        {
-          "label": "300 億租屋補助申請資格",
-          "url": "https://drive.google.com/file/d/1VrVyJpWqvxw5yMzdMeLk8mD7ZUKZJkMV/view?usp=sharing",
-          "variant": "secondary"
         }
       ],
       "images": [
         {
           "src": "./media/rules/300b-calc-print-example.jpg",
           "caption": "300 億試算列印範本（紙張 A4、自訂縮放比例 70%～73%、勾選頁首及頁尾）"
+        },
+        {
+          "src": "./media/300b-eligibility-chart.jpg",
+          "alt": "300 億租屋補助申請資格表",
+          "caption": "300 億租屋補助申請資格表（點擊放大檢視）"
         }
       ],
       "note": "列印試算範本時，請於列印設定將縮放比例改為「自訂 70%（或 73%）」，並勾選「頁首及頁尾」，讓試算結果完整呈現在同一頁。",
