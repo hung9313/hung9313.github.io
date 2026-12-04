@@ -1,6 +1,6 @@
 import { RotateCcw } from 'lucide-react';
 import { useMemo, useState } from 'react';
-import { PortalCard } from '@/components/PortalCard';
+import { PortalCardGrid } from '@/components/PortalCardGrid';
 import type { PortalItem } from '@/lib/schema';
 import { cn } from '@/lib/utils';
 
@@ -99,16 +99,11 @@ export function Phase5NotesSection({
     <div className="flex flex-col gap-3.5">
       {/* 置頂公告（列印份數／保證人規定／弱勢戶更新）永遠可見 */}
       {noticeItems.length > 0 && (
-        <div className="grid grid-cols-1 gap-3.5 md:grid-cols-2">
-          {noticeItems.map((item) => (
-            <PortalCard
-              key={item.id}
-              item={item}
-              selectedTags={selectedTags}
-              onToggleTag={onToggleTag}
-            />
-          ))}
-        </div>
+        <PortalCardGrid
+          items={noticeItems}
+          selectedTags={selectedTags}
+          onToggleTag={onToggleTag}
+        />
       )}
 
       {/* 方案 × 縣市 快速篩選列 */}
@@ -192,16 +187,11 @@ export function Phase5NotesSection({
       </div>
 
       {/* 篩選後的獨立檔案卡片 */}
-      <div className="grid grid-cols-1 gap-3.5 md:grid-cols-2">
-        {filteredFiles.map((item) => (
-          <PortalCard
-            key={item.id}
-            item={item}
-            selectedTags={selectedTags}
-            onToggleTag={onToggleTag}
-          />
-        ))}
-      </div>
+      <PortalCardGrid
+        items={filteredFiles}
+        selectedTags={selectedTags}
+        onToggleTag={onToggleTag}
+      />
     </div>
   );
 }

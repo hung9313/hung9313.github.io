@@ -11,7 +11,7 @@ import {
 } from 'lucide-react';
 import { useEffect, useMemo, useRef, useState } from 'react';
 import { Phase5NotesSection } from '@/components/Phase5NotesSection';
-import { PortalCard } from '@/components/PortalCard';
+import { PortalCardGrid } from '@/components/PortalCardGrid';
 import { TabIcon } from '@/components/TabIcon';
 import {
   Accordion,
@@ -528,15 +528,12 @@ export function App() {
                         {group.items.length} 筆
                       </span>
                     </div>
-                    <div className="grid grid-cols-1 gap-3.5 p-4 md:grid-cols-2">
-                      {group.items.map((item) => (
-                        <PortalCard
-                          key={item.id}
-                          item={item}
-                          selectedTags={selectedTags}
-                          onToggleTag={handleToggleTag}
-                        />
-                      ))}
+                    <div className="p-4">
+                      <PortalCardGrid
+                        items={group.items}
+                        selectedTags={selectedTags}
+                        onToggleTag={handleToggleTag}
+                      />
                     </div>
                   </div>
                 ))}
@@ -661,16 +658,11 @@ export function App() {
                           onToggleTag={handleToggleTag}
                         />
                       ) : (
-                        <div className="grid grid-cols-1 gap-3.5 md:grid-cols-2">
-                          {items.map((item) => (
-                            <PortalCard
-                              key={item.id}
-                              item={item}
-                              selectedTags={selectedTags}
-                              onToggleTag={handleToggleTag}
-                            />
-                          ))}
-                        </div>
+                        <PortalCardGrid
+                          items={items}
+                          selectedTags={selectedTags}
+                          onToggleTag={handleToggleTag}
+                        />
                       )}
                     </AccordionContent>
                   </AccordionItem>

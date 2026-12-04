@@ -335,7 +335,7 @@ export function PortalCard({ item, selectedTags, onToggleTag }: PortalCardProps)
                   <ZoomIn className="h-3.5 w-3.5" />
                 </span>
               </div>
-              <span className="line-clamp-2 px-2 py-1.5 text-[11px] font-medium leading-snug text-foreground">
+              <span className="px-2 py-2 text-[11px] font-medium leading-snug text-foreground">
                 {img.caption}
               </span>
             </button>
@@ -365,7 +365,7 @@ export function PortalCard({ item, selectedTags, onToggleTag }: PortalCardProps)
 
       {/* 底部極輕量標籤列（全寬置頂公告不顯示，保持畫面乾淨） */}
       {!(item.type === 'notice' && isFullWidthBanner) && item.tags.length > 0 && (
-        <div className="mt-auto flex flex-wrap items-center gap-1.5 border-t border-border/50 pt-2.5">
+        <div className="flex flex-wrap items-center gap-1.5 border-t border-border/50 pt-2.5">
           {item.tags.map((tag) => {
             const active = selectedTags.includes(tag);
             const isMustRead = tag === '必看' || tag === '必辦';
