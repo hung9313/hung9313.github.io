@@ -46,6 +46,17 @@ export function PortalCard({ item, selectedTags, onToggleTag }: PortalCardProps)
     displayedNote,
   } = resolveCardModel(item, activeVariantIndex);
 
+  const inlineSingleImage =
+    item.type === 'notice' &&
+    isFullWidth &&
+    Boolean(item.blocks && item.blocks.length > 0) &&
+    images.length === 1 &&
+    (item.blocks?.length ?? 0) % 3 !== 0;
+
+  const blockTileCount =
+    (item.type === 'notice' && item.blocks ? item.blocks.length : 0) +
+    (inlineSingleImage ? 1 : 0);
+
   return (
     <article
       className={cn(
@@ -109,7 +120,12 @@ export function PortalCard({ item, selectedTags, onToggleTag }: PortalCardProps)
 
       {/* 卡片主體區：依類型呈現 */}
       {item.type === 'notice' && item.blocks && item.blocks.length > 0 && (
-        <div className="grid grid-cols-1 gap-2.5 sm:grid-cols-2 lg:grid-cols-3">
+        <div
+          className={cn(
+            'grid grid-cols-1 gap-2.5 sm:grid-cols-2',
+            blockTileCount !== 2 && 'lg:grid-cols-3',
+          )}
+        >
           {item.blocks.map((block, bIdx) => (
             <div
               key={`${block.heading}-${bIdx}`}
@@ -137,6 +153,29 @@ export function PortalCard({ item, selectedTags, onToggleTag }: PortalCardProps)
               </ul>
             </div>
           ))}
+
+          {inlineSingleImage && images[0] && (
+            <button
+              type="button"
+              onClick={() => setLightboxIndex(0)}
+              className="group relative flex flex-col overflow-hidden rounded-lg border border-border/80 bg-muted/30 text-left shadow-2xs transition-all hover:border-primary/50 hover:shadow-sm cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring"
+            >
+              <div className="relative aspect-[16/10] w-full flex-1 overflow-hidden bg-muted/50">
+                <img
+                  src={images[0].src}
+                  alt={images[0].caption}
+                  loading="lazy"
+                  className="h-full w-full object-cover transition-transform duration-200 group-hover:scale-105"
+                />
+                <span className="absolute right-1.5 top-1.5 inline-flex h-6 w-6 items-center justify-center rounded-full bg-black/55 text-white opacity-80 transition-opacity group-hover:opacity-100">
+                  <ZoomIn className="h-3.5 w-3.5" />
+                </span>
+              </div>
+              <span className="px-2.5 py-2 text-[11px] font-medium leading-snug text-foreground">
+                {images[0].caption}
+              </span>
+            </button>
+          )}
         </div>
       )}
 
@@ -237,37 +276,65 @@ export function PortalCard({ item, selectedTags, onToggleTag }: PortalCardProps)
       )}
 
       {/* 內嵌範例圖片縮圖（點擊全螢幕放大） */}
-      {images.length > 0 && (
-        <div
-          className={cn(
-            'grid gap-2.5',
-            images.length === 1 ? 'grid-cols-1' : 'grid-cols-2 sm:grid-cols-3',
-          )}
-        >
-          {images.map((img, idx) => (
-            <button
-              key={`${img.src}-${idx}`}
-              type="button"
-              onClick={() => setLightboxIndex(idx)}
-              className="group relative flex flex-col overflow-hidden rounded-lg border border-border bg-muted/30 text-left transition-all hover:border-primary/50 hover:shadow-sm cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring"
-            >
-              <div className="relative aspect-[4/3] w-full overflow-hidden bg-muted/50">
-                <img
-                  src={img.src}
-                  alt={img.caption}
-                  loading="lazy"
-                  className="h-full w-full object-cover transition-transform duration-200 group-hover:scale-105"
-                />
-                <span className="absolute right-1.5 top-1.5 inline-flex h-6 w-6 items-center justify-center rounded-full bg-black/55 text-white opacity-80 transition-opacity group-hover:opacity-100">
-                  <ZoomIn className="h-3.5 w-3.5" />
-                </span>
-              </div>
-              <span className="px-2 py-2 text-[11px] font-medium leading-snug text-foreground">
-                {img.caption}
+      {!inlineSingleImage && images.length > 0 && (
+        isFullWidth && images.length === 1 ? (
+          <button
+            type="button"
+            onClick={() => setLightboxIndex(0)}
+            className="group flex flex-col overflow-hidden rounded-lg border border-border bg-muted/30 text-left transition-all hover:border-primary/50 hover:shadow-sm sm:flex-row sm:items-center cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring"
+          >
+            <div className="relative aspect-[16/10] w-full shrink-0 overflow-hidden bg-muted/50 sm:w-52">
+              <img
+                src={images[0].src}
+                alt={images[0].caption}
+                loading="lazy"
+                className="h-full w-full object-cover transition-transform duration-200 group-hover:scale-105"
+              />
+              <span className="absolute right-1.5 top-1.5 inline-flex h-6 w-6 items-center justify-center rounded-full bg-black/55 text-white opacity-80 transition-opacity group-hover:opacity-100">
+                <ZoomIn className="h-3.5 w-3.5" />
               </span>
-            </button>
-          ))}
-        </div>
+            </div>
+            <div className="flex flex-col gap-1 px-3.5 py-2.5">
+              <span className="text-xs font-semibold leading-snug text-foreground">
+                {images[0].caption}
+              </span>
+              <span className="text-[11px] text-muted-foreground">
+                點擊縮圖開啟全螢幕放大檢視
+              </span>
+            </div>
+          </button>
+        ) : (
+          <div
+            className={cn(
+              'grid gap-2.5',
+              images.length === 1 ? 'grid-cols-1' : 'grid-cols-2 sm:grid-cols-3',
+            )}
+          >
+            {images.map((img, idx) => (
+              <button
+                key={`${img.src}-${idx}`}
+                type="button"
+                onClick={() => setLightboxIndex(idx)}
+                className="group relative flex flex-col overflow-hidden rounded-lg border border-border bg-muted/30 text-left transition-all hover:border-primary/50 hover:shadow-sm cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring"
+              >
+                <div className="relative aspect-[4/3] w-full overflow-hidden bg-muted/50">
+                  <img
+                    src={img.src}
+                    alt={img.caption}
+                    loading="lazy"
+                    className="h-full w-full object-cover transition-transform duration-200 group-hover:scale-105"
+                  />
+                  <span className="absolute right-1.5 top-1.5 inline-flex h-6 w-6 items-center justify-center rounded-full bg-black/55 text-white opacity-80 transition-opacity group-hover:opacity-100">
+                    <ZoomIn className="h-3.5 w-3.5" />
+                  </span>
+                </div>
+                <span className="px-2 py-2 text-[11px] font-medium leading-snug text-foreground">
+                  {img.caption}
+                </span>
+              </button>
+            ))}
+          </div>
+        )
       )}
 
       {/* 防呆備註框（一般提醒 vs 致命紅框警示） */}
