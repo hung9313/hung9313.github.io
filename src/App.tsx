@@ -10,6 +10,7 @@ import {
   X,
 } from 'lucide-react';
 import { useEffect, useMemo, useRef, useState } from 'react';
+import { Phase5NotesSection } from '@/components/Phase5NotesSection';
 import { PortalCard } from '@/components/PortalCard';
 import { TabIcon } from '@/components/TabIcon';
 import {
@@ -36,13 +37,14 @@ const portalData: PortalData = PortalDataSchema.parse(rawData);
 function getDefaultOpenSections(data: PortalData, tabId: string): string[] {
   const tab = data.tabs.find((t) => t.id === tabId);
   if (!tab) return [];
-  const explicit = tab.sections
+  const sortedSections = [...tab.sections].sort((a, b) => a.order - b.order);
+  const explicit = sortedSections
     .filter((s) => s.defaultOpen)
     .map((s) => s.id);
   if (explicit.length > 0) return explicit;
-  return tab.sections.length <= 2
-    ? tab.sections.map((s) => s.id)
-    : [tab.sections[0].id];
+  return sortedSections.length <= 2
+    ? sortedSections.map((s) => s.id)
+    : [sortedSections[0].id];
 }
 
 export function App() {
@@ -52,9 +54,11 @@ export function App() {
   );
 
   const [activeTabId, setActiveTabId] = useState<string>(sortedTabs[0]?.id ?? 'home');
-  const [activeSectionId, setActiveSectionId] = useState<string>(
-    sortedTabs[0]?.sections[0]?.id ?? '',
-  );
+  const [activeSectionId, setActiveSectionId] = useState<string>(() => {
+    const firstSections = sortedTabs[0]?.sections ?? [];
+    const sorted = [...firstSections].sort((a, b) => a.order - b.order);
+    return sorted[0]?.id ?? '';
+  });
   const [searchQuery, setSearchQuery] = useState('');
   const [selectedTags, setSelectedTags] = useState<string[]>([]);
   const [showAllTags, setShowAllTags] = useState(false);
@@ -130,7 +134,10 @@ export function App() {
   function handleTabChange(tabId: string) {
     setActiveTabId(tabId);
     const targetTab = sortedTabs.find((t) => t.id === tabId);
-    setActiveSectionId(targetTab?.sections[0]?.id ?? '');
+    const firstSection = targetTab
+      ? [...targetTab.sections].sort((a, b) => a.order - b.order)[0]
+      : undefined;
+    setActiveSectionId(firstSection?.id ?? '');
     setSelectedTags([]);
     setShowAllTags(false);
     if (isGlobalSearching) {
@@ -568,77 +575,61 @@ export function App() {
               {/* 第二層：摺疊面板 (Accordion) */}
               <Accordion
                 type="multiple"
-                value={selectedTags.length > 0 ? allSectionIds : currentOpenSections}
+                value={currentOpenSections}
                 onValueChange={(next) =>
                   setOpenSectionsByTab((prev) => ({ ...prev, [activeTabId]: next }))
                 }
                 className="flex flex-col gap-3.5"
               >
-                {tabSections.map(({ section, items }) => {
-                  if (selectedTags.length > 0 && items.length === 0) {
-                    return null;
-                  }
-                  return (
-                    <AccordionItem
-                      key={section.id}
-                      value={section.id}
-                      id={`section-${section.id}`}
-                      className="scroll-mt-36"
-                    >
-                      <AccordionTrigger>
-                        <div className="flex flex-col gap-0.5">
-                          <div className="flex flex-wrap items-center gap-2">
-                            <span className="text-base font-semibold text-foreground">
-                              {section.title}
-                            </span>
-                            <Badge variant="outline">{items.length} 項</Badge>
-                          </div>
-                          {section.subtitle && (
-                            <span className="text-xs font-normal text-muted-foreground">
-                              {section.subtitle}
-                            </span>
-                          )}
+                {tabSections.map(({ section, items }) => (
+                  <AccordionItem
+                    key={section.id}
+                    value={section.id}
+                    id={`section-${section.id}`}
+                    className="scroll-mt-36"
+                  >
+                    <AccordionTrigger>
+                      <div className="flex flex-col gap-0.5">
+                        <div className="flex flex-wrap items-center gap-2">
+                          <span className="text-base font-semibold text-foreground">
+                            {section.title}
+                          </span>
+                          <Badge variant="outline">{items.length} 項</Badge>
                         </div>
-                      </AccordionTrigger>
-                      <AccordionContent>
-                        {items.length === 0 ? (
-                          <p className="py-4 text-center text-sm text-muted-foreground">
-                            此區塊目前尚無啟用項目。
-                          </p>
-                        ) : (
-                          <div className="grid grid-cols-1 gap-3.5 md:grid-cols-2">
-                            {items.map((item) => (
-                              <PortalCard
-                                key={item.id}
-                                item={item}
-                                selectedTags={selectedTags}
-                                onToggleTag={handleToggleTag}
-                              />
-                            ))}
-                          </div>
+                        {section.subtitle && (
+                          <span className="text-xs font-normal text-muted-foreground">
+                            {section.subtitle}
+                          </span>
                         )}
-                      </AccordionContent>
-                    </AccordionItem>
-                  );
-                })}
+                      </div>
+                    </AccordionTrigger>
+                    <AccordionContent>
+                      {items.length === 0 ? (
+                        <p className="py-4 text-center text-sm text-muted-foreground">
+                          此區塊目前尚無啟用項目。
+                        </p>
+                      ) : section.id === 'phase5-notes' ? (
+                        <Phase5NotesSection
+                          items={items}
+                          selectedTags={selectedTags}
+                          onToggleTag={handleToggleTag}
+                        />
+                      ) : (
+                        <div className="grid grid-cols-1 gap-3.5 md:grid-cols-2">
+                          {items.map((item) => (
+                            <PortalCard
+                              key={item.id}
+                              item={item}
+                              selectedTags={selectedTags}
+                              onToggleTag={handleToggleTag}
+                            />
+                          ))}
+                        </div>
+                      )}
+                    </AccordionContent>
+                  </AccordionItem>
+                ))}
               </Accordion>
-
-              {selectedTags.length > 0 &&
-                tabSections.every((s) => s.items.length === 0) && (
-                  <div className="flex flex-col items-center justify-center gap-2 rounded-xl border border-dashed border-border bg-card py-12 text-center">
-                    <p className="text-sm font-medium text-foreground">
-                      此分頁沒有同時符合所選標籤的項目
-                    </p>
-                    <Button
-                      type="button"
-                      variant="outline"
-                      size="sm"
-                      onClick={() => setSelectedTags([])}
-                    >
-                      清除標籤篩選
-                    </Button>
-                  </div>
-                )}
             </section>
           </div>
         )}

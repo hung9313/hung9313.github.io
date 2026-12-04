@@ -53,10 +53,18 @@ export const NoticeItemSchema = BaseItemSchema.extend({
   fullWidth: z.boolean().optional(),
 });
 
+export const CopyVariantSchema = z.object({
+  label: z.string().min(1),
+  text: z.string().min(1),
+  note: z.string().optional(),
+});
+
 export const CopyItemSchema = BaseItemSchema.extend({
   type: z.literal('copy'),
   copyText: z.string().min(1, 'copy 卡片需填寫可複製文案'),
   copyLabel: z.string().optional(),
+  copyVariants: z.array(CopyVariantSchema).optional(),
+  fullWidth: z.boolean().optional(),
 });
 
 export const PortalItemSchema = z.discriminatedUnion('type', [
