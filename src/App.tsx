@@ -1,10 +1,12 @@
 import {
   AlertTriangle,
+  Check,
   ChevronDown,
   ChevronsDownUp,
   ChevronsUpDown,
   Clock,
   Filter,
+  Link2,
   MapPin,
   Search,
   X,
@@ -25,37 +27,113 @@ import { Input } from '@/components/ui/input';
 import rawData from '@/data/data.json';
 import { createPortalCatalog } from '@/lib/portal-catalog';
 import {
+  buildPortalHash,
+  buildShareableUrl,
+  parsePortalHash,
+} from '@/lib/portal-url';
+import {
   createScrollSpyController,
   resolveActiveSectionId,
 } from '@/lib/scroll-spy';
+import { useClipboardCopy } from '@/lib/use-clipboard';
 import { cn } from '@/lib/utils';
 
 const catalog = createPortalCatalog(rawData);
 
 export function App() {
   const sortedTabs = catalog.tabs;
+  const initialTarget = useMemo(
+    () =>
+      typeof window !== 'undefined'
+        ? parsePortalHash(window.location.hash, catalog)
+        : null,
+    [],
+  );
 
-  const [activeTabId, setActiveTabId] = useState<string>(sortedTabs[0]?.id ?? 'home');
-  const [activeSectionId, setActiveSectionId] = useState<string>(() =>
-    catalog.getFirstSectionId(sortedTabs[0]?.id ?? 'home'),
+  const defaultTabId = initialTarget?.tabId ?? sortedTabs[0]?.id ?? 'home';
+  const [activeTabId, setActiveTabId] = useState<string>(defaultTabId);
+  const [activeSectionId, setActiveSectionId] = useState<string>(
+    () => initialTarget?.sectionId ?? catalog.getFirstSectionId(defaultTabId),
   );
   const [searchQuery, setSearchQuery] = useState('');
   const [selectedTags, setSelectedTags] = useState<string[]>([]);
   const [showAllTags, setShowAllTags] = useState(false);
   const [mobileQuickBarOpen, setMobileQuickBarOpen] = useState(false);
+  const [copiedSectionId, setCopiedSectionId] = useState<string | null>(null);
   const [openSectionsByTab, setOpenSectionsByTab] = useState<Record<string, string[]>>(() => {
     const initial: Record<string, string[]> = {};
     for (const tab of sortedTabs) {
-      initial[tab.id] = catalog.getDefaultOpenSections(tab.id);
+      const defaults = catalog.getDefaultOpenSections(tab.id);
+      if (
+        initialTarget?.isExplicitSection &&
+        initialTarget.tabId === tab.id &&
+        !defaults.includes(initialTarget.sectionId)
+      ) {
+        initial[tab.id] = [...defaults, initialTarget.sectionId];
+      } else {
+        initial[tab.id] = defaults;
+      }
     }
     return initial;
   });
 
   const searchInputRef = useRef<HTMLInputElement>(null);
   const scrollSpyRef = useRef(createScrollSpyController({ lockDurationMs: 750 }));
+  const { copied: isLinkCopied, copy: copyLinkText } = useClipboardCopy(1800);
 
   useEffect(() => {
     document.title = catalog.site.title;
+  }, []);
+
+  // 初始載入若帶有明確區塊深連結（如 #workflow/step-4），自動定位捲動
+  useEffect(() => {
+    if (!initialTarget?.isExplicitSection) return;
+    const targetId = initialTarget.sectionId;
+    scrollSpyRef.current.lockTo(targetId);
+    let innerRaf = 0;
+    const outerRaf = window.requestAnimationFrame(() => {
+      innerRaf = window.requestAnimationFrame(() => {
+        const el = document.getElementById(`section-${targetId}`);
+        if (el) {
+          el.scrollIntoView({ behavior: 'smooth', block: 'start' });
+        }
+      });
+    });
+    return () => {
+      window.cancelAnimationFrame(outerRaf);
+      if (innerRaf) window.cancelAnimationFrame(innerRaf);
+    };
+  }, [initialTarget]);
+
+  // 支援瀏覽器上一頁／下一頁或點擊外部錨點連結
+  useEffect(() => {
+    function onHashChange() {
+      const target = parsePortalHash(window.location.hash, catalog);
+      if (!target) return;
+      setSearchQuery('');
+      setSelectedTags([]);
+      setShowAllTags(false);
+      setActiveTabId(target.tabId);
+      setActiveSectionId(target.sectionId);
+      if (target.isExplicitSection) {
+        scrollSpyRef.current.lockTo(target.sectionId);
+        setOpenSectionsByTab((prev) => {
+          const existing = prev[target.tabId] ?? [];
+          if (existing.includes(target.sectionId)) return prev;
+          return { ...prev, [target.tabId]: [...existing, target.sectionId] };
+        });
+        window.requestAnimationFrame(() => {
+          const el = document.getElementById(`section-${target.sectionId}`);
+          if (el) {
+            el.scrollIntoView({ behavior: 'smooth', block: 'start' });
+          }
+        });
+      } else {
+        scrollSpyRef.current.releaseLock();
+      }
+    }
+    window.addEventListener('hashchange', onHashChange);
+    return () => window.removeEventListener('hashchange', onHashChange);
   }, []);
 
   // 快捷鍵 Cmd/Ctrl + K 快速聚焦全域搜尋
@@ -166,6 +244,7 @@ export function App() {
     if (isGlobalSearching) {
       setSearchQuery('');
     }
+    window.history.replaceState(null, '', buildPortalHash(tabId));
   }
 
   function handleToggleExpandAll() {
@@ -183,12 +262,22 @@ export function App() {
       if (existing.includes(sectionId)) return prev;
       return { ...prev, [activeTabId]: [...existing, sectionId] };
     });
+    window.history.replaceState(null, '', buildPortalHash(activeTabId, sectionId));
     window.requestAnimationFrame(() => {
       const el = document.getElementById(`section-${sectionId}`);
       if (el) {
         el.scrollIntoView({ behavior: 'smooth', block: 'start' });
       }
     });
+  }
+
+  async function handleCopySectionLink(sectionId: string) {
+    const url = buildShareableUrl(window.location.href, activeTabId, sectionId);
+    window.history.replaceState(null, '', buildPortalHash(activeTabId, sectionId));
+    const ok = await copyLinkText(url);
+    if (ok) {
+      setCopiedSectionId(sectionId);
+    }
   }
 
   const quickBarItems = catalog.site.quickBar ?? [];
@@ -612,6 +701,44 @@ export function App() {
                 )}
               </div>
 
+              {/* 行動端／平板快速跳轉橫列（補足桌機左側 TOC 在小螢幕隱藏的缺口） */}
+              {tabSections.length > 1 && (
+                <nav
+                  aria-label="行動版次分類快速跳轉"
+                  className="subtle-scroll -mx-1 flex items-center gap-1.5 overflow-x-auto px-1 pb-1 lg:hidden"
+                >
+                  {tabSections.map(({ section, items }) => {
+                    const isCurrent = activeSectionId === section.id;
+                    return (
+                      <button
+                        key={section.id}
+                        type="button"
+                        aria-current={isCurrent ? 'location' : undefined}
+                        onClick={() => handleJumpToSection(section.id)}
+                        className={cn(
+                          'inline-flex shrink-0 items-center gap-1.5 rounded-full border px-3 py-1.5 text-xs font-medium transition-all active:scale-[0.98] cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring',
+                          isCurrent
+                            ? 'border-primary bg-primary text-primary-foreground shadow-2xs'
+                            : 'border-border bg-card text-muted-foreground hover:border-primary/40 hover:text-foreground',
+                        )}
+                      >
+                        <span className="whitespace-nowrap">{section.title}</span>
+                        <span
+                          className={cn(
+                            'tabular-nums text-[10px]',
+                            isCurrent
+                              ? 'text-primary-foreground/80'
+                              : 'text-muted-foreground/80',
+                          )}
+                        >
+                          {items.length}
+                        </span>
+                      </button>
+                    );
+                  })}
+                </nav>
+              )}
+
               {/* 第二層：摺疊面板 (Accordion) */}
               <Accordion
                 type="multiple"
@@ -621,49 +748,79 @@ export function App() {
                 }
                 className="flex flex-col gap-3.5"
               >
-                {tabSections.map(({ section, items }) => (
-                  <AccordionItem
-                    key={section.id}
-                    value={section.id}
-                    id={`section-${section.id}`}
-                    className="scroll-mt-36"
-                  >
-                    <AccordionTrigger>
-                      <div className="flex flex-col gap-0.5">
-                        <div className="flex flex-wrap items-center gap-2">
-                          <span className="text-base font-semibold text-foreground">
-                            {section.title}
-                          </span>
-                          <Badge variant="outline">{items.length} 項</Badge>
+                {tabSections.map(({ section, items }) => {
+                  const isThisCopied = isLinkCopied && copiedSectionId === section.id;
+                  return (
+                    <AccordionItem
+                      key={section.id}
+                      value={section.id}
+                      id={`section-${section.id}`}
+                      className="scroll-mt-36"
+                    >
+                      <AccordionTrigger
+                        action={
+                          <button
+                            type="button"
+                            onClick={() => handleCopySectionLink(section.id)}
+                            aria-label={`複製「${section.title}」分享連結`}
+                            title="複製此區塊直達連結，貼到 LINE 群組即可直接開啟"
+                            className={cn(
+                              'inline-flex h-7 items-center gap-1 rounded-md border px-2 text-[11px] font-medium transition-all active:scale-[0.97] cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring',
+                              isThisCopied
+                                ? 'border-emerald-300 bg-emerald-50 text-emerald-700'
+                                : 'border-border/80 bg-background text-muted-foreground hover:border-primary/40 hover:text-primary',
+                            )}
+                          >
+                            {isThisCopied ? (
+                              <>
+                                <Check className="h-3 w-3" />
+                                <span>已複製</span>
+                              </>
+                            ) : (
+                              <>
+                                <Link2 className="h-3 w-3" />
+                                <span className="hidden sm:inline">複製連結</span>
+                              </>
+                            )}
+                          </button>
+                        }
+                      >
+                        <div className="flex flex-col gap-0.5">
+                          <div className="flex flex-wrap items-center gap-2">
+                            <span className="text-base font-semibold text-foreground">
+                              {section.title}
+                            </span>
+                            <Badge variant="outline">{items.length} 項</Badge>
+                          </div>
+                          {section.subtitle && (
+                            <span className="text-xs font-normal text-muted-foreground">
+                              {section.subtitle}
+                            </span>
+                          )}
                         </div>
-                        {section.subtitle && (
-                          <span className="text-xs font-normal text-muted-foreground">
-                            {section.subtitle}
-                          </span>
+                      </AccordionTrigger>
+                      <AccordionContent>
+                        {items.length === 0 ? (
+                          <p className="py-4 text-center text-sm text-muted-foreground">
+                            此區塊目前尚無啟用項目。
+                          </p>
+                        ) : section.id === 'phase5-notes' ? (
+                          <Phase5NotesSection
+                            items={items}
+                            selectedTags={selectedTags}
+                            onToggleTag={handleToggleTag}
+                          />
+                        ) : (
+                          <PortalCardGrid
+                            items={items}
+                            selectedTags={selectedTags}
+                            onToggleTag={handleToggleTag}
+                          />
                         )}
-                      </div>
-                    </AccordionTrigger>
-                    <AccordionContent>
-                      {items.length === 0 ? (
-                        <p className="py-4 text-center text-sm text-muted-foreground">
-                          此區塊目前尚無啟用項目。
-                        </p>
-                      ) : section.id === 'phase5-notes' ? (
-                        <Phase5NotesSection
-                          items={items}
-                          selectedTags={selectedTags}
-                          onToggleTag={handleToggleTag}
-                        />
-                      ) : (
-                        <PortalCardGrid
-                          items={items}
-                          selectedTags={selectedTags}
-                          onToggleTag={handleToggleTag}
-                        />
-                      )}
-                    </AccordionContent>
-                  </AccordionItem>
-                ))}
+                      </AccordionContent>
+                    </AccordionItem>
+                  );
+                })}
               </Accordion>
             </section>
           </div>
