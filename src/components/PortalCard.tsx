@@ -101,37 +101,32 @@ export function PortalCard({ item, selectedTags, onToggleTag }: PortalCardProps)
     }, 2000);
   }
 
-  const isPinnedNotice = item.type === 'notice' && item.pinned;
+  const isPinnedNotice = item.type === 'notice' && Boolean(item.pinned);
   const isFullWidthBanner =
     (item.type === 'notice' || item.type === 'copy') && Boolean(item.fullWidth);
-  const isDangerBanner = item.type === 'notice' && isFullWidthBanner && item.noteLevel === 'danger';
   const displayedNote = activeCopyVariant?.note ?? item.note;
 
   return (
     <article
       className={cn(
-        'card-surface flex flex-col gap-3 rounded-xl border bg-card p-4',
+        'card-surface flex flex-col gap-3 rounded-xl border p-4',
         isFullWidthBanner && 'md:col-span-2',
-        isDangerBanner
-          ? 'border-red-300/90 bg-red-50/25'
-          : isFullWidthBanner && item.type === 'notice'
-            ? 'border-primary/35 bg-primary/[0.025]'
-            : isPinnedNotice
-              ? 'border-primary/35 bg-primary/[0.025]'
-              : 'border-border hover:border-primary/25',
+        isPinnedNotice
+          ? 'border-primary/35 border-t-2 border-t-primary bg-primary/[0.03]'
+          : 'border-border bg-card hover:border-primary/25',
       )}
     >
       {/* 標題與標籤列 */}
       <div className="flex flex-col gap-2">
         <div className="flex flex-wrap items-start justify-between gap-2">
-          <div className="flex items-center gap-2">
+          <div className="flex flex-wrap items-center gap-2">
             {item.type === 'notice' && (
               <span
                 className={cn(
                   'inline-flex h-6 w-6 shrink-0 items-center justify-center rounded-md',
                   isPinnedNotice
                     ? 'bg-primary text-primary-foreground'
-                    : 'bg-secondary text-secondary-foreground',
+                    : 'bg-muted text-muted-foreground',
                 )}
               >
                 {isPinnedNotice ? (
@@ -144,6 +139,18 @@ export function PortalCard({ item, selectedTags, onToggleTag }: PortalCardProps)
             <h4 className="text-balance text-base font-semibold leading-snug tracking-[-0.015em] text-foreground">
               {item.title}
             </h4>
+            {item.type === 'notice' && (
+              <span
+                className={cn(
+                  'inline-flex shrink-0 items-center rounded-full border px-2 py-0.5 text-[11px] font-medium leading-none',
+                  isPinnedNotice
+                    ? 'border-primary/25 bg-primary/10 text-primary'
+                    : 'border-border/80 bg-muted/70 text-muted-foreground',
+                )}
+              >
+                {isPinnedNotice ? '置頂' : '規範速查'}
+              </span>
+            )}
           </div>
 
           {item.updatedAt && (
