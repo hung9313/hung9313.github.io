@@ -762,25 +762,27 @@ export function App() {
                           <button
                             type="button"
                             onClick={() => handleCopySectionLink(section.id)}
-                            aria-label={`複製「${section.title}」分享連結`}
-                            title="複製此區塊直達連結，貼到 LINE 群組即可直接開啟"
+                            aria-label={
+                              isThisCopied
+                                ? `已複製「${section.title}」分享連結`
+                                : `複製「${section.title}」分享連結`
+                            }
+                            title={
+                              isThisCopied
+                                ? '已複製區塊連結'
+                                : '複製此區塊直達連結'
+                            }
                             className={cn(
-                              'inline-flex h-7 items-center gap-1 rounded-md border px-2 text-[11px] font-medium transition-all active:scale-[0.97] cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring',
+                              'inline-flex h-7 w-7 items-center justify-center rounded-md border transition-all active:scale-[0.95] cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring',
                               isThisCopied
                                 ? 'border-emerald-300 bg-emerald-50 text-emerald-700'
                                 : 'border-border/80 bg-background text-muted-foreground hover:border-primary/40 hover:text-primary',
                             )}
                           >
                             {isThisCopied ? (
-                              <>
-                                <Check className="h-3 w-3" />
-                                <span>已複製</span>
-                              </>
+                              <Check className="h-3.5 w-3.5" />
                             ) : (
-                              <>
-                                <Link2 className="h-3 w-3" />
-                                <span className="hidden sm:inline">複製連結</span>
-                              </>
+                              <Link2 className="h-3.5 w-3.5" />
                             )}
                           </button>
                         }
