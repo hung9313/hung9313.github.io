@@ -1,0 +1,47 @@
+Copyright (c) 2026 hung9313. All Rights Reserved.
+
+Notice of Proprietary Rights
+----------------------------
+Although this repository is publicly accessible solely for static site hosting
+via GitHub Pages, it is NOT licensed as open-source software.
+
+Without prior written permission from the copyright holder, you may not copy,
+modify, merge, publish, distribute, sublicense, sell, or otherwise use any
+source code, configuration, or portal content (including `src/data/data.json`)
+contained in this repository, in whole or in part, for any commercial or
+non-commercial purpose.
+
+Third-Party and External Materials
+----------------------------------
+All forms, templates, operational manuals, training documents, screenshots, and
+public-sector files located in `public/files/` and `public/media/` remain the
+intellectual property of their respective owners (including but not limited to
+partner companies, legal representatives, third-party system vendors, real
+estate guilds, and government agencies). No rights or licenses to those
+materials are granted by this repository.
+
+Open-Source Dependencies
+------------------------
+Third-party packages listed in `package.json` are governed by their respective
+open-source licenses.
+
+================================================================================
+
+版權聲明（保留所有權利 / All Rights Reserved）
+----------------------------------------------
+Copyright (c) 2026 hung9313. 保留所有權利。
+
+本儲存庫僅因使用 GitHub Pages 靜態託管而設為公開，並不代表授予任何開源授權。
+未經著作權人事先書面同意，不得以任何形式重製、修改、公開傳輸、散布、再授權或
+商業使用本儲存庫內之程式碼、設定檔及站台資料（包含 `src/data/data.json`）。
+
+第三方與外部文件聲明
+--------------------
+本儲存庫 `public/files/` 與 `public/media/` 目錄內之各式表單、範本、系統手冊、
+教育訓練教材、截圖及公部門文件，其著作權均歸原權利人（含合作公司、相關專業人
+士、系統商、公會或政府機關）所有，僅供內部作業查閱，本儲存庫不授予任何使用或
+轉載授權。
+
+開源相依套件
+------------
+`package.json` 所列之第三方開源套件，各自依其原開源授權條款規範。
