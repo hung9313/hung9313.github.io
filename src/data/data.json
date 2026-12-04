@@ -1527,68 +1527,128 @@
       "active": true
     },
     {
-      "id": "ct-phase41-proxy-notes",
+      "id": "ct-phase41-proxy-new",
       "tabId": "contracts",
       "sectionId": "phase41-notes",
       "order": 2,
       "type": "link",
-      "title": "4.1 期－代租附註書（新戶／神桌條款／現轉公證與不公證）",
-      "description": "適用 4.1 期代租案件，依新戶、神桌條款、現轉是否公證選用對應範本。",
+      "title": "4.1期-附註書-代租(新戶)",
+      "description": "適用 4.1 期代租新戶案件（不安置神桌）。",
       "tags": ["4.1期", "代租", "附註書", "下載"],
       "links": [
         {
-          "label": "代租（新戶，.docx）",
+          "label": "下載 Word 檔 (.docx)",
           "url": "./files/forms/phase41-notes/proxy-new.docx",
           "downloadName": "4.1期-附註書-代租(新戶).docx",
           "variant": "download"
-        },
+        }
+      ],
+      "note": "!!!!!!只要修改綠色標記處其他不要動!!!!!!",
+      "noteLevel": "danger",
+      "active": true
+    },
+    {
+      "id": "ct-phase41-proxy-new-altar",
+      "tabId": "contracts",
+      "sectionId": "phase41-notes",
+      "order": 3,
+      "type": "link",
+      "title": "4.1期-附註書-代租(新戶)(有神桌條款)",
+      "description": "適用 4.1 期代租新戶案件，含可安置神明桌及退租油漆還原條款。",
+      "tags": ["4.1期", "代租", "附註書", "下載"],
+      "links": [
         {
-          "label": "代租（新戶＋神桌條款，.docx）",
+          "label": "下載 Word 檔 (.docx)",
           "url": "./files/forms/phase41-notes/proxy-new-altar.docx",
           "downloadName": "4.1期-附註書-代租(新戶)(有神桌條款).docx",
           "variant": "download"
-        },
+        }
+      ],
+      "note": "!!!!!!只要修改綠色標記處其他不要動!!!!!!",
+      "noteLevel": "danger",
+      "active": true
+    },
+    {
+      "id": "ct-phase41-proxy-transfer-notarized",
+      "tabId": "contracts",
+      "sectionId": "phase41-notes",
+      "order": 4,
+      "type": "link",
+      "title": "4.1期-附註書-代租(現轉)(要公證)",
+      "description": "適用 4.1 期代租現轉案件（舊識／需辦理公證）。",
+      "tags": ["4.1期", "代租", "附註書", "下載"],
+      "links": [
         {
-          "label": "代租（現轉・要公證，.docx）",
+          "label": "下載 Word 檔 (.docx)",
           "url": "./files/forms/phase41-notes/proxy-transfer-notarized.docx",
           "downloadName": "4.1期-附註書-代租(現轉)(要公證).docx",
           "variant": "download"
-        },
+        }
+      ],
+      "note": "!!!!!!只要修改綠色標記處其他不要動!!!!!!",
+      "noteLevel": "danger",
+      "active": true
+    },
+    {
+      "id": "ct-phase41-proxy-transfer-unnotarized",
+      "tabId": "contracts",
+      "sectionId": "phase41-notes",
+      "order": 5,
+      "type": "link",
+      "title": "4.1期-附註書-代租(現轉)(不公證)",
+      "description": "適用 4.1 期代租現轉案件（舊識／無需辦理律師公證）。",
+      "tags": ["4.1期", "代租", "附註書", "下載"],
+      "links": [
         {
-          "label": "代租（現轉・不公證，.docx）",
+          "label": "下載 Word 檔 (.docx)",
           "url": "./files/forms/phase41-notes/proxy-transfer-unnotarized.docx",
           "downloadName": "4.1期-附註書-代租(現轉)(不公證).docx",
           "variant": "download"
         }
       ],
-      "note": "只要修改綠色標記處，其他不要動！",
+      "note": "!!!!!!只要修改綠色標記處其他不要動!!!!!!",
       "noteLevel": "danger",
       "active": true
     },
     {
-      "id": "ct-phase41-sublease-notes",
+      "id": "ct-phase41-sublease-transfer",
       "tabId": "contracts",
       "sectionId": "phase41-notes",
-      "order": 3,
+      "order": 6,
       "type": "link",
-      "title": "4.1 期－包租附註書（新戶／現轉）",
-      "description": "適用 4.1 期包租案件之新戶與現轉附註書範本。",
+      "title": "4.1期-附註書-包租(現轉)",
+      "description": "適用 4.1 期包租現轉案件（含五泰公司大小章）。",
       "tags": ["4.1期", "包租", "附註書", "下載"],
       "links": [
         {
-          "label": "包租（新戶，.docx）",
-          "url": "./files/forms/phase41-notes/sublease-new.docx",
-          "downloadName": "4.1期-附註書-包租(新戶).docx",
-          "variant": "download"
-        },
-        {
-          "label": "包租（現轉，.docx）",
+          "label": "下載 Word 檔 (.docx)",
           "url": "./files/forms/phase41-notes/sublease-transfer.docx",
           "downloadName": "4.1期-附註書-包租(現轉).docx",
           "variant": "download"
         }
       ],
-      "note": "只要修改綠色標記處，其他不要動！",
+      "note": "!!!!!!只要修改綠色標記處其他不要動!!!!!!",
+      "noteLevel": "danger",
+      "active": true
+    },
+    {
+      "id": "ct-phase41-sublease-new",
+      "tabId": "contracts",
+      "sectionId": "phase41-notes",
+      "order": 7,
+      "type": "link",
+      "title": "4.1期-附註書-包租(新戶)",
+      "description": "適用 4.1 期包租新戶案件（含五泰公司大小章）。",
+      "tags": ["4.1期", "包租", "附註書", "下載"],
+      "links": [
+        {
+          "label": "下載 Word 檔 (.docx)",
+          "url": "./files/forms/phase41-notes/sublease-new.docx",
+          "downloadName": "4.1期-附註書-包租(新戶).docx",
+          "variant": "download"
+        }
+      ],
+      "note": "!!!!!!只要修改綠色標記處其他不要動!!!!!!",
       "noteLevel": "danger",
       "active": true
     },
