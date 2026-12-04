@@ -13,6 +13,7 @@ import {
   ZoomIn,
 } from 'lucide-react';
 import { useEffect, useRef, useState } from 'react';
+import { RichText } from '@/components/RichText';
 import { Badge } from '@/components/ui/badge';
 import { Button } from '@/components/ui/button';
 import type { PortalItem } from '@/lib/schema';
@@ -154,7 +155,7 @@ export function PortalCard({ item, selectedTags, onToggleTag }: PortalCardProps)
 
         {item.description && (
           <p className="text-sm leading-relaxed whitespace-pre-line text-muted-foreground">
-            {item.description}
+            <RichText text={item.description} />
           </p>
         )}
       </div>
@@ -181,7 +182,9 @@ export function PortalCard({ item, selectedTags, onToggleTag }: PortalCardProps)
                 {block.lines.map((line, lIdx) => (
                   <li key={`${bIdx}-${lIdx}`} className="flex items-start gap-1.5">
                     <span className="mt-1.5 h-1 w-1 shrink-0 rounded-full bg-primary/60" />
-                    <span>{line}</span>
+                    <span>
+                      <RichText text={line} />
+                    </span>
                   </li>
                 ))}
               </ul>
@@ -192,7 +195,7 @@ export function PortalCard({ item, selectedTags, onToggleTag }: PortalCardProps)
 
       {item.type === 'notice' && item.content && (
         <div className="rounded-lg border border-border/70 bg-muted/40 px-3.5 py-3 text-sm leading-relaxed whitespace-pre-line text-foreground">
-          {item.content}
+          <RichText text={item.content} />
         </div>
       )}
 
@@ -359,7 +362,12 @@ export function PortalCard({ item, selectedTags, onToggleTag }: PortalCardProps)
           ) : (
             <Info className="mt-0.5 h-4 w-4 shrink-0 text-amber-600" />
           )}
-          <span className="whitespace-pre-line font-medium">{displayedNote}</span>
+          <span className="whitespace-pre-line font-medium">
+            <RichText
+              text={displayedNote}
+              tone={item.noteLevel === 'danger' ? 'danger' : 'amber'}
+            />
+          </span>
         </div>
       )}
 

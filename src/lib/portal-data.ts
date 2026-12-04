@@ -1,3 +1,4 @@
+import { stripRichMarkers } from './rich-text';
 import type { PortalData, PortalItem, Section, Tab } from './schema';
 
 export interface ResolvedSection {
@@ -92,7 +93,7 @@ function getSearchableText(item: PortalItem, tabLabel: string, sectionTitle: str
   } else if (item.type === 'link') {
     parts.push(item.links.map((l) => l.label).join(' '));
   }
-  return parts.join(' ').toLowerCase();
+  return stripRichMarkers(parts.join(' ')).toLowerCase();
 }
 
 export function matchesFilters(
