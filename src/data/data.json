@@ -233,7 +233,7 @@
       "tags": ["雲端", "常用"],
       "links": [
         {
-          "label": "開啟廠商專區資料夾",
+          "label": "開啟廠商專區資料夾 🔒",
           "url": "https://drive.google.com/drive/folders/1FV9LEwxNfYAs5nTYDSAehS6-5KvmS2pR?usp=sharing",
           "variant": "secondary"
         }
@@ -271,7 +271,7 @@
       "tags": ["委託書", "開發", "SOP"],
       "links": [
         {
-          "label": "簽委託注意事項單",
+          "label": "簽委託注意事項單 🔒",
           "url": "https://drive.google.com/file/d/1RcWdxUqNEkOgu-1qoYQ2x3HxOg5kl5yE/view?usp=drive_link",
           "variant": "primary"
         },
@@ -282,7 +282,7 @@
           "downloadName": "社宅委託流程與填寫示範.pdf"
         },
         {
-          "label": "使用用途查詢說明範例",
+          "label": "使用用途查詢說明範例 🔒",
           "url": "https://drive.google.com/file/d/1bH2Vt77jUvQu0nZJmvkHmNn0X8msUwK0/view?usp=sharing",
           "variant": "secondary"
         }
@@ -433,7 +433,7 @@
       "links": [
         {
           "label": "開啟財調表單（租客資格）",
-          "url": "https://docs.google.com/forms/d/1zGaWxfCBY2Gf07BQg3DFeR6pUxa_SLL431qs5ZALcK8/edit",
+          "url": "https://docs.google.com/forms/d/e/1FAIpQLSc1OlUVhAij9uwaj1RB3rpYzo8EJmV7yV1a0DjMP-wQZdI9eg/viewform?usp=preview",
           "variant": "primary"
         }
       ],
@@ -2163,7 +2163,7 @@
           "downloadName": "賴律師本人不到印鑑證明授權書(三、六).pdf"
         },
         {
-          "label": "里長證明書（三、六）",
+          "label": "里長證明書（三、六） 🔒",
           "url": "https://drive.google.com/file/d/16AgC1g2823KH3mxoAN5s8-A9_KSoIZ-v/view?usp=sharing",
           "variant": "download"
         }
@@ -2242,12 +2242,12 @@
           "variant": "primary"
         },
         {
-          "label": "香蕉系統教學影片",
+          "label": "香蕉系統教學影片 🔒",
           "url": "https://drive.google.com/file/d/1uaigtYNcKtk3NJgysPrsCIkzTtCmiNhz/view?usp=drive_link",
           "variant": "secondary"
         },
         {
-          "label": "2-1 教學影片",
+          "label": "2-1 教學影片 🔒",
           "url": "https://drive.google.com/file/d/1ulyRkNOtgfKwLsEKGGtmji2Ft93cy_Ey/view?usp=drive_link",
           "variant": "secondary"
         }
@@ -2358,7 +2358,7 @@
           "downloadName": "嘉禾續約操作手冊.pdf"
         },
         {
-          "label": "委託後嘉禾 KEY-IN 影片",
+          "label": "委託後嘉禾 KEY-IN 影片 🔒",
           "url": "https://drive.google.com/file/d/1wodp-SOOYO9W-4gkZO6OW7bc38ocr4lB/view?usp=sharing",
           "variant": "secondary"
         }
@@ -2514,7 +2514,7 @@
       ],
       "links": [
         {
-          "label": "社宅流程圖（五個節點）",
+          "label": "社宅流程圖（五個節點） 🔒",
           "url": "https://drive.google.com/file/d/1UepYWRlqAau7KuwI7vtX_NUSAkqqsRgr/view?usp=drive_link",
           "variant": "secondary"
         },
@@ -2689,7 +2689,7 @@
       "tags": ["外部文件", "雲端"],
       "links": [
         {
-          "label": "開啟外部文件區",
+          "label": "開啟外部文件區 🔒",
           "url": "https://drive.google.com/drive/folders/15HxOq16p4ejsaShV83rxPeuO6ROTK-jy?usp=sharing",
           "variant": "secondary"
         }
@@ -2724,7 +2724,7 @@
           "variant": "secondary"
         },
         {
-          "label": "開啟廣告文宣區",
+          "label": "開啟廣告文宣區 🔒",
           "url": "https://drive.google.com/drive/folders/1Y9_rU2_jVsGaZspWSQwUoChp_3cEoiEn?usp=sharing",
           "variant": "secondary"
         }
