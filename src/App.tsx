@@ -30,6 +30,10 @@ import {
   searchAcrossAllTabs,
 } from '@/lib/portal-data';
 import { PortalDataSchema, type PortalData } from '@/lib/schema';
+import {
+  createScrollSpyController,
+  resolveActiveSectionId,
+} from '@/lib/scroll-spy';
 import { cn } from '@/lib/utils';
 
 const portalData: PortalData = PortalDataSchema.parse(rawData);
@@ -72,6 +76,7 @@ export function App() {
   });
 
   const searchInputRef = useRef<HTMLInputElement>(null);
+  const scrollSpyRef = useRef(createScrollSpyController({ lockDurationMs: 750 }));
 
   useEffect(() => {
     document.title = portalData.site.title;
@@ -119,31 +124,56 @@ export function App() {
     [isGlobalSearching, searchQuery, selectedTags],
   );
 
-  // 捲動時自動同步桌機左側 TOC 高亮
+  // 捲動時自動同步桌機左側 TOC 高亮（採全區塊座標判定＋跳轉鎖定，避免平滑捲動期間閃跳）
   useEffect(() => {
     if (isGlobalSearching || tabSections.length === 0) return;
-    if (typeof IntersectionObserver === 'undefined') return;
 
-    const elements = tabSections
-      .map(({ section }) => document.getElementById(`section-${section.id}`))
-      .filter((el): el is HTMLElement => el !== null);
-    if (elements.length === 0) return;
+    let rafId: number | null = null;
+    const sectionIds = tabSections.map(({ section }) => section.id);
 
-    const observer = new IntersectionObserver(
-      (entries) => {
-        const visible = entries
-          .filter((entry) => entry.isIntersecting)
-          .sort((a, b) => a.boundingClientRect.top - b.boundingClientRect.top);
-        if (visible.length > 0) {
-          const id = visible[0].target.id.replace(/^section-/, '');
-          setActiveSectionId(id);
-        }
-      },
-      { rootMargin: '-140px 0px -55% 0px', threshold: 0.01 },
-    );
+    function syncActiveSection() {
+      rafId = null;
+      if (scrollSpyRef.current.isLocked()) return;
 
-    for (const el of elements) observer.observe(el);
-    return () => observer.disconnect();
+      const positions = sectionIds
+        .map((id) => {
+          const el = document.getElementById(`section-${id}`);
+          return el ? { id, top: el.getBoundingClientRect().top } : null;
+        })
+        .filter((item): item is { id: string; top: number } => item !== null);
+
+      const candidate = resolveActiveSectionId(positions, {
+        offsetTop: 156,
+        scrollY: window.scrollY,
+        viewportHeight: window.innerHeight,
+        docHeight: document.documentElement.scrollHeight,
+      });
+
+      const next = scrollSpyRef.current.resolve(candidate);
+      if (next) {
+        setActiveSectionId((prev) => (prev === next ? prev : next));
+      }
+    }
+
+    function onScroll() {
+      if (rafId !== null) return;
+      rafId = window.requestAnimationFrame(syncActiveSection);
+    }
+
+    function onUserInteract() {
+      scrollSpyRef.current.releaseLock();
+    }
+
+    window.addEventListener('scroll', onScroll, { passive: true });
+    window.addEventListener('wheel', onUserInteract, { passive: true });
+    window.addEventListener('touchstart', onUserInteract, { passive: true });
+
+    return () => {
+      if (rafId !== null) window.cancelAnimationFrame(rafId);
+      window.removeEventListener('scroll', onScroll);
+      window.removeEventListener('wheel', onUserInteract);
+      window.removeEventListener('touchstart', onUserInteract);
+    };
   }, [activeTabId, isGlobalSearching, tabSections]);
 
   const currentOpenSections = openSectionsByTab[activeTabId] ?? [];
@@ -159,6 +189,7 @@ export function App() {
   }
 
   function handleTabChange(tabId: string) {
+    scrollSpyRef.current.releaseLock();
     setActiveTabId(tabId);
     const targetTab = sortedTabs.find((t) => t.id === tabId);
     const firstSection = targetTab
@@ -180,6 +211,7 @@ export function App() {
   }
 
   function handleJumpToSection(sectionId: string) {
+    scrollSpyRef.current.lockTo(sectionId);
     setActiveSectionId(sectionId);
     setOpenSectionsByTab((prev) => {
       const existing = prev[activeTabId] ?? [];
