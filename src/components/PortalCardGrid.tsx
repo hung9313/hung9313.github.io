@@ -1,14 +1,11 @@
 import { PortalCard } from '@/components/PortalCard';
+import { isFullWidthItem } from '@/lib/card-model';
 import type { PortalItem } from '@/lib/schema';
 
 interface PortalCardGridProps {
   items: PortalItem[];
   selectedTags: string[];
   onToggleTag: (tag: string) => void;
-}
-
-function isFullWidthItem(item: PortalItem): boolean {
-  return (item.type === 'notice' || item.type === 'copy') && Boolean(item.fullWidth);
 }
 
 /**

@@ -1,22 +1,26 @@
 import {
   AlertTriangle,
   Check,
-  ChevronLeft,
-  ChevronRight,
   Copy,
   Download,
   ExternalLink,
   Info,
   Megaphone,
   Pin,
-  X,
   ZoomIn,
 } from 'lucide-react';
-import { useEffect, useRef, useState } from 'react';
+import { useState } from 'react';
+import { ImageLightbox } from '@/components/ImageLightbox';
 import { RichText } from '@/components/RichText';
 import { Badge } from '@/components/ui/badge';
 import { Button } from '@/components/ui/button';
+import {
+  isMustReadTag,
+  resolveActionLink,
+  resolveCardModel,
+} from '@/lib/card-model';
 import type { PortalItem } from '@/lib/schema';
+import { useClipboardCopy } from '@/lib/use-clipboard';
 import { cn } from '@/lib/utils';
 
 interface PortalCardProps {
@@ -26,91 +30,27 @@ interface PortalCardProps {
 }
 
 export function PortalCard({ item, selectedTags, onToggleTag }: PortalCardProps) {
-  const [copied, setCopied] = useState(false);
   const [activeVariantIndex, setActiveVariantIndex] = useState(0);
   const [lightboxIndex, setLightboxIndex] = useState<number | null>(null);
-  const copyTimerRef = useRef<number | null>(null);
-  const lightboxCloseRef = useRef<HTMLButtonElement | null>(null);
+  const { copied, copy, resetCopied } = useClipboardCopy();
 
   const images = item.images ?? [];
-  const copyVariants =
-    item.type === 'copy' && item.copyVariants && item.copyVariants.length > 0
-      ? item.copyVariants
-      : null;
-  const activeCopyVariant = copyVariants
-    ? (copyVariants[activeVariantIndex] ?? copyVariants[0])
-    : null;
-
-  useEffect(() => {
-    return () => {
-      if (copyTimerRef.current !== null) {
-        window.clearTimeout(copyTimerRef.current);
-      }
-    };
-  }, []);
-
-  useEffect(() => {
-    if (lightboxIndex === null) return;
-    const prevOverflow = document.body.style.overflow;
-    document.body.style.overflow = 'hidden';
-    lightboxCloseRef.current?.focus();
-
-    function onKeyDown(e: KeyboardEvent) {
-      if (e.key === 'Escape') {
-        setLightboxIndex(null);
-      } else if (e.key === 'ArrowRight' && images.length > 1) {
-        setLightboxIndex((prev) =>
-          prev === null ? null : (prev + 1) % images.length,
-        );
-      } else if (e.key === 'ArrowLeft' && images.length > 1) {
-        setLightboxIndex((prev) =>
-          prev === null ? null : (prev - 1 + images.length) % images.length,
-        );
-      }
-    }
-    window.addEventListener('keydown', onKeyDown);
-    return () => {
-      document.body.style.overflow = prevOverflow;
-      window.removeEventListener('keydown', onKeyDown);
-    };
-  }, [lightboxIndex, images.length]);
-
-  async function handleCopy(text: string) {
-    let ok = false;
-    try {
-      await navigator.clipboard.writeText(text);
-      ok = true;
-    } catch {
-      const textarea = document.createElement('textarea');
-      textarea.value = text;
-      textarea.style.position = 'fixed';
-      textarea.style.opacity = '0';
-      document.body.appendChild(textarea);
-      textarea.select();
-      ok = document.execCommand('copy');
-      document.body.removeChild(textarea);
-    }
-    if (!ok) return;
-    setCopied(true);
-    if (copyTimerRef.current !== null) {
-      window.clearTimeout(copyTimerRef.current);
-    }
-    copyTimerRef.current = window.setTimeout(() => {
-      setCopied(false);
-      copyTimerRef.current = null;
-    }, 2000);
-  }
-
-  const isPinnedNotice = item.type === 'notice' && Boolean(item.pinned);
-  const isFullWidthBanner =
-    (item.type === 'notice' || item.type === 'copy') && Boolean(item.fullWidth);
-  const displayedNote = activeCopyVariant?.note ?? item.note;
+  const {
+    isPinnedNotice,
+    isFullWidth,
+    showBottomTags,
+    copyVariants,
+    copyPayload,
+    copyButtonIdleLabel,
+    copyButtonDoneLabel,
+    displayedNote,
+  } = resolveCardModel(item, activeVariantIndex);
 
   return (
     <article
       className={cn(
         'card-surface flex flex-col gap-3 rounded-xl border p-4',
-        isFullWidthBanner && 'md:col-span-2',
+        isFullWidth && 'md:col-span-2',
         isPinnedNotice
           ? 'border-primary/35 border-t-2 border-t-primary bg-primary/[0.03]'
           : 'border-border bg-card hover:border-primary/25',
@@ -209,40 +149,27 @@ export function PortalCard({ item, selectedTags, onToggleTag }: PortalCardProps)
       {item.type === 'link' && (
         <div className="flex flex-wrap gap-2 pt-0.5">
           {item.links.map((link) => {
-            const btnVariant =
-              link.variant === 'download'
-                ? 'download'
-                : link.variant === 'secondary'
-                  ? 'secondary'
-                  : 'default';
-            const isLocalFile = link.url.startsWith('./');
-            const isPlaceholder = link.url.startsWith('https://example.com');
+            const resolved = resolveActionLink(link);
             return (
               <Button
-                key={`${link.label}-${link.url}`}
-                variant={btnVariant}
+                key={`${resolved.label}-${resolved.url}`}
+                variant={resolved.btnVariant}
                 size="sm"
                 asChild
               >
                 <a
-                  href={link.url}
-                  {...(isLocalFile
-                    ? { download: link.downloadName ?? true }
+                  href={resolved.url}
+                  {...(resolved.isLocalFile
+                    ? { download: resolved.downloadName ?? true }
                     : { target: '_blank', rel: 'noopener noreferrer' })}
-                  title={
-                    isPlaceholder
-                      ? '範例佔位連結（請於 src/data/data.json 替換為正式網址）'
-                      : link.downloadName
-                        ? `下載 ${link.downloadName}`
-                        : link.url
-                  }
+                  title={resolved.tooltip}
                 >
-                  {link.variant === 'download' || isLocalFile ? (
+                  {resolved.isDownloadIcon ? (
                     <Download className="h-3.5 w-3.5" />
                   ) : (
                     <ExternalLink className="h-3.5 w-3.5" />
                   )}
-                  <span>{link.label}</span>
+                  <span>{resolved.label}</span>
                 </a>
               </Button>
             );
@@ -268,7 +195,7 @@ export function PortalCard({ item, selectedTags, onToggleTag }: PortalCardProps)
                     aria-selected={isSelected}
                     onClick={() => {
                       setActiveVariantIndex(idx);
-                      setCopied(false);
+                      resetCopied();
                     }}
                     className={cn(
                       'cursor-pointer rounded-md px-3 py-1.5 text-xs font-medium transition-all active:scale-[0.98] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring',
@@ -284,34 +211,24 @@ export function PortalCard({ item, selectedTags, onToggleTag }: PortalCardProps)
             </div>
           )}
           <pre className="subtle-scroll max-h-60 overflow-y-auto rounded-lg border border-border bg-muted/45 p-3 font-sans text-xs leading-relaxed whitespace-pre-wrap text-foreground">
-            {activeCopyVariant ? activeCopyVariant.text : item.copyText}
+            {copyPayload}
           </pre>
           <div className="flex items-center gap-2" aria-live="polite">
             <Button
               type="button"
               size="sm"
               variant={copied ? 'download' : 'default'}
-              onClick={() =>
-                handleCopy(activeCopyVariant ? activeCopyVariant.text : item.copyText)
-              }
+              onClick={() => copy(copyPayload)}
             >
               {copied ? (
                 <>
                   <Check className="h-3.5 w-3.5" />
-                  <span>
-                    {activeCopyVariant
-                      ? `已複製（${activeCopyVariant.label}）`
-                      : '已複製到剪貼簿'}
-                  </span>
+                  <span>{copyButtonDoneLabel}</span>
                 </>
               ) : (
                 <>
                   <Copy className="h-3.5 w-3.5" />
-                  <span>
-                    {activeCopyVariant
-                      ? `一鍵複製（${activeCopyVariant.label}）`
-                      : (item.copyLabel ?? '一鍵複製文案')}
-                  </span>
+                  <span>{copyButtonIdleLabel}</span>
                 </>
               )}
             </Button>
@@ -379,11 +296,11 @@ export function PortalCard({ item, selectedTags, onToggleTag }: PortalCardProps)
       )}
 
       {/* 底部極輕量標籤列（全寬置頂公告不顯示，保持畫面乾淨） */}
-      {!(item.type === 'notice' && isFullWidthBanner) && item.tags.length > 0 && (
+      {showBottomTags && (
         <div className="flex flex-wrap items-center gap-1.5 border-t border-border/50 pt-2.5">
           {item.tags.map((tag) => {
             const active = selectedTags.includes(tag);
-            const isMustRead = tag === '必看' || tag === '必辦';
+            const isMustRead = isMustReadTag(tag);
             return (
               <button
                 key={tag}
@@ -411,73 +328,11 @@ export function PortalCard({ item, selectedTags, onToggleTag }: PortalCardProps)
       )}
 
       {/* 圖片全螢幕放大燈箱 */}
-      {lightboxIndex !== null && images[lightboxIndex] && (
-        <div
-          role="dialog"
-          aria-modal="true"
-          aria-label={images[lightboxIndex].caption}
-          onClick={() => setLightboxIndex(null)}
-          className="fixed inset-0 z-50 flex flex-col items-center justify-center bg-black/85 p-4 backdrop-blur-xs"
-        >
-          <div
-            onClick={(e) => e.stopPropagation()}
-            className="relative flex max-h-[90vh] w-full max-w-5xl flex-col items-center gap-3"
-          >
-            <div className="flex w-full items-center justify-between gap-4 text-white">
-              <span className="text-sm font-medium">
-                {images[lightboxIndex].caption}
-                {images.length > 1 &&
-                  ` (${lightboxIndex + 1} / ${images.length})`}
-              </span>
-              <button
-                ref={lightboxCloseRef}
-                type="button"
-                onClick={() => setLightboxIndex(null)}
-                aria-label="關閉預覽"
-                className="inline-flex h-8 w-8 items-center justify-center rounded-full bg-white/15 text-white hover:bg-white/25 cursor-pointer"
-              >
-                <X className="h-4 w-4" />
-              </button>
-            </div>
-
-            <div className="relative flex max-h-[80vh] w-full items-center justify-center">
-              {images.length > 1 && (
-                <button
-                  type="button"
-                  onClick={() =>
-                    setLightboxIndex(
-                      (lightboxIndex - 1 + images.length) % images.length,
-                    )
-                  }
-                  aria-label="上一張"
-                  className="absolute left-2 z-10 inline-flex h-10 w-10 items-center justify-center rounded-full bg-black/60 text-white hover:bg-black/80 cursor-pointer"
-                >
-                  <ChevronLeft className="h-5 w-5" />
-                </button>
-              )}
-
-              <img
-                src={images[lightboxIndex].src}
-                alt={images[lightboxIndex].caption}
-                className="max-h-[80vh] max-w-full rounded-lg object-contain shadow-2xl"
-              />
-
-              {images.length > 1 && (
-                <button
-                  type="button"
-                  onClick={() =>
-                    setLightboxIndex((lightboxIndex + 1) % images.length)
-                  }
-                  aria-label="下一張"
-                  className="absolute right-2 z-10 inline-flex h-10 w-10 items-center justify-center rounded-full bg-black/60 text-white hover:bg-black/80 cursor-pointer"
-                >
-                  <ChevronRight className="h-5 w-5" />
-                </button>
-              )}
-            </div>
-          </div>
-        </div>
-      )}
+      <ImageLightbox
+        images={images}
+        activeIndex={lightboxIndex}
+        onChangeIndex={setLightboxIndex}
+      />
     </article>
   );
 }

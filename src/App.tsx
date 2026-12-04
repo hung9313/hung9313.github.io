@@ -23,46 +23,22 @@ import { Badge } from '@/components/ui/badge';
 import { Button } from '@/components/ui/button';
 import { Input } from '@/components/ui/input';
 import rawData from '@/data/data.json';
-import {
-  extractAvailableTags,
-  getTabSections,
-  groupAvailableTags,
-  searchAcrossAllTabs,
-} from '@/lib/portal-data';
-import { PortalDataSchema, type PortalData } from '@/lib/schema';
+import { createPortalCatalog } from '@/lib/portal-catalog';
 import {
   createScrollSpyController,
   resolveActiveSectionId,
 } from '@/lib/scroll-spy';
 import { cn } from '@/lib/utils';
 
-const portalData: PortalData = PortalDataSchema.parse(rawData);
-
-function getDefaultOpenSections(data: PortalData, tabId: string): string[] {
-  const tab = data.tabs.find((t) => t.id === tabId);
-  if (!tab) return [];
-  const sortedSections = [...tab.sections].sort((a, b) => a.order - b.order);
-  const explicit = sortedSections
-    .filter((s) => s.defaultOpen)
-    .map((s) => s.id);
-  if (explicit.length > 0) return explicit;
-  return sortedSections.length <= 2
-    ? sortedSections.map((s) => s.id)
-    : [sortedSections[0].id];
-}
+const catalog = createPortalCatalog(rawData);
 
 export function App() {
-  const sortedTabs = useMemo(
-    () => [...portalData.tabs].sort((a, b) => a.order - b.order),
-    [],
-  );
+  const sortedTabs = catalog.tabs;
 
   const [activeTabId, setActiveTabId] = useState<string>(sortedTabs[0]?.id ?? 'home');
-  const [activeSectionId, setActiveSectionId] = useState<string>(() => {
-    const firstSections = sortedTabs[0]?.sections ?? [];
-    const sorted = [...firstSections].sort((a, b) => a.order - b.order);
-    return sorted[0]?.id ?? '';
-  });
+  const [activeSectionId, setActiveSectionId] = useState<string>(() =>
+    catalog.getFirstSectionId(sortedTabs[0]?.id ?? 'home'),
+  );
   const [searchQuery, setSearchQuery] = useState('');
   const [selectedTags, setSelectedTags] = useState<string[]>([]);
   const [showAllTags, setShowAllTags] = useState(false);
@@ -70,7 +46,7 @@ export function App() {
   const [openSectionsByTab, setOpenSectionsByTab] = useState<Record<string, string[]>>(() => {
     const initial: Record<string, string[]> = {};
     for (const tab of sortedTabs) {
-      initial[tab.id] = getDefaultOpenSections(portalData, tab.id);
+      initial[tab.id] = catalog.getDefaultOpenSections(tab.id);
     }
     return initial;
   });
@@ -79,7 +55,7 @@ export function App() {
   const scrollSpyRef = useRef(createScrollSpyController({ lockDurationMs: 750 }));
 
   useEffect(() => {
-    document.title = portalData.site.title;
+    document.title = catalog.site.title;
   }, []);
 
   // 快捷鍵 Cmd/Ctrl + K 快速聚焦全域搜尋
@@ -96,13 +72,9 @@ export function App() {
 
   const isGlobalSearching =
     searchQuery.trim().length > 0 || selectedTags.length > 0;
-  const activeTab = sortedTabs.find((t) => t.id === activeTabId) ?? sortedTabs[0];
+  const activeTab = catalog.getTab(activeTabId) ?? sortedTabs[0];
 
-  // 永遠顯示全站所有啟用標籤，自動分為：縣市、期別／方案、其他主題
-  const groupedTags = useMemo(
-    () => groupAvailableTags(extractAvailableTags(portalData)),
-    [],
-  );
+  const groupedTags = catalog.groupedTags;
 
   const hasAnyTags =
     groupedTags.regions.length > 0 ||
@@ -110,16 +82,13 @@ export function App() {
     groupedTags.others.length > 0;
 
   // 一般瀏覽模式：目前分頁的所有次分類與卡片
-  const tabSections = useMemo(
-    () => getTabSections(portalData, activeTabId, []),
-    [activeTabId],
-  );
+  const tabSections = catalog.getTabSections(activeTabId);
 
-  // 全域搜尋／跨分頁標籤篩選模式：跨 5 分頁即時結果（自動去重）
+  // 全域搜尋／跨分頁標籤篩選模式：跨 5 分頁即時結果（含 copyVariants，自動去重）
   const globalResults = useMemo(
     () =>
       isGlobalSearching
-        ? searchAcrossAllTabs(portalData, searchQuery, selectedTags)
+        ? catalog.search(searchQuery, selectedTags)
         : { groups: [], totalCount: 0 },
     [isGlobalSearching, searchQuery, selectedTags],
   );
@@ -191,11 +160,7 @@ export function App() {
   function handleTabChange(tabId: string) {
     scrollSpyRef.current.releaseLock();
     setActiveTabId(tabId);
-    const targetTab = sortedTabs.find((t) => t.id === tabId);
-    const firstSection = targetTab
-      ? [...targetTab.sections].sort((a, b) => a.order - b.order)[0]
-      : undefined;
-    setActiveSectionId(firstSection?.id ?? '');
+    setActiveSectionId(catalog.getFirstSectionId(tabId));
     setSelectedTags([]);
     setShowAllTags(false);
     if (isGlobalSearching) {
@@ -226,7 +191,7 @@ export function App() {
     });
   }
 
-  const quickBarItems = portalData.site.quickBar ?? [];
+  const quickBarItems = catalog.site.quickBar ?? [];
 
   return (
     <div className="min-h-[100dvh] flex flex-col bg-background text-foreground">
@@ -303,14 +268,14 @@ export function App() {
             <div className="flex flex-col gap-0.5">
               <div className="flex items-center gap-2.5">
                 <h1 className="text-lg font-bold tracking-tight text-foreground sm:text-xl">
-                  {portalData.site.title}
+                  {catalog.site.title}
                 </h1>
                 <Badge variant="outline" className="hidden sm:inline-flex">
-                  更新 {portalData.site.lastUpdated}
+                  更新 {catalog.site.lastUpdated}
                 </Badge>
               </div>
               <p className="text-xs text-muted-foreground sm:text-sm">
-                {portalData.site.subtitle}
+                {catalog.site.subtitle}
               </p>
             </div>
 
@@ -706,7 +671,7 @@ export function App() {
       </main>
 
       <footer className="mt-8 border-t border-border bg-card/70 py-4 text-center text-xs text-muted-foreground">
-        {portalData.site.title}・內部業務作業專用・最後更新：{portalData.site.lastUpdated}
+        {catalog.site.title}・內部業務作業專用・最後更新：{catalog.site.lastUpdated}
       </footer>
     </div>
   );
