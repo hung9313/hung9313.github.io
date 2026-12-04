@@ -1023,12 +1023,13 @@
           "variant": "secondary"
         },
         {
-          "label": "委外廠商專區講解 PDF",
-          "url": "https://drive.google.com/file/d/1s7l8dFJHkIQET0NLgt5BYMKgXP9x6Mpm/view?usp=sharing",
-          "variant": "secondary"
+          "label": "委外廠商專區講解 PDF (2.8 MB)",
+          "url": "./files/guides/300b-vendor-portal-guide.pdf",
+          "variant": "download",
+          "downloadName": "租補委外廠商專區講解.pdf"
         }
       ],
-      "note": "【300 億補助注意事項（先看同質性是否申請過租補）】\n・常用異動文件：連絡資訊變更切結書、租金補貼租賃契約變更申請書、中斷切結書。\n・未申請過租補：先「1. 線上申請」完成 → 再至「2. 委外廠商專區」補件。\n・曾申請過租補：先「2. 委外廠商專區」補件 → 再至「3. 進度查詢」補件。\n・完成後皆須截圖轉存 PDF 放到香蕉系統「表單五附件」，並截圖放 LINE 群組存記事本＋傳罐頭文案至群組。\n・※115.06.17 委外專區上傳差異：要上傳（台北、桃園、台南、高雄）／不用傳（新北、台中、苗栗）。",
+      "note": "【300 億補助注意事項（先看同質性是否申請過租補）】\n・常用異動文件：連絡資訊變更切結書、租金補貼租賃契約變更申請書、中斷切結書。\n・未申請過租補：先「1. 線上申請」完成 → 再至「2. 委外廠商專區」補件。\n・曾申請過租補：先「2. 委外廠商專區」補件 → 再至「3. 進度查詢」補件。\n・委外專區操作重點：業者類別固定選「公會」、登打人姓名／電話／信箱必填（會寄通知信）；租約 PDF 可轉存 JPEG 上傳，送出後截圖「已送件」畫面傳給租客。\n・完成後皆須截圖轉存 PDF 放到香蕉系統「表單五附件」，並截圖放 LINE 群組存記事本＋傳罐頭文案至群組。\n・※委外專區上傳差異：✅ 要上傳（台北、桃園、台南、高雄）／❌ 不用傳（新北、台中、苗栗）。",
       "noteLevel": "danger",
       "active": true
     },
@@ -1352,38 +1353,45 @@
       "tags": ["五期", "委託書", "下載", "台北", "新北", "桃園", "苗栗", "台中", "台南", "高雄"],
       "links": [
         {
-          "label": "新北",
-          "url": "https://drive.google.com/file/d/1E9SfQtQ13OrNKlyjqpsN6Zarf2Gyp9Q8/view?usp=drive_link",
+          "label": "新北 PDF",
+          "url": "./files/forms/entrust-phase5/entrust-ntpc.pdf",
+          "downloadName": "五期委託書-新北(1141001版).pdf",
           "variant": "download"
         },
         {
-          "label": "桃園",
-          "url": "https://drive.google.com/file/d/1wWpkVYZozLazS_uxX2hsUImVXWF0Kce0/view?usp=drive_link",
+          "label": "桃園 PDF",
+          "url": "./files/forms/entrust-phase5/entrust-taoyuan.pdf",
+          "downloadName": "五期委託書-桃園(1141001版).pdf",
           "variant": "download"
         },
         {
-          "label": "台北",
-          "url": "https://drive.google.com/file/d/19WsaCTgX3vgNSKsEDwSHeugI6xmrC-bJ/view?usp=drive_link",
+          "label": "台北 PDF",
+          "url": "./files/forms/entrust-phase5/entrust-taipei.pdf",
+          "downloadName": "五期委託書-台北(1141001版).pdf",
           "variant": "download"
         },
         {
-          "label": "苗栗",
-          "url": "https://drive.google.com/file/d/1c3A3DCtvdW7IDuDEDX2TkWsPrbFTYWsd/view?usp=drive_link",
+          "label": "苗栗 PDF",
+          "url": "./files/forms/entrust-phase5/entrust-miaoli.pdf",
+          "downloadName": "五期委託書-苗栗(1141001版).pdf",
           "variant": "download"
         },
         {
-          "label": "台中",
-          "url": "https://drive.google.com/file/d/1asTRyhRRnfPVh9flHikhyZ7TG2O8nixv/view?usp=drive_link",
+          "label": "台中 PDF",
+          "url": "./files/forms/entrust-phase5/entrust-taichung.pdf",
+          "downloadName": "五期委託書-台中(1141001版).pdf",
           "variant": "download"
         },
         {
-          "label": "台南",
-          "url": "https://drive.google.com/file/d/1w2QhhLqqojFGeIruE7q2TQfIgQAyIDLY/view?usp=drive_link",
+          "label": "台南 PDF",
+          "url": "./files/forms/entrust-phase5/entrust-tainan.pdf",
+          "downloadName": "五期委託書-台南(1141001版).pdf",
           "variant": "download"
         },
         {
-          "label": "高雄",
-          "url": "https://drive.google.com/file/d/1ZJ03ffyqZNOCyIGUOQH3oi_R-dkRxSKS/view?usp=drive_link",
+          "label": "高雄 PDF",
+          "url": "./files/forms/entrust-phase5/entrust-kaohsiung.pdf",
+          "downloadName": "五期委託書-高雄(1141001版).pdf",
           "variant": "download"
         }
       ],
@@ -1504,13 +1512,14 @@
       "order": 1,
       "type": "link",
       "title": "4.1 期附註書使用說明",
-      "description": "使用 4.1 期各版代租／包租附註書前請先閱讀填寫說明。",
+      "description": "內政部制式租賃契約除屋主、租客、房屋地址／租期／租金外不得增刪，附註書用以補充三方保障及車位租金／車位編號等約定；使用 4.1 期各版代租／包租附註書前請先閱讀本說明（8 頁）。",
       "tags": ["4.1期", "四期", "附註書", "說明"],
       "links": [
         {
-          "label": "查看 4.1 期附註書說明",
-          "url": "https://drive.google.com/file/d/16F5mWdkXLDjj0lRFdi1Nqb2LdKYQRcgk/view?usp=drive_link",
-          "variant": "primary"
+          "label": "4.1 期附註書說明（PDF，447 KB）",
+          "url": "./files/guides/phase41-notes-guide.pdf",
+          "downloadName": "4.1期附註書使用說明及版本說明.pdf",
+          "variant": "download"
         }
       ],
       "note": "期數提醒：4 期期數合約終止日為 116.9.29，4.1 期不影響（增辦四期）；注意 4 期 + 4.1 期是「共用三年期數」。",
@@ -1528,24 +1537,28 @@
       "tags": ["4.1期", "代租", "附註書", "下載"],
       "links": [
         {
-          "label": "代租（新戶）",
-          "url": "https://reurl.cc/XA7VA0",
+          "label": "代租（新戶，.docx）",
+          "url": "./files/forms/phase41-notes/proxy-new.docx",
+          "downloadName": "4.1期-附註書-代租(新戶).docx",
           "variant": "download"
         },
         {
-          "label": "代租（新戶＋神桌條款）",
-          "url": "https://reurl.cc/3KvYK0",
+          "label": "代租（新戶＋神桌條款，.docx）",
+          "url": "./files/forms/phase41-notes/proxy-new-altar.docx",
+          "downloadName": "4.1期-附註書-代租(新戶)(有神桌條款).docx",
           "variant": "download"
         },
         {
-          "label": "代租（現轉・要公證）",
-          "url": "https://reurl.cc/W0l10e",
-          "variant": "secondary"
+          "label": "代租（現轉・要公證，.docx）",
+          "url": "./files/forms/phase41-notes/proxy-transfer-notarized.docx",
+          "downloadName": "4.1期-附註書-代租(現轉)(要公證).docx",
+          "variant": "download"
         },
         {
-          "label": "代租（現轉・不公證）",
-          "url": "https://reurl.cc/M3qNzv",
-          "variant": "secondary"
+          "label": "代租（現轉・不公證，.docx）",
+          "url": "./files/forms/phase41-notes/proxy-transfer-unnotarized.docx",
+          "downloadName": "4.1期-附註書-代租(現轉)(不公證).docx",
+          "variant": "download"
         }
       ],
       "note": "只要修改綠色標記處，其他不要動！",
@@ -1563,13 +1576,15 @@
       "tags": ["4.1期", "包租", "附註書", "下載"],
       "links": [
         {
-          "label": "包租（新戶）",
-          "url": "https://reurl.cc/9D2pnO",
+          "label": "包租（新戶，.docx）",
+          "url": "./files/forms/phase41-notes/sublease-new.docx",
+          "downloadName": "4.1期-附註書-包租(新戶).docx",
           "variant": "download"
         },
         {
-          "label": "包租（現轉）",
-          "url": "https://reurl.cc/VYk1W5",
+          "label": "包租（現轉，.docx）",
+          "url": "./files/forms/phase41-notes/sublease-transfer.docx",
+          "downloadName": "4.1期-附註書-包租(現轉).docx",
           "variant": "download"
         }
       ],
@@ -1627,9 +1642,10 @@
           "downloadName": "印章使用授權書(五泰).docx"
         },
         {
-          "label": "申請戶籍謄本委託書",
-          "url": "https://drive.google.com/file/d/1_50Y9vDVBxO-n1MaFm0g7y7r9zeWmurY/view?usp=sharing",
-          "variant": "secondary"
+          "label": "申請戶籍謄本委託書 PDF (中英雙語・439 KB)",
+          "url": "./files/forms/household-transcript-poa.pdf",
+          "variant": "download",
+          "downloadName": "申請戶籍謄本委託書(中英雙語).pdf"
         }
       ],
       "note": "印章授權書影本請放上香蕉附件（代租 → 租賃契約書、轉租 → 轉租約）。",
@@ -1679,9 +1695,10 @@
           "downloadName": "共住人分配租金協議書(空白範本).docx"
         },
         {
-          "label": "無戶籍外國人配偶切結書範本",
-          "url": "https://drive.google.com/file/d/1e0Id5iONU_rNFR4lrFGrMqMG5Ha-KJKK/view?usp=drive_link",
-          "variant": "secondary"
+          "label": "無戶籍外國人配偶切結書範本 PDF (56 KB)",
+          "url": "./files/forms/foreign-spouse-no-household-affidavit.pdf",
+          "variant": "download",
+          "downloadName": "切結書(配偶為無戶籍外國人範本).pdf"
         }
       ],
       "note": "外國人配偶切結書請依實際現實狀況修改後使用。",
@@ -1969,18 +1986,20 @@
           "downloadName": "滅火器偵煙器修繕方式及2-1放法.pdf"
         },
         {
-          "label": "滅火器修繕申請拍照 SOP",
-          "url": "https://drive.google.com/file/d/1VC_zOapg8BTtCWcZFi6e5ulpERQ3lGu-/view?usp=drive_link",
-          "variant": "secondary"
+          "label": "消防設備修繕拍照 SOP PDF (4.8 MB)",
+          "url": "./files/guides/fire-safety-photo-sop.pdf",
+          "variant": "download",
+          "downloadName": "消防設備修繕申請的拍照SOP.pdf"
         },
         {
-          "label": "消防認可產品登錄機構管理",
-          "url": "https://drive.google.com/file/d/1hTWnwY8PHmztxrR0M1MtG-lfQ4fwwM6n/view?usp=drive_link",
-          "variant": "secondary"
+          "label": "消防認可標示新舊對照 PDF (480 KB)",
+          "url": "./files/guides/fire-safety-certification-label.pdf",
+          "variant": "download",
+          "downloadName": "消防認可產品登錄機構管理(112新舊標示對照).pdf"
         }
       ],
-      "note": "【嘉禾系統滅火器／偵煙器修繕與 2-1 放法速查】\n・滅火器修繕（$1,000）：選「租約起始日前後兩個月內新添購屋內『滅火器』」→ 修繕前1 放空位照、修繕中1 放製造年月近照、修繕中2 放製造年月特寫、修繕後1 放放置後照 → 原因填「新購滅火器」＋發票。\n・偵煙器修繕（$500）：選「租約起始日前後兩個月內新添購『住宅用火災警報器』」→ 修繕前1 空位照、修繕後1 放置後照 → 原因填「新購偵煙器」＋發票。\n・2-1 放法：製造日期務必填寫正確；滅火器遠照放遠照、近照放清楚可見「製造年月」近照；偵煙器遠照放清楚可見偵煙器樣子的近照。",
-      "noteLevel": "info",
+      "note": "【嘉禾系統滅火器／偵煙器修繕與 2-1 放法速查】\n・滅火器修繕（$1,000）：選「租約起始日前後兩個月內新添購屋內『滅火器』」→ 修繕前1 放空位照、修繕中1 放製造年月近照、修繕中2 放製造年月特寫、修繕後1 放放置後遠照 → 原因填「新購滅火器」＋發票。\n・偵煙器修繕（$500）：選「租約起始日前後兩個月內新添購『住宅用火災警報器』」→ 修繕前1 空位照、修繕後1 放置後照 → 原因填「新購偵煙器」＋發票。\n・2-1 放法：製造日期務必填寫正確；滅火器遠照放遠照、近照放清楚可見「製造年月」近照；偵煙器遠照放清楚可見偵煙器樣子的近照。\n・⚠ 拍照與認證紅線：修繕前中後「背景須一致」、修繕後須放「遠照」且效期 3 年另拍特寫；偵煙器／滅火器合格標章若有「財」字即不合 112/1/1 新規，必須更換為最新「消」認可品標章！",
+      "noteLevel": "danger",
       "active": true
     },
     {
@@ -2357,20 +2376,58 @@
       "order": 2,
       "type": "link",
       "title": "房屋稅單變更自用（線上申請）與所得申報報稅線上手冊",
-      "description": "協助屋主辦理房屋稅自用線上申請與綜合所得稅申報之線上手冊資料夾。",
-      "tags": ["稅務", "房東用", "手冊"],
+      "description": "協助屋主辦理房屋稅自用變更（線上申請教學 PDF／Word 與臨櫃申報書範本），以及綜合所得稅申報線上手冊。",
+      "tags": ["稅務", "房東用", "手冊", "下載"],
       "links": [
         {
-          "label": "房屋稅單變更自用－線上申請",
-          "url": "https://drive.google.com/drive/folders/1uSexB_pR2UzP55BePm06F6fdQGlRvGuO?usp=drive_link",
-          "variant": "primary"
+          "label": "房屋變更使用情形線上申請教學 PDF (713 KB)",
+          "url": "./files/guides/house-tax-online-guide.pdf",
+          "variant": "download",
+          "downloadName": "房屋變更使用情形申請(宗修製).pdf"
         },
         {
-          "label": "所得申報報稅線上手冊",
-          "url": "https://drive.google.com/drive/folders/12SdT6aDg4aLtV8zkDqkdUdZCQRdnU5Qj?usp=drive_link",
-          "variant": "download"
+          "label": "房屋稅單變更自用－線上申請 Word (2.5 MB)",
+          "url": "./files/guides/house-tax-online-guide.docx",
+          "variant": "download",
+          "downloadName": "房屋稅單變更自用-線上申請.docx"
+        },
+        {
+          "label": "（臨櫃範本）房屋使用情形變更申報書 PDF",
+          "url": "./files/guides/house-tax-counter-form-sample.pdf",
+          "variant": "download",
+          "downloadName": "(臨櫃-範本)房屋使用情形變更申報書.pdf"
+        },
+        {
+          "label": "社宅所得申報手冊－電腦版 2026 PDF (1.5 MB)",
+          "url": "./files/guides/tax-filing-desktop-2026.pdf",
+          "variant": "download",
+          "downloadName": "社宅所得申報_電腦版_2026.pdf"
+        },
+        {
+          "label": "社宅所得申報手冊－手機版 2026 PDF (1.3 MB)",
+          "url": "./files/guides/tax-filing-mobile-2026.pdf",
+          "variant": "download",
+          "downloadName": "社宅所得申報手機版_2026.pdf"
+        },
+        {
+          "label": "財政部綜合所得稅申報入口",
+          "url": "https://tax.nat.gov.tw/alltax.html?id=1",
+          "variant": "primary"
         }
       ],
+      "active": true
+    },
+    {
+      "id": "mk-tax-landlord-reminder",
+      "tabId": "marketing",
+      "sectionId": "tax-benefits",
+      "order": 3,
+      "type": "copy",
+      "title": "房東報稅季提醒文案（一鍵複製）",
+      "description": "報稅季傳給社宅房東的貼心提醒文案（附申報連結與每屋每月 15,000 元免稅額＋上傳租約提醒，複製後請依當年度更新民國年份）。",
+      "tags": ["稅務", "房東用", "文案", "可複製"],
+      "copyLabel": "複製房東報稅提醒文案",
+      "copyText": "親愛的房東您好：\n\n又到了一年一度的報稅季，別忘了申報 社宅租賃所得喔！\n📌 申報期間：___年5月1日～5月31日\n📌 附件上傳：___年5月1日～6月11日\n\n申報方式很簡單：\n\n申報連結：https://tax.nat.gov.tw/alltax.html?id=1\n\n小提醒：每屋每月免稅額上限為新台幣15,000元，申報完成後記得上傳租賃契約書。\n\n感謝您一路以來的支持與配合，祝您申報順利、生活愉快！🌸",
       "active": true
     },
     {
