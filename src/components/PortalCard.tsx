@@ -29,6 +29,7 @@ export function PortalCard({ item, selectedTags, onToggleTag }: PortalCardProps)
   const [activeVariantIndex, setActiveVariantIndex] = useState(0);
   const [lightboxIndex, setLightboxIndex] = useState<number | null>(null);
   const copyTimerRef = useRef<number | null>(null);
+  const lightboxCloseRef = useRef<HTMLButtonElement | null>(null);
 
   const images = item.images ?? [];
   const copyVariants =
@@ -49,6 +50,10 @@ export function PortalCard({ item, selectedTags, onToggleTag }: PortalCardProps)
 
   useEffect(() => {
     if (lightboxIndex === null) return;
+    const prevOverflow = document.body.style.overflow;
+    document.body.style.overflow = 'hidden';
+    lightboxCloseRef.current?.focus();
+
     function onKeyDown(e: KeyboardEvent) {
       if (e.key === 'Escape') {
         setLightboxIndex(null);
@@ -63,7 +68,10 @@ export function PortalCard({ item, selectedTags, onToggleTag }: PortalCardProps)
       }
     }
     window.addEventListener('keydown', onKeyDown);
-    return () => window.removeEventListener('keydown', onKeyDown);
+    return () => {
+      document.body.style.overflow = prevOverflow;
+      window.removeEventListener('keydown', onKeyDown);
+    };
   }, [lightboxIndex, images.length]);
 
   async function handleCopy(text: string) {
@@ -101,7 +109,7 @@ export function PortalCard({ item, selectedTags, onToggleTag }: PortalCardProps)
   return (
     <article
       className={cn(
-        'flex flex-col gap-3 rounded-xl border bg-card p-4 shadow-xs transition-shadow hover:shadow-sm',
+        'card-surface flex flex-col gap-3 rounded-xl border bg-card p-4',
         isFullWidthBanner && 'md:col-span-2',
         isDangerBanner
           ? 'border-red-300/90 bg-red-50/25'
@@ -109,7 +117,7 @@ export function PortalCard({ item, selectedTags, onToggleTag }: PortalCardProps)
             ? 'border-primary/35 bg-primary/[0.025]'
             : isPinnedNotice
               ? 'border-primary/35 bg-primary/[0.025]'
-              : 'border-border',
+              : 'border-border hover:border-primary/25',
       )}
     >
       {/* 標題與標籤列 */}
@@ -132,9 +140,9 @@ export function PortalCard({ item, selectedTags, onToggleTag }: PortalCardProps)
                 )}
               </span>
             )}
-            <h3 className="text-base font-semibold leading-snug text-foreground">
+            <h4 className="text-balance text-base font-semibold leading-snug tracking-[-0.015em] text-foreground">
               {item.title}
-            </h3>
+            </h4>
           </div>
 
           {item.updatedAt && (
@@ -253,7 +261,7 @@ export function PortalCard({ item, selectedTags, onToggleTag }: PortalCardProps)
                       setCopied(false);
                     }}
                     className={cn(
-                      'cursor-pointer rounded-md px-3 py-1.5 text-xs font-medium transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring',
+                      'cursor-pointer rounded-md px-3 py-1.5 text-xs font-medium transition-all active:scale-[0.98] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring',
                       isSelected
                         ? 'bg-primary text-primary-foreground shadow-2xs'
                         : 'text-muted-foreground hover:bg-background hover:text-foreground',
@@ -265,7 +273,7 @@ export function PortalCard({ item, selectedTags, onToggleTag }: PortalCardProps)
               })}
             </div>
           )}
-          <pre className="max-h-60 overflow-y-auto rounded-lg border border-border bg-muted/45 p-3 font-sans text-xs leading-relaxed whitespace-pre-wrap text-foreground">
+          <pre className="subtle-scroll max-h-60 overflow-y-auto rounded-lg border border-border bg-muted/45 p-3 font-sans text-xs leading-relaxed whitespace-pre-wrap text-foreground">
             {activeCopyVariant ? activeCopyVariant.text : item.copyText}
           </pre>
           <div className="flex items-center gap-2" aria-live="polite">
@@ -407,6 +415,7 @@ export function PortalCard({ item, selectedTags, onToggleTag }: PortalCardProps)
                   ` (${lightboxIndex + 1} / ${images.length})`}
               </span>
               <button
+                ref={lightboxCloseRef}
                 type="button"
                 onClick={() => setLightboxIndex(null)}
                 aria-label="關閉預覽"

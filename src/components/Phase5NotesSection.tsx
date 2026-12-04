@@ -125,7 +125,7 @@ export function Phase5NotesSection({
                   aria-pressed={active}
                   onClick={() => handleSelectCategory(opt.id)}
                   className={cn(
-                    'cursor-pointer rounded-lg border px-2.5 py-1.5 text-xs font-medium transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring',
+                    'cursor-pointer rounded-lg border px-2.5 py-1.5 text-xs font-medium transition-all active:scale-[0.98] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring',
                     active
                       ? 'border-primary bg-primary text-primary-foreground shadow-2xs'
                       : 'border-border bg-card text-foreground hover:border-primary/40 hover:bg-muted/60',
@@ -134,7 +134,7 @@ export function Phase5NotesSection({
                   {opt.label}
                   <span
                     className={cn(
-                      'ml-1 text-[11px]',
+                      'ml-1 tabular-nums text-[11px]',
                       active ? 'text-primary-foreground/80' : 'text-muted-foreground',
                     )}
                   >
@@ -145,7 +145,7 @@ export function Phase5NotesSection({
             })}
           </div>
 
-          <div className="flex items-center gap-2 text-xs text-muted-foreground">
+          <div className="flex items-center gap-2 text-xs text-muted-foreground tabular-nums">
             <span>
               顯示 <strong className="font-semibold text-foreground">{filteredFiles.length}</strong> / {fileItems.length} 份
             </span>
@@ -177,7 +177,7 @@ export function Phase5NotesSection({
                   aria-pressed={active}
                   onClick={() => setCity(opt)}
                   className={cn(
-                    'cursor-pointer rounded-full border px-2.5 py-1 text-xs font-medium transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring',
+                    'cursor-pointer rounded-full border px-2.5 py-1 text-xs font-medium transition-all active:scale-[0.98] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring',
                     active
                       ? 'border-primary bg-primary text-primary-foreground'
                       : 'border-border bg-card text-muted-foreground hover:border-primary/40 hover:text-foreground',

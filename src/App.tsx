@@ -119,6 +119,33 @@ export function App() {
     [isGlobalSearching, searchQuery, selectedTags],
   );
 
+  // 捲動時自動同步桌機左側 TOC 高亮
+  useEffect(() => {
+    if (isGlobalSearching || tabSections.length === 0) return;
+    if (typeof IntersectionObserver === 'undefined') return;
+
+    const elements = tabSections
+      .map(({ section }) => document.getElementById(`section-${section.id}`))
+      .filter((el): el is HTMLElement => el !== null);
+    if (elements.length === 0) return;
+
+    const observer = new IntersectionObserver(
+      (entries) => {
+        const visible = entries
+          .filter((entry) => entry.isIntersecting)
+          .sort((a, b) => a.boundingClientRect.top - b.boundingClientRect.top);
+        if (visible.length > 0) {
+          const id = visible[0].target.id.replace(/^section-/, '');
+          setActiveSectionId(id);
+        }
+      },
+      { rootMargin: '-140px 0px -55% 0px', threshold: 0.01 },
+    );
+
+    for (const el of elements) observer.observe(el);
+    return () => observer.disconnect();
+  }, [activeTabId, isGlobalSearching, tabSections]);
+
   const currentOpenSections = openSectionsByTab[activeTabId] ?? [];
   const allSectionIds = tabSections.map((s) => s.section.id);
   const isAllExpanded =
@@ -170,7 +197,13 @@ export function App() {
   const quickBarItems = portalData.site.quickBar ?? [];
 
   return (
-    <div className="min-h-screen flex flex-col bg-background text-foreground">
+    <div className="min-h-[100dvh] flex flex-col bg-background text-foreground">
+      <a
+        href="#main-content"
+        className="sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-50 focus:rounded-lg focus:bg-primary focus:px-3.5 focus:py-2 focus:text-sm focus:font-medium focus:text-primary-foreground focus:shadow-md"
+      >
+        跳至主要內容
+      </a>
       {/* 第 1 層：全站頂部常駐資訊條（總部固定行政與簽約時地） */}
       {quickBarItems.length > 0 && (
         <div className="bg-slate-900 text-slate-100">
@@ -178,6 +211,7 @@ export function App() {
             {/* 手機版精簡開合列 */}
             <button
               type="button"
+              aria-expanded={mobileQuickBarOpen}
               onClick={() => setMobileQuickBarOpen((v) => !v)}
               className="flex w-full items-center justify-between gap-2 text-left text-xs font-medium text-slate-100 md:hidden cursor-pointer"
             >
@@ -248,7 +282,7 @@ export function App() {
               </p>
             </div>
 
-            {/* 跨 6 分頁全域即時搜尋 */}
+            {/* 跨 5 分頁全域即時搜尋 */}
             <div className="relative w-full md:w-96">
               <Search className="pointer-events-none absolute left-3 top-1/2 h-4 w-4 -translate-y-1/2 text-muted-foreground" />
               <Input
@@ -273,10 +307,10 @@ export function App() {
             </div>
           </div>
 
-          {/* 第一層：6 個主分頁 Top Tabs */}
+          {/* 第一層：5 個主分頁 Top Tabs */}
           <nav
             aria-label="主分頁導覽"
-            className="-mx-4 flex gap-1.5 overflow-x-auto px-4 pb-0.5 sm:mx-0 sm:px-0"
+            className="subtle-scroll -mx-4 flex gap-1.5 overflow-x-auto px-4 pb-0.5 sm:mx-0 sm:px-0"
           >
             {sortedTabs.map((tab) => {
               const isActive = !isGlobalSearching && tab.id === activeTabId;
@@ -284,9 +318,10 @@ export function App() {
                 <button
                   key={tab.id}
                   type="button"
+                  aria-current={isActive ? 'page' : undefined}
                   onClick={() => handleTabChange(tab.id)}
                   className={cn(
-                    'inline-flex shrink-0 items-center gap-1.5 rounded-lg border px-3 py-2 text-sm font-medium transition-colors cursor-pointer',
+                    'inline-flex shrink-0 items-center gap-1.5 rounded-lg border px-3 py-2 text-sm font-medium transition-all active:scale-[0.985] cursor-pointer',
                     isActive
                       ? 'border-primary bg-primary text-primary-foreground shadow-xs'
                       : 'border-transparent bg-muted/60 text-muted-foreground hover:bg-accent hover:text-foreground',
@@ -303,7 +338,10 @@ export function App() {
       </header>
 
       {/* 主內容容器 */}
-      <main className="mx-auto flex w-full max-w-6xl flex-1 flex-col gap-5 px-4 py-5 sm:px-6">
+      <main
+        id="main-content"
+        className="mx-auto flex w-full max-w-6xl flex-1 flex-col gap-5 px-4 py-5 sm:px-6"
+      >
         {/* 動態標籤篩選列（分組：縣市、期別／方案、其他主題） */}
         {hasAnyTags && (
           <section
@@ -324,16 +362,17 @@ export function App() {
                         <button
                           key={tag}
                           type="button"
+                          aria-pressed={active}
                           onClick={() => handleToggleTag(tag)}
                           className={cn(
-                            'inline-flex items-center gap-1 rounded-full px-2.5 py-0.5 text-xs transition-colors cursor-pointer',
+                            'inline-flex items-center gap-1 rounded-full px-2.5 py-1 text-xs transition-all active:scale-[0.97] cursor-pointer',
                             active
                               ? 'bg-primary/15 font-medium text-primary ring-1 ring-primary/30'
                               : 'bg-muted/70 text-muted-foreground hover:bg-muted hover:text-foreground',
                           )}
                         >
                           <span>{tag}</span>
-                          <span className="text-[10px] opacity-75">{count}</span>
+                          <span className="tabular-nums text-[10px] opacity-75">{count}</span>
                         </button>
                       );
                     })}
@@ -351,16 +390,17 @@ export function App() {
                         <button
                           key={tag}
                           type="button"
+                          aria-pressed={active}
                           onClick={() => handleToggleTag(tag)}
                           className={cn(
-                            'inline-flex items-center gap-1 rounded-full px-2.5 py-0.5 text-xs transition-colors cursor-pointer',
+                            'inline-flex items-center gap-1 rounded-full px-2.5 py-1 text-xs transition-all active:scale-[0.97] cursor-pointer',
                             active
                               ? 'bg-primary/15 font-medium text-primary ring-1 ring-primary/30'
                               : 'bg-muted/70 text-muted-foreground hover:bg-muted hover:text-foreground',
                           )}
                         >
                           <span>{tag}</span>
-                          <span className="text-[10px] opacity-75">{count}</span>
+                          <span className="tabular-nums text-[10px] opacity-75">{count}</span>
                         </button>
                       );
                     })}
@@ -372,6 +412,7 @@ export function App() {
                 {groupedTags.others.length > 0 && (
                   <button
                     type="button"
+                    aria-expanded={showAllTags}
                     onClick={() => setShowAllTags((v) => !v)}
                     className="text-xs font-medium text-primary hover:underline cursor-pointer"
                   >
@@ -405,16 +446,17 @@ export function App() {
                     <button
                       key={tag}
                       type="button"
+                      aria-pressed={active}
                       onClick={() => handleToggleTag(tag)}
                       className={cn(
-                        'inline-flex items-center gap-1 rounded-full px-2.5 py-0.5 text-xs transition-colors cursor-pointer',
+                        'inline-flex items-center gap-1 rounded-full px-2.5 py-1 text-xs transition-all active:scale-[0.97] cursor-pointer',
                         active
                           ? 'bg-primary/15 font-medium text-primary ring-1 ring-primary/30'
                           : 'bg-muted/70 text-muted-foreground hover:bg-muted hover:text-foreground',
                       )}
                     >
                       <span>{tag}</span>
-                      <span className="text-[10px] opacity-75">{count}</span>
+                      <span className="tabular-nums text-[10px] opacity-75">{count}</span>
                     </button>
                   );
                 })}
@@ -426,7 +468,10 @@ export function App() {
         {/* 模式一：跨 5 分頁全域即時搜尋／標籤篩選結果 */}
         {isGlobalSearching ? (
           <section className="flex flex-col gap-4">
-            <div className="flex flex-wrap items-center justify-between gap-2 rounded-xl border border-primary/25 bg-primary/[0.04] px-4 py-3">
+            <div
+              aria-live="polite"
+              className="flex flex-wrap items-center justify-between gap-2 rounded-xl border border-primary/25 bg-primary/[0.04] px-4 py-3"
+            >
               <div className="text-sm text-foreground">
                 跨全站篩選
                 {searchQuery.trim() && (
@@ -515,6 +560,7 @@ export function App() {
                       <button
                         key={section.id}
                         type="button"
+                        aria-current={isCurrent ? 'location' : undefined}
                         onClick={() => handleJumpToSection(section.id)}
                         className={cn(
                           'flex items-center justify-between gap-2 rounded-lg px-2.5 py-2 text-left text-xs transition-colors cursor-pointer',
@@ -526,7 +572,7 @@ export function App() {
                         <span className="line-clamp-2 leading-snug">{section.title}</span>
                         <span
                           className={cn(
-                            'shrink-0 rounded-full px-1.5 py-0.5 text-[11px]',
+                            'shrink-0 rounded-full px-1.5 py-0.5 tabular-nums text-[11px]',
                             isCurrent
                               ? 'bg-primary text-primary-foreground'
                               : 'bg-background text-muted-foreground',
